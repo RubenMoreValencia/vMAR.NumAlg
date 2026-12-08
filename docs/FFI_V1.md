@@ -1,5 +1,7 @@
 # Contrato FFI v1 — vMAR.NumAlg 1.0.0
 
+**Nota de 1.1.0:** el protocolo FFI y las 44 operaciones descritas aquí se conservan sin cambios; NA-CX-01 es una composición de consumidores. Véase [ESTRUCTURAS_1_1.md](ESTRUCTURAS_1_1.md).
+
 Autor: Rubén Alexander More Valencia. Protocolo 1.0.0 (entero 10000), distribución 1.0.0. Se preservan las 44 firmas C23 y los tres símbolos de interoperabilidad de D-HF2. El acumulador exacto se optimizó en MP-F2-Final sin alterar el contrato. Se mantiene la compatibilidad de las firmas y del protocolo v1; no se certifica ABI binaria entre compiladores o arquitecturas no validados.
 
 ## Entradas y formas

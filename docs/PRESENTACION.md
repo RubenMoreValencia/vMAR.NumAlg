@@ -1,4 +1,4 @@
-# vMAR.NumAlg 1.0.0 | Presentación científica
+# vMAR.NumAlg 1.1.0 | Presentación científica
 
 **Un fundamento algebraico propio para la expansión matemática del ecosistema vMAR**
 
@@ -46,6 +46,10 @@ La comparación pareada Linux 1.0.0 frente a D-HF2 muestra 3.35× en GEMM 128×1
 
 ## Alcance y evolución
 
-NumAlg no sustituye a los motores dinámicos o neuronales ni implementa toda la geometría o cinemática. Les proporciona fundamentos matemáticos para construir nuevas capacidades. La siguiente expansión prevista es vMAR.GeoAlgSpa; la futura cinemática puede aprovechar pseudoinversas y espacios nulos. Los experimentos y mejoras posteriores se incorporarán mediante versiones, sin reabrir los hitos validados. La versión optimizada se ha ejecutado en Linux; la nueva reproducción macOS/R queda registrada como pendiente. No se declara superioridad general sobre bibliotecas numéricas externas.
+NumAlg no sustituye a los motores dinámicos o neuronales ni implementa toda la geometría o cinemática. Les proporciona fundamentos matemáticos para construir nuevas capacidades. La siguiente expansión prevista es vMAR.GeoAlgSpa; la futura cinemática puede aprovechar pseudoinversas y espacios nulos. Los experimentos y mejoras posteriores se incorporarán mediante versiones, sin reabrir los hitos validados. El núcleo optimizado se reprodujo en macOS durante NA-CX-01; los registros aportados incluyen R CMD check: Status: OK. No se declara superioridad general sobre bibliotecas numéricas externas.
 
 [Inicio](../README.md) · [Catálogo y ejemplos](API.md) · [Evidencia](../evidence/Final_linux/)
+
+## Ampliación 1.1.0: estructuras algebraicas
+
+El mismo motor real opera sobre complejos, duales y escindidos mediante pares y bloques reales. Los complejos admiten coordenadas polares escalares. El producto dual (3+ε)^2=9+6ε ilustra el transporte de tangentes para Opt. Los productos complejos y la fase son reutilizables para Signal y Ctrl. No se implementa todavía Schur general ni SVD compleja explícita. El banco estructurado obtuvo 302/304; dos solicitudes de una misma matriz deficiente no convergieron. [Contrato y ejemplos](ESTRUCTURAS_1_1.md) · [Resultados](RESULTADOS_1_1_0.md).

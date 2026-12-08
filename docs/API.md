@@ -135,3 +135,19 @@ tryCatch(na_lu(motor, matrix(c(1,2,2,4), 2, byrow=TRUE)),
 ```
 
 En C23 los estados se comprueban antes de leer resultados. El llamador suministra vistas válidas, capacidades y workspace disjunto; las salidas confirmadas no se alteran ante error. El adaptador FFI administra memoria con un límite explícito. Consultar [contratos A](CONTRATOS_A.md), [B](CONTRATOS_B.md), [C](CONTRATOS_C.md), [FFI](FFI_V1.md) y las cabeceras de `include/vmar_numalg/` para las firmas completas.
+
+## Ampliación NA-CX-01 (1.1.0)
+
+Las 44 operaciones anteriores y FFI v1 permanecen intactas. Python: `ctx=na.structured("complex")`; R: `ctx<-na_estructurada(motor,"complex")`. Dominios disponibles: `complex`, `dual`, `split`. Los métodos del contexto se describen en [ESTRUCTURAS_1_1.md](ESTRUCTURAS_1_1.md).
+
+| Métodos | Responsabilidad | Dominio |
+|---|---|---|
+| `pair`, `embed`, `stack` | Componentes, bloques, apilamiento | Todos |
+| `add`, `sub`, `conjugate`, `gemm`, `solve` | Aritmética y resolución invertible | Todos |
+| `cartesian`, `as_complex` | Entrada/recuperación compleja (`as_complex` pertenece al par Python) | Complejo |
+| `dot`, `adjoint`, `norm` | Producto hermítico, adjunto y Frobenius | Complejo |
+| `from_polar`, `to_polar` | Coordenadas polares escalares, radianes | Complejo |
+| `rank`, `pinv`, `lstsq`, `tikhonov` | Composición con SVD real, condicionada a convergencia | Complejo |
+| `eigh_values` | Valores propios hermíticos por parejas | Complejo |
+
+Ejemplos: [Python](../examples/python/estructuras.py), [R](../examples/R/estructuras.R), [C23 directo](../examples/structured.c). El ejemplo C23 utiliza bloques explícitos; no existen nuevos símbolos C.

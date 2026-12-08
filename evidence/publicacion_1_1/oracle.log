@@ -1,0 +1,4 @@
+deficient9 explicit profile 8.881784197001252e-16 100 svd: ERR_NO_CONVERGENCE
+deficient9 explicit profile 8.881784197001252e-16 500 svd: ERR_NO_CONVERGENCE
+deficient9 explicit profile 1e-12 500 svd: ERR_NO_CONVERGENCE
+302/304 PASS; 184 NumPy requests; 120 Fraction matrix cases (2160 component values); failures explicitly recorded

@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./bindings/python
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: vmar-numalg
+  Building wheel for vmar-numalg (pyproject.toml): started
+  Building wheel for vmar-numalg (pyproject.toml): finished with status 'done'
+  Created wheel for vmar-numalg: filename=vmar_numalg-1.1.0-py3-none-any.whl size=9420 sha256=07dea8432075c262d7b9507d75a27190ca331bcadfe976a770ceb7fcb8d32bff
+  Stored in directory: /tmp/pip-ephem-wheel-cache-vgy82ci2/wheels/67/61/2f/2c6ff1f86ad8f2e6d272ad54ba3c4e10abf81eb6988b99c01b
+Successfully built vmar-numalg

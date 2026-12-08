@@ -14,7 +14,7 @@ LIB=$(find "$OUT/install" -type f \( -name libvmar_numalg.so -o -name libvmar_nu
 export VMAR_NUMALG_LIBRARY_PATH="$LIB"
 # Install the pure-Python wheel in a new private target; do not mutate the user's environment.
 PY_SITE=$(mktemp -d "$OUT/python-site.XXXXXX")
-runlog "$OUT/Python_install.log" python3 -m pip install --no-index --no-deps --target "$PY_SITE" distribution/python/vmar_numalg-1.0.0-py3-none-any.whl
+runlog "$OUT/Python_install.log" python3 -m pip install --no-index --no-deps --target "$PY_SITE" distribution/python/vmar_numalg-1.1.0-py3-none-any.whl
 export PYTHONPATH="$PY_SITE"
 export PYTHONDONTWRITEBYTECODE=1
 runlog "$OUT/Python_origin.log" python3 -c 'import pathlib,vmar_numalg,os; p=pathlib.Path(vmar_numalg.__file__).resolve(); assert p.is_relative_to(pathlib.Path(os.environ["PYTHONPATH"]).resolve()); print(p);print(vmar_numalg.__version__)'
@@ -35,4 +35,4 @@ if [ "${NA_VALIDATE_R:-0}" = 1 ]; then
 else
  echo 'Gate paquete R NO ejecutado: ejecutar NA_VALIDATE_R=1 o sh scripts/validar_R.sh.'
 fi
-printf 'vMAR.NumAlg 1.0.0: controles solicitados completados; evidencia %s\n' "$OUT"
+printf 'vMAR.NumAlg 1.1.0: controles solicitados completados; evidencia %s\n' "$OUT"

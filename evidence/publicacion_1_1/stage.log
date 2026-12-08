@@ -1,0 +1,18 @@
+-- Install configuration: "Release"
+-- Installing: /tmp/na11-stage/lib/libvmar_numalg.so
+-- Installing: /tmp/na11-stage/include
+-- Installing: /tmp/na11-stage/include/vmar_numalg
+-- Installing: /tmp/na11-stage/include/vmar_numalg/spectral.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/factorization.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/status.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/matrix.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/diagnostics.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/workspace.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/ffi.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/vector.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/types.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/linear.h
+-- Installing: /tmp/na11-stage/include/vmar_numalg/numalg.h
+-- Installing: /tmp/na11-stage/lib/cmake/vmar_numalg/vmar_numalgTargets.cmake
+-- Installing: /tmp/na11-stage/lib/cmake/vmar_numalg/vmar_numalgTargets-release.cmake
+-- Installing: /tmp/na11-stage/lib/cmake/vmar_numalg/vmar_numalgConfig.cmake

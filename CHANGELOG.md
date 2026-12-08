@@ -1,3 +1,12 @@
+# 1.1.0 — NA-CX-01
+
+- Nuevos contextos algebraicos complex, dual y split en los consumidores R/Python, reutilizando el núcleo real y FFI v1.
+- Coordenadas polares escalares complejas; operaciones matriciales estructuradas, resolución, rango, pseudoinversa, mínimos cuadrados, Tikhonov y valores propios hermíticos bajo sus contratos.
+- Preservados los 47 símbolos y los archivos matemáticos C23 de 1.0.0. Metadatos de distribución 1.1.0.
+- Banco 302/304 en Linux y macOS (dos solicitudes no convergentes de deficient9). No se declara soporte espectral general.
+- Candidatura macOS: 16/16 Release y sanitizadores, 60/60 Python, R CMD check Status: OK.
+- MP-RG-003: reutilización algebraica contextual. Ver docs/RESULTADOS_1_1_0.md.
+
 # 1.0.0 — MP-F2-Final
 
 - Primera distribución de publicación: 44 operaciones matemáticas C23, tres símbolos FFI v1 y consumidores R/Python 1.0.0.

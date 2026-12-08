@@ -1,12 +1,10 @@
-# vMAR.NumAlg 1.0.0
+# vMAR.NumAlg 1.1.0 — NA-CX-01
 
-Primera distribución operacional del motor de álgebra numérica científica de la Filosofía DSNeuralRNAS, con 44 operaciones matemáticas C23 y FFI v1.0.0 (47 símbolos públicos).
+Ampliación funcional del mismo motor de álgebra numérica científica: números y matrices complejos, duales y escindidos; coordenadas polares complejas escalares. R y Python reutilizan la API real C23 existente mediante representaciones por componentes y bloques, conservando 44 operaciones nativas, 47 símbolos y FFI v1.0.0. No se incorpora otro motor.
 
-- Álgebra exacta de reducciones especificadas, LU, QRCP, Cholesky, refinamiento, autovalores simétricos, SVD económica, pseudoinversa, subespacios y Tikhonov.
-- Optimización del acumulador exacto con producto temporal disperso: hasta 5.09× en los casos medidos frente a la línea base D-HF2 (sin superioridad general ni aceleración universal).
-- Consumidores R y Python del mismo motor; ejemplos completos y experimentos de composición EQUDIF–NumAlg y vMAR–NumAlg.
-- Linux: 16/16 CTest Release, 16/16 sanitizadores, 16/16 mantisa binary64; 262144 transiciones, 4096 redondeos, 2521 raíces comparadas con el acumulador histórico. 1084 contrastes espectrales y 52 pruebas Python. 230 valores diferenciales y 79 de composición idénticos.
+- Aritmética estructurada, productos exactos por componente, resolución de sistemas invertibles.
+- Complejos: producto hermítico, adjunto, norma, rango, pseudoinversa, mínimos cuadrados, Tikhonov y valores propios hermíticos conforme al contrato.
+- Evidencias de la candidatura: Linux y macOS 60/60 Python y 302/304 solicitudes estructuradas; macOS 16/16 Release y ASan/UBSan, R CMD check Status: OK.
+- Limitación conocida: deficient9 devuelve ERR_NO_CONVERGENCE en rango y pseudoinversa. No hay fallback ni soporte de Schur general, SVD compleja explícita o autodiferenciación general.
 
-**Estado de plataformas:** la versión previa D-HF2 superó macOS y R CMD check sin advertencias. La versión optimizada 1.0.0 se ha validado en Linux C23/Python; la reproducción de 1.0.0 en macOS/R aún no está registrada. Las pruebas de grandes dimensiones, coste sistemático de FFI y portabilidad física ARM se mantienen como investigación futura.
-
-Distribución fuente con wheel Python (requiere biblioteca nativa), paquete R fuente, evidencias y licencias. Sin dependencia de BLAS/LAPACK para el motor. Autor: Rubén Alexander More Valencia. Licencia MIT.
+La distribución 1.1.0 conserva el núcleo publicado 1.0.0. El wheel Python requiere instalar la biblioteca nativa. El paquete R fuente incluye documentación y pruebas; generar el tarball con el procedimiento formal local. [Resultados](RESULTADOS_1_1_0.md) · [Contratos](ESTRUCTURAS_1_1.md). Autor: Rubén Alexander More Valencia. MIT.

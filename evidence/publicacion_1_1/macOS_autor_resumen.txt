@@ -1,0 +1,7 @@
+Resumen del registro comunicado por el investigador (candidatura NA-CX-01; no archivo de log original).
+16/16 Release y 16/16 ASan+UBSan; 262144 transiciones, 4096 redondeos, 2521 raíces.
+47/47 símbolos; 60 pruebas Python OK; 52 casos, 230 valores Python-FFI.
+5/5 experiencias, 79 valores de composición Python-C23.
+302/304 PASS; 184 solicitudes NumPy, 120 casos Fraction (2160 componentes); deficient9 no converge en tres perfiles explícitos.
+R CMD check: Status: OK; testthat OK; 52 casos, 230 valores R-FFI; 5/5 experiencias, 79 valores R-C23.
+Paquete candidato vmar.numalg_1.1.0.9000.tar.gz. Contraste espectral externo 1084, perfil mantisa64 y benchmarks ampliados no ejecutados en esta sesión macOS.

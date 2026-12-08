@@ -1,0 +1,7 @@
+complex PairMatrix(domain='complex', real=((8.0,),), imag=((-1.0,),))
+dual PairMatrix(domain='dual', real=((2.0,),), imag=((-1.0,),))
+split PairMatrix(domain='split', real=((-4.0,),), imag=((-1.0,),))
+solve [[(2-1j)], [(-0.19999999999999996+1.4j)]]
+polar (5.0, 0.9272952180016121)
+eigh [1.0, 3.0]
+dual polynomial PairMatrix(domain='dual', real=((9.0,),), imag=((6.0,),))

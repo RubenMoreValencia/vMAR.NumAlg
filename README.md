@@ -1,10 +1,14 @@
 # vMAR.NumAlg — Álgebra numérica científica
 
-**Versión 1.0.0 | C23 · R · Python | Filosofía DSNeuralRNAS**
+**Versión 1.1.0 | C23 · R · Python | Filosofía DSNeuralRNAS**
 
 Autor: **Dr. Rubén Alexander More Valencia** — Universidad Nacional de Piura, Perú.
 
 [English README](README.en.md) · [Presentación científica](docs/PRESENTACION.md) · [Catálogo de las 44 funciones](docs/API.md) · [Ejemplos](examples/README.md) · [Resultados experimentales](docs/RESULTADOS_1_0_0.md) · [Licencia MIT](LICENSE)
+
+## Novedad: representaciones estructuradas
+
+La ampliación NA-CX-01 incorpora complejos cartesianos y polares escalares, duales y escindidos mediante pares de componentes y bloques reales. No modifica el núcleo 1.0.0 ni la FFI. [Contrato, ejemplos, evidencia y limitaciones](docs/ESTRUCTURAS_1_1.md). Python instalado: 60 pruebas PASS; banco independiente 302/304 (dos solicitudes de un caso de rango deficiente no convergen). En macOS, el investigador reprodujo 16/16 suites Release y ASan/UBSan, 60 pruebas Python, el mismo banco 302/304 y R CMD check: Status: OK (candidatura NA-CX-01). Véase [evidencia de la versión 1.1.0](docs/RESULTADOS_1_1_0.md). La evidencia histórica siguiente corresponde a 1.0.0.
 
 ## ¿Qué es NumAlg y qué aporta?
 
@@ -95,7 +99,7 @@ El wheel es un consumidor portable Python, **no contiene** el motor binario. Ins
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install --no-deps distribution/python/vmar_numalg-1.0.0-py3-none-any.whl
+python -m pip install --no-deps distribution/python/vmar_numalg-1.1.0-py3-none-any.whl
 # Linux: libvmar_numalg.so; macOS: libvmar_numalg.dylib
 export VMAR_NUMALG_LIBRARY_PATH="$(find "$PWD/stage" -type f \( -name libvmar_numalg.so -o -name libvmar_numalg.dylib \) | head -n 1)"
 python examples/python/todas_las_operaciones.py
@@ -112,7 +116,7 @@ print(na.lstsq(F, [2, 4]))  # aproximadamente [[1], [1], [2]]
 print(na.basis(F, space="right_null"))
 ```
 
-No es necesario NumPy para utilizar la API. Las matrices se representan como listas de filas, las permutaciones comienzan en cero y las funciones de resolución devuelven matrices incluso para un RHS vectorial. El cuaderno [NumAlg 1.0.0 en Colab](examples/NumAlg_1_0_0_Colab.ipynb) contiene la preparación y demostraciones; no se ha ejecutado en un runtime Colab real.
+No es necesario NumPy para utilizar la API. Las matrices se representan como listas de filas, las permutaciones comienzan en cero y las funciones de resolución devuelven matrices incluso para un RHS vectorial. El cuaderno [NumAlg 1.0.0 en Colab](examples/NumAlg_1_0_0_Colab.ipynb) es histórico y requiere el ZIP original 1.0.0; para esta extensión usar `examples/python/estructuras.py`.
 
 ### R y RStudio (R >= 4.2)
 
@@ -140,6 +144,35 @@ na_lstsq(motor, F, c(2, 4))
 ```
 
 Para documentación generada formalmente, pruebas testthat, instalación aislada y `R CMD check`, usar el procedimiento de validación reproducible de la sección siguiente. La API R de alto nivel convierte las permutaciones a base uno, a diferencia del protocolo FFI plano. Las cadenas de error mantienen la ortografía española mediante escapes Unicode portables. El ejemplo [todas las operaciones en R](examples/R/todas_las_operaciones.R) acompaña la API.
+
+## Nuevas capacidades NA-CX-01 (1.1.0)
+
+```python
+from vmar_numalg import NumAlg
+na = NumAlg()
+cx = na.structured("complex")
+A = cx.cartesian([[1+1j, 0], [0, 2-1j]])
+b = cx.cartesian([[3+1j], [1+3j]])
+print(cx.solve(A, b).as_complex())  # aproximadamente [[2-1j], [-0.2+1.4j]]
+print(cx.to_polar(cx.from_polar(5, 0.9272952180016122)))
+dual = na.structured("dual")
+x = dual.pair([[3]], [[1]])
+print(dual.gemm(x, x))  # 9 + 6 epsilon
+```
+
+```r
+library(vmar.numalg)
+motor <- na_abrir()
+cx <- na_estructurada(motor, "complex")
+A <- cx$cartesian(diag(c(1+1i, 2-1i)))
+b <- cx$cartesian(matrix(c(3+1i, 1+3i), 2, 1))
+print(cx$as_complex(cx$solve(A, b)))
+dual <- na_estructurada(motor, "dual")
+x <- dual$pair(matrix(3, 1, 1), matrix(1, 1, 1))
+print(dual$gemm(x, x))
+```
+
+El dominio `split` completa los tres contextos. Para probarlos después de instalar el motor: `sh scripts/validar_estructuras.sh`. El banco externo requiere NumPy y registra expresamente la no convergencia de dos solicitudes sobre `deficient9`. Los ejemplos completos están en [Python](examples/python/estructuras.py), [R](examples/R/estructuras.R) y [C23 directo](examples/structured.c). El núcleo nativo conserva las mismas 44 operaciones y la misma FFI; no existe una API C23 compleja nueva. [Contratos y límites](docs/ESTRUCTURAS_1_1.md).
 
 ## ¿Qué problemas puede resolver?
 
@@ -175,7 +208,7 @@ También se observaron regresiones de tiempo en algunos casos (LU 32×32 y Chole
 | Composición C23–Python | 5 experiencias, 79 valores bit a bit |
 | D-HF2 vs 1.0.0 | CSV FFI y nueve estados Hilbert idénticos |
 
-Los datos, parches y registros originales se conservan en [`evidence/Final_linux`](evidence/Final_linux/). La versión D-HF2 anterior fue validada en macOS, Python y RStudio por el investigador, con `R CMD check: Status: OK`, 52 solicitudes/230 valores R–FFI y cinco experiencias/79 valores. **La nueva versión optimizada 1.0.0 está validada en Linux C23/Python; la reproducción de esa versión en macOS y R permanece pendiente.** Las evidencias históricas no se presentan como si correspondieran a una nueva ejecución R.
+Los datos, parches y registros originales se conservan en [`evidence/Final_linux`](evidence/Final_linux/). La versión D-HF2 anterior fue validada en macOS, Python y RStudio por el investigador, con `R CMD check: Status: OK`, 52 solicitudes/230 valores R–FFI y cinco experiencias/79 valores. **La ejecución macOS de NA-CX-01 reprodujo el mismo núcleo optimizado sin cambios, incluidos sanitizadores y R CMD check.** Las evidencias históricas no se presentan como si correspondieran a una nueva ejecución R.
 
 ## Validación reproducible de esta distribución
 
@@ -193,7 +226,7 @@ NA_COMPARE_SPECTRAL=1 CC=clang sh scripts/validar_mantisa64.sh
 sh scripts/validar_R.sh
 ```
 
-En una máquina sin las dependencias de referencia, se pueden omitir los indicadores externos, pero los controles omitidos no se contabilizan como aprobados. Instalar roxygen2 y testthat con `install.packages(c("roxygen2", "testthat"))` si faltan. El script R reconstruye formalmente la documentación en una copia temporal, instala en `build-evidence/R-library`, ejecuta `R CMD check` y genera el tarball `build-evidence/vmar.numalg_1.0.0.tar.gz` solo al superar la comprobación. Los `.Rd` incluidos son candidatos y se regeneran desde las etiquetas roxygen, no son la prueba de una ejecución 1.0.0 de roxygen2 en Linux.
+En una máquina sin las dependencias de referencia, se pueden omitir los indicadores externos, pero los controles omitidos no se contabilizan como aprobados. Instalar roxygen2 y testthat con `install.packages(c("roxygen2", "testthat"))` si faltan. El script R reconstruye formalmente la documentación en una copia temporal, instala en `build-evidence/R-library`, ejecuta `R CMD check` y genera el tarball `build-evidence/vmar.numalg_1.1.0.tar.gz` solo al superar la comprobación. Los `.Rd` incluidos son candidatos y se regeneran desde las etiquetas roxygen, no son la prueba de una nueva ejecución de roxygen2 de la distribución final 1.1.0 en Linux.
 
 Para utilizar desde RStudio el paquete instalado por ese procedimiento (en lugar de la instalación `stage`):
 
@@ -224,8 +257,8 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 | Ruta | Contenido |
 |---|---|
 | `src/`, `include/` | Motor C23 y contratos públicos |
-| `bindings/python/`, `distribution/python/` | Consumidor Python fuente y wheel 1.0.0 |
-| `bindings/R/` | Paquete R fuente 1.0.0 con roxygen y testthat |
+| `bindings/python/`, `distribution/python/` | Consumidor Python fuente y wheel 1.1.0 |
+| `bindings/R/` | Paquete R fuente 1.1.0 con roxygen y testthat |
 | `examples/` | Consumidores C23, ejemplos de todas las operaciones R/Python y Colab |
 | `experiments/` | Composiciones científicas y fuentes fijadas |
 | `tests/`, `reference/` | Pruebas y oráculos independientes |
@@ -235,8 +268,8 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 
 ## Evolución, autoría y licencia
 
-MP-F2-Final entrega una primera versión operacional para la publicación por el autor. MP-RG-001 conserva la consulta de fuentes oficiales antes de nuevas ampliaciones. MP-RG-002 establece que la investigación posterior se incorpore por versionado: correcciones compatibles 1.0.x, ampliaciones compatibles 1.x.0 y cambios incompatibles 2.0.0. Se preserva el protocolo FFI v1 y las firmas públicas de la versión; no se ofrece garantía de ABI binaria entre plataformas o compiladores no validados.
+MP-F2-Final entregó la versión 1.0.0, publicada en GitHub. NA-CX-01 amplía esa misma biblioteca en la versión 1.1.0, preparada para actualizar el repositorio existente. MP-RG-001 conserva la consulta de fuentes oficiales antes de nuevas ampliaciones. MP-RG-002 establece que la investigación posterior se incorpore por versionado: correcciones compatibles 1.0.x, ampliaciones compatibles 1.x.0 y cambios incompatibles 2.0.0. Se preserva el protocolo FFI v1 y las firmas públicas de la versión; no se ofrece garantía de ABI binaria entre plataformas o compiladores no validados.
 
-**Referencia sugerida:** More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical Algebra (versión 1.0.0)* [Software]. Filosofía DSNeuralRNAS, Universidad Nacional de Piura. Véase [CITATION.cff](CITATION.cff). Sin DOI asignado en esta distribución.
+**Referencia sugerida:** More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical Algebra and Structured Algebras (versión 1.1.0)* [Software]. Filosofía DSNeuralRNAS, Universidad Nacional de Piura. Véase [CITATION.cff](CITATION.cff). Sin DOI asignado en esta distribución.
 
-Licencia [MIT](LICENSE); las fuentes fijadas de los experimentos mantienen sus licencias originales. Para publicar esta carpeta en GitHub, consultar [PUBLICACION.md](docs/PUBLICACION.md). La biblioteca y sus consumidores se distribuyen aquí como código fuente y wheel; no se afirma que estén publicados en GitHub, CRAN o PyPI antes de que el autor realice esa publicación.
+Licencia [MIT](LICENSE); las fuentes fijadas de los experimentos mantienen sus licencias originales. Para publicar esta carpeta en GitHub, consultar [PUBLICACION.md](docs/PUBLICACION.md). La biblioteca y sus consumidores se distribuyen aquí como código fuente y wheel. La versión 1.0.0 está publicada en GitHub; esta distribución 1.1.0 se entrega para que el autor actualice el mismo repositorio. No se declara publicación en CRAN ni PyPI.

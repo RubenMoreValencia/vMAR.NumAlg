@@ -1,6 +1,8 @@
 # vMAR.NumAlg — Scientific numerical algebra
 
-**Version 1.0.0 | C23 · R · Python | DSNeuralRNAS philosophy**
+**Version 1.1.0 | C23 · R · Python**
+
+Structured algebras: complex (including scalar polar coordinates), dual and split-complex; same real core and FFI. See [contract and evidence](docs/ESTRUCTURAS_1_1.md). The author reproduced the NA-CX-01 candidate on macOS: 16/16 native Release and sanitizer suites, 60 Python tests, 302/304 structured requests and R CMD check Status: OK. See [1.1.0 evidence](docs/RESULTADOS_1_1_0.md). Historical evidence below refers to 1.0.0.
 
 Author: **Rubén Alexander More Valencia** — Universidad Nacional de Piura, Peru.
 
@@ -26,7 +28,7 @@ External CMake consumers link `vmar::vmar_numalg` after `find_package(vmar_numal
 Python (>=3.10): install the pure-Python wheel into your chosen environment and point to the installed shared library. The wheel does not bundle the native engine.
 
 ```sh
-python -m pip install --no-deps distribution/python/vmar_numalg-1.0.0-py3-none-any.whl
+python -m pip install --no-deps distribution/python/vmar_numalg-1.1.0-py3-none-any.whl
 export VMAR_NUMALG_LIBRARY_PATH="$(find "$PWD/stage" -type f \( -name libvmar_numalg.so -o -name libvmar_numalg.dylib \) | head -n 1)"
 python examples/python/todas_las_operaciones.py
 ```
@@ -55,7 +57,7 @@ Use `scripts/validar_R.sh` after the native/Python validation for formal roxygen
 
 The selected optimization materializes at most five active limbs for a temporary product instead of constructing a 134-limb temporary magnitude; the permanent exact accumulator retains its full capacity. Paired Linux measurements against the validated D-HF2 baseline found speedups of 4.05× for the 16,384-element dot product, 5.09× for the L2 norm, 3.35× for GEMM 128×128, 4.47× for QRCP 64×32 and 1.54× for SVD 32×32. Not every operation improved; the full CSVs preserve slower observations as well. These are self-comparisons on the measured cases, not general superiority claims over external libraries.
 
-Linux evidence: all 16 CTest suites passed in Release, ASan/UBSan and the forced binary64-mantissa profile; 262,144 exact-accumulator transitions, 4,096 rounds, 2,521 square roots, 1,084 external spectral checks, 52 installed Python tests, 230 bitwise transport values and five scientific composition experiments (79 values) passed. See `evidence/Final_linux` for original records. The D-HF2 predecessor passed macOS and R CMD check with Status: OK. The optimized 1.0.0 release still requires physical macOS/R reproduction; do not conflate historical R evidence with a new release run.
+Linux evidence: all 16 CTest suites passed in Release, ASan/UBSan and the forced binary64-mantissa profile; 262,144 exact-accumulator transitions, 4,096 rounds, 2,521 square roots, 1,084 external spectral checks, 52 installed Python tests, 230 bitwise transport values and five scientific composition experiments (79 values) passed. See `evidence/Final_linux` for original records. The D-HF2 predecessor passed macOS and R CMD check with Status: OK. The author reproduced the unchanged optimized core on macOS with the NA-CX-01 candidate. The final release metadata has not been rechecked with R in this environment.
 
 ## Scientific use and contracts
 
@@ -65,4 +67,20 @@ Native operations use explicit capacities and workspace. The FFI manages tempora
 
 ## Citation and evolution
 
-More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical Algebra (version 1.0.0)* [Software]. DSNeuralRNAS philosophy, Universidad Nacional de Piura. See `CITATION.cff`. MIT license; pinned source licenses remain in the composition experiments. Future improvements are released by version, not by reopening completed development stages. This distribution is ready for the author's repository upload; GitHub/CRAN/PyPI publication is not asserted.
+More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical Algebra and Structured Algebras (version 1.1.0)* [Software]. DSNeuralRNAS philosophy, Universidad Nacional de Piura. See `CITATION.cff`. MIT license; pinned source licenses remain in the composition experiments. Future improvements are released by version, not by reopening completed development stages. Version 1.0.0 is published on GitHub. This 1.1.0 distribution is ready for the author to update the existing repository; no new remote release or CRAN/PyPI publication is asserted.
+
+## Structured algebra quickstart (1.1.0)
+
+```python
+from vmar_numalg import NumAlg
+na = NumAlg()
+cx = na.structured("complex")
+A = cx.cartesian([[1+1j, 0], [0, 2-1j]])
+b = cx.cartesian([[3+1j], [1+3j]])
+print(cx.solve(A, b).as_complex())
+d = na.structured("dual")
+x = d.pair([[3]], [[1]])
+print(d.gemm(x, x))  # 9 + 6 epsilon
+```
+
+R users call `na_estructurada(motor, "complex")`; see [R examples](examples/R/estructuras.R). Direct C23 consumers build structured real blocks as in [structured.c](examples/structured.c). The native signatures and FFI are unchanged. Known limitation: the two `deficient9` requests do not converge; no fallback is used. [Contract](docs/ESTRUCTURAS_1_1.md) · [Evidence](docs/RESULTADOS_1_1_0.md).

@@ -1,0 +1,73 @@
+[  1%] Building C object CMakeFiles/vmar_numalg.dir/src/numalg.c.o
+[  3%] Building C object CMakeFiles/vmar_numalg.dir/src/exact.c.o
+[  5%] Building C object CMakeFiles/vmar_numalg.dir/src/linear.c.o
+[  7%] Building C object CMakeFiles/exact_equivalence.dir/tests/exact_equivalence.c.o
+[  9%] Building C object CMakeFiles/exact_equivalence.dir/tests/exact_reference_renamed.c.o
+[ 11%] Building C object CMakeFiles/vmar_numalg.dir/src/spectral.c.o
+[ 13%] Building C object CMakeFiles/exact_equivalence.dir/src/exact.c.o
+[ 15%] Building C object CMakeFiles/vmar_numalg.dir/src/ffi.c.o
+[ 17%] Linking C executable exact_equivalence
+[ 17%] Built target exact_equivalence
+[ 19%] Linking C shared library libvmar_numalg.so
+[ 19%] Built target vmar_numalg
+[ 21%] Building C object CMakeFiles/fixtures.dir/tests/fixtures.c.o
+[ 23%] Building C object CMakeFiles/frontiers.dir/tests/frontiers.c.o
+[ 25%] Building C object CMakeFiles/contracts.dir/tests/contracts.c.o
+[ 27%] Building C object CMakeFiles/random_cases.dir/tests/random_cases.c.o
+[ 29%] Linking C executable contracts
+[ 31%] Building C object CMakeFiles/frontiers.dir/src/exact.c.o
+[ 33%] Linking C executable fixtures
+[ 33%] Built target contracts
+[ 33%] Built target fixtures
+[ 35%] Building C object CMakeFiles/linear_reference.dir/tests/linear_reference.c.o
+[ 37%] Building C object CMakeFiles/linear_contracts.dir/tests/linear_contracts.c.o
+[ 39%] Linking C executable frontiers
+[ 39%] Built target frontiers
+[ 41%] Building C object CMakeFiles/linear_workspace.dir/tests/linear_workspace.c.o
+[ 43%] Linking C executable linear_contracts
+[ 43%] Built target linear_contracts
+[ 45%] Building C object CMakeFiles/linear_quality_exact.dir/tests/linear_quality_exact.c.o
+[ 47%] Linking C executable linear_reference
+[ 49%] Linking C executable linear_workspace
+[ 49%] Built target linear_reference
+[ 50%] Building C object CMakeFiles/linear_division_exact.dir/tests/linear_division_exact.c.o
+[ 50%] Built target linear_workspace
+[ 52%] Building C object CMakeFiles/linear_factor_bank.dir/tests/linear_factor_bank.c.o
+[ 54%] Linking C executable linear_factor_bank
+[ 54%] Built target linear_factor_bank
+[ 56%] Building C object CMakeFiles/spectral_contracts.dir/tests/spectral_contracts.c.o
+[ 58%] Linking C executable spectral_contracts
+[ 60%] Linking C executable linear_division_exact
+[ 60%] Built target spectral_contracts
+[ 60%] Built target linear_division_exact
+[ 62%] Building C object CMakeFiles/spectral_workspace.dir/tests/spectral_workspace.c.o
+[ 64%] Building C object CMakeFiles/spectral_bank.dir/tests/spectral_bank.c.o
+[ 66%] Linking C executable spectral_workspace
+[ 66%] Built target spectral_workspace
+[ 68%] Linking C executable linear_quality_exact
+[ 70%] Building C object CMakeFiles/numalg_bench.dir/benchmarks/bench.c.o
+[ 72%] Linking C executable spectral_bank
+[ 72%] Built target linear_quality_exact
+[ 72%] Built target spectral_bank
+[ 74%] Building C object CMakeFiles/numalg_adversarial.dir/benchmarks/adversarial.c.o
+[ 76%] Building C object CMakeFiles/numalg_hilbert.dir/benchmarks/hilbert.c.o
+[ 78%] Linking C executable numalg_adversarial
+[ 80%] Linking C executable numalg_hilbert
+[ 82%] Linking C executable numalg_bench
+[ 82%] Built target numalg_adversarial
+[ 82%] Built target numalg_hilbert
+[ 82%] Built target numalg_bench
+[ 84%] Building C object CMakeFiles/numalg_bench_B.dir/benchmarks/bench_linear.c.o
+[ 86%] Building C object CMakeFiles/numalg_bench_C.dir/benchmarks/bench_spectral.c.o
+[ 88%] Building C object CMakeFiles/ffi_reference.dir/examples/consumer_D.c.o
+[ 90%] Linking C executable numalg_bench_B
+[ 92%] Linking C executable numalg_bench_C
+[ 92%] Built target numalg_bench_B
+[ 94%] Building C object CMakeFiles/ffi_contracts.dir/tests/ffi_contracts.c.o
+[ 96%] Linking C executable ffi_reference
+[ 96%] Built target numalg_bench_C
+[ 96%] Built target ffi_reference
+[ 98%] Linking C executable ffi_contracts
+[ 98%] Built target ffi_contracts
+[100%] Linking C executable random_cases
+[100%] Built target random_cases
