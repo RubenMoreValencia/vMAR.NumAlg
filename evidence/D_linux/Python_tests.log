@@ -1,0 +1,57 @@
+test_add_mat (test_numalg.NumAlgTests.test_add_mat) ... ok
+test_add_vec (test_numalg.NumAlgTests.test_add_vec) ... ok
+test_axpy (test_numalg.NumAlgTests.test_axpy) ... ok
+test_bad_dimensions (test_numalg.NumAlgTests.test_bad_dimensions) ... ok
+test_basis (test_numalg.NumAlgTests.test_basis) ... ok
+test_catalogue (test_numalg.NumAlgTests.test_catalogue) ... ok
+test_cholesky (test_numalg.NumAlgTests.test_cholesky) ... ok
+test_cholesky_solve (test_numalg.NumAlgTests.test_cholesky_solve) ... ok
+test_copy_mat (test_numalg.NumAlgTests.test_copy_mat) ... ok
+test_copy_vec (test_numalg.NumAlgTests.test_copy_vec) ... ok
+test_distance_l2 (test_numalg.NumAlgTests.test_distance_l2) ... ok
+test_dot (test_numalg.NumAlgTests.test_dot) ... ok
+test_eigh (test_numalg.NumAlgTests.test_eigh) ... ok
+test_explicit_path (test_numalg.NumAlgTests.test_explicit_path) ... ok
+test_extreme_scales (test_numalg.NumAlgTests.test_extreme_scales) ... ok
+test_ffi_native_errors (test_numalg.NumAlgTests.test_ffi_native_errors) ... ok
+test_gemm (test_numalg.NumAlgTests.test_gemm) ... ok
+test_gemv (test_numalg.NumAlgTests.test_gemv) ... ok
+test_linear_workspace_required (test_numalg.NumAlgTests.test_linear_workspace_required) ... ok
+test_lstsq (test_numalg.NumAlgTests.test_lstsq) ... ok
+test_lu (test_numalg.NumAlgTests.test_lu) ... ok
+test_lu_logdet (test_numalg.NumAlgTests.test_lu_logdet) ... ok
+test_lu_rcond_inf (test_numalg.NumAlgTests.test_lu_rcond_inf) ... ok
+test_lu_refine (test_numalg.NumAlgTests.test_lu_refine) ... ok
+test_lu_solve (test_numalg.NumAlgTests.test_lu_solve) ... ok
+test_no_partial_input_mutation (test_numalg.NumAlgTests.test_no_partial_input_mutation) ... ok
+test_norm_frobenius (test_numalg.NumAlgTests.test_norm_frobenius) ... ok
+test_norm_l1 (test_numalg.NumAlgTests.test_norm_l1) ... ok
+test_norm_l2 (test_numalg.NumAlgTests.test_norm_l2) ... ok
+test_norm_linf (test_numalg.NumAlgTests.test_norm_linf) ... ok
+test_outer (test_numalg.NumAlgTests.test_outer) ... ok
+test_pinv (test_numalg.NumAlgTests.test_pinv) ... ok
+test_project (test_numalg.NumAlgTests.test_project) ... ok
+test_qr_form_q (test_numalg.NumAlgTests.test_qr_form_q) ... ok
+test_qr_lstsq (test_numalg.NumAlgTests.test_qr_lstsq) ... ok
+test_qr_project (test_numalg.NumAlgTests.test_qr_project) ... ok
+test_qr_rank (test_numalg.NumAlgTests.test_qr_rank) ... ok
+test_qrcp (test_numalg.NumAlgTests.test_qrcp) ... ok
+test_rank (test_numalg.NumAlgTests.test_rank) ... ok
+test_scale_mat (test_numalg.NumAlgTests.test_scale_mat) ... ok
+test_scale_vec (test_numalg.NumAlgTests.test_scale_vec) ... ok
+test_solution_quality (test_numalg.NumAlgTests.test_solution_quality) ... ok
+test_solve (test_numalg.NumAlgTests.test_solve) ... ok
+test_spectral_workspace_required (test_numalg.NumAlgTests.test_spectral_workspace_required) ... ok
+test_sub_mat (test_numalg.NumAlgTests.test_sub_mat) ... ok
+test_sub_vec (test_numalg.NumAlgTests.test_sub_vec) ... ok
+test_svd (test_numalg.NumAlgTests.test_svd) ... ok
+test_tikhonov (test_numalg.NumAlgTests.test_tikhonov) ... ok
+test_transpose (test_numalg.NumAlgTests.test_transpose) ... ok
+test_tri_solve (test_numalg.NumAlgTests.test_tri_solve) ... ok
+test_workspace_required (test_numalg.NumAlgTests.test_workspace_required) ... ok
+test_zero_rank (test_numalg.NumAlgTests.test_zero_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 0.006s
+
+OK

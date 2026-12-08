@@ -1,0 +1,19 @@
+[ 11%] Built target vmar_numalg
+[ 16%] Built target fixtures
+[ 21%] Built target contracts
+[ 26%] Built target random_cases
+[ 33%] Built target frontiers
+[ 38%] Built target linear_reference
+[ 42%] Built target linear_contracts
+[ 47%] Built target linear_workspace
+[ 52%] Built target linear_quality_exact
+[ 57%] Built target linear_division_exact
+[ 61%] Built target linear_factor_bank
+[ 66%] Built target spectral_contracts
+[ 71%] Built target spectral_workspace
+[ 76%] Built target spectral_bank
+[ 80%] Built target numalg_bench
+[ 85%] Built target numalg_adversarial
+[ 90%] Built target numalg_hilbert
+[ 95%] Built target numalg_bench_B
+[100%] Built target numalg_bench_C

@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.21)
+project(numalg_composition_D LANGUAGES C)
+set(CMAKE_C_STANDARD 23)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+find_package(vmar_numalg CONFIG REQUIRED)
+# Selected immutable source subsets, not installed and not linked to NumAlg.
+add_library(pinned_curvature STATIC pinned/vMAR/src/vmar_curvature.c)
+target_include_directories(pinned_curvature PUBLIC pinned/vMAR/include)
+add_library(pinned_equdif STATIC pinned/vMAR.EQUDIF/src/expression.c pinned/vMAR.EQUDIF/src/problem.c pinned/vMAR.EQUDIF/src/solver.c)
+target_include_directories(pinned_equdif PUBLIC pinned/vMAR.EQUDIF/include)
+add_executable(compose_D compose_D.c)
+target_link_libraries(compose_D PRIVATE vmar::vmar_numalg pinned_curvature pinned_equdif m)
+foreach(t pinned_curvature pinned_equdif compose_D)
+ target_compile_options(${t} PRIVATE -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off)
+endforeach()
+# Strict consumer; pinned source warning policy remains that of its own project.
+target_compile_options(compose_D PRIVATE -Werror)

@@ -1,0 +1,53 @@
+id,op,status,resultado,criterio,pass_oracle
+N01,l2,OK,"""0x1.4000000000000p+2""",bit exacto / status,True
+N02,l2,OK,"""0x1.0000000000000p+600""",bit exacto / status,True
+N03,l2,OK,"""0x1.0000000000000p-600""",bit exacto / status,True
+N04,l2,OK,"""0x1.d8f9811335b57p+664""",bit exacto / status,True
+N05,l2,OK,"""0x1.151f68876f410p-664""",bit exacto / status,True
+N06,l2,OK,"""0x0.0000000000001p-1022""",bit exacto / status,True
+N07,l2,ERR_RANGE,null,bit exacto / status,True
+N08,l2,OK,"""0x0.0p+0""",bit exacto / status,True
+N09,l1,OK,"""0x1.c000000000000p+2""",bit exacto / status,True
+N10,l1,ERR_RANGE,null,bit exacto / status,True
+N11,linf,OK,"""0x1.0000000000000p+2""",bit exacto / status,True
+N12,l2,ERR_NONFINITE,null,bit exacto / status,True
+N13,l1,ERR_NONFINITE,null,bit exacto / status,True
+N14,l1,OK,"""0x1.0000000000000p+0""",bit exacto / status,True
+N15,l1,OK,"""0x1.0000000000002p+0""",bit exacto / status,True
+D01,dot,OK,"""0x1.0000000000000p+0""",bit exacto / status,True
+D02,dot,OK,"""0x1.0000000000000p+0""",bit exacto / status,True
+D03,dot,OK,"""0x1.0000000000000p+1""",bit exacto / status,True
+D04,dot,OK,"""0x0.0p+0""",bit exacto / status,True
+D05,dot,OK,"""-0x0.0p+0""",bit exacto / status,True
+D06,dot,OK,"""0x0.0000000000001p-1022""",bit exacto / status,True
+D07,dot,ERR_RANGE,null,bit exacto / status,True
+D08,dot,ERR_NONFINITE,null,bit exacto / status,True
+D09,dot,OK,"""0x1.8000000000000p+3""",bit exacto / status,True
+D10,dot,OK,"""0x0.0p+0""",bit exacto / status,True
+S01,distance,OK,"""0x1.4000000000000p+2""",bit exacto / status,True
+S02,distance,ERR_RANGE,null,bit exacto / status,True
+S03,distance,OK,"""0x0.0000000000001p-1022""",bit exacto / status,True
+S04,distance,OK,"""0x0.0p+0""",bit exacto / status,True
+S05,distance,OK,"""0x1.d8f9811335b57p+664""",bit exacto / status,True
+S06,distance,OK,"""0x1.151f68876f410p-664""",bit exacto / status,True
+V01,copy,OK,"[""-0x0.0p+0"", ""0x1.0000000000000p+0"", ""0x0.0000000000001p-1022""]",bit exacto / status,True
+V02,scale,OK,"[""0x1.0000000000000p+2"", ""-0x1.8000000000000p+2""]",bit exacto / status,True
+V03,scale,ERR_RANGE,null,bit exacto / status,True
+V04,add,OK,"[""0x1.0000000000000p+2"", ""0x1.8000000000000p+2""]",bit exacto / status,True
+V05,sub,OK,"[""-0x1.0000000000000p+1"", ""-0x1.0000000000000p+1""]",bit exacto / status,True
+V06,axpy,OK,"[""0x1.fffffffffffffp+1023""]",bit exacto / status,True
+V07,axpy,ERR_NONFINITE,null,bit exacto / status,True
+V08,outer,OK,"[[""0x1.8000000000000p+1"", ""0x1.0000000000000p+2"", ""0x1.4000000000000p+2""], [""0x1.8000000000000p+2"", ""0x1.0000000000000p+3"", ""0x1.4000000000000p+3""]]",bit exacto / status,True
+V09,outer,ERR_RANGE,null,bit exacto / status,True
+V10,add,ERR_RANGE,null,bit exacto / status,True
+M01,gemv,OK,"[""-0x1.0000000000000p+1"", ""-0x1.0000000000000p+1""]",bit exacto / status,True
+M02,gemm,OK,"[[""-0x1.0000000000000p+1"", ""0x1.0000000000000p+2""], [""-0x1.0000000000000p+1"", ""0x1.a000000000000p+3""]]",bit exacto / status,True
+M03,gemm,OK,"[[""0x1.0000000000000p+0""]]",bit exacto / status,True
+M04,transpose,OK,"[[""0x1.0000000000000p+0"", ""0x1.0000000000000p+2""], [""-0x0.0p+0"", ""0x1.4000000000000p+2""], [""0x1.8000000000000p+1"", ""0x1.8000000000000p+2""]]",bit exacto / status,True
+M05,frobenius,OK,"""0x1.4000000000000p+2""",bit exacto / status,True
+M06,gemv,ERR_RANGE,null,bit exacto / status,True
+M07,gemm,ERR_NONFINITE,null,bit exacto / status,True
+M08,copy_mat,OK,"[[""-0x0.0p+0"", ""0x1.0000000000000p+0""], [""0x1.0000000000000p+1"", ""0x1.8000000000000p+1""]]",bit exacto / status,True
+M09,scale_mat,OK,"[[""-0x1.0000000000000p+1"", ""-0x1.0000000000000p+2""], [""-0x1.8000000000000p+2"", ""-0x1.0000000000000p+3""]]",bit exacto / status,True
+M10,add_mat,OK,"[[""0x1.0000000000000p+2"", ""0x1.8000000000000p+2""]]",bit exacto / status,True
+M11,sub_mat,OK,"[[""-0x1.0000000000000p+1"", ""-0x1.0000000000000p+1""]]",bit exacto / status,True

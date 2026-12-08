@@ -1,0 +1,4 @@
+# NA-F1-B candidato
+Verificar primero `shasum -a 256 -c SHA256SUMS`. Ejecutar en copia si se desea conservar evidencia original.
+
+Python: `python3 -m venv .venv`; `source .venv/bin/activate`; `python -m pip install numpy==2.3.5 scipy==1.17.0`; `python banco.py`. Versiones probadas Python 3.13.5; si no hay wheels para el entorno usar Python compatible. Las cifras de Hilbert pueden variar por BLAS/plataforma; los criterios son los del banco, no identidad CSV. RStudio: `source("oraculo_R.R", encoding="UTF-8")` desde carpeta NA-F1-B. R no ejecutado aquí. C23: `clang -std=c2x -Wall -Wextra -Werror -pedantic -x c -fsyntax-only numalg_linear_contract.h`. No enlaza ni ejecuta NumAlg. El encabezado A es copia sin cambios. Banco de contratos es diseño, no pruebas ejecutadas. No se crea repo ni motor.

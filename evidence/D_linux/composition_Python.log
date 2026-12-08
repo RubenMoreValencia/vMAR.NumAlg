@@ -1,0 +1,6 @@
+E01 PASS Python: EQUDIF samples + NumAlg weights
+E02 PASS Python: vMAR Hessian + NumAlg eigensystem
+E03 PASS Python: same sealed Hilbert confirmed states
+E04 PASS Python: redundant Jacobian
+E05 PASS Python: Tikhonov with two noise directions
+PASS composición Python-C23: 5/5 experiencias; 79 valores bit a bit

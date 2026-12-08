@@ -1,0 +1,29 @@
+{
+  "version": "0.4.0-dev",
+  "baseline_C": {
+    "changed": 7,
+    "identical": 207
+  },
+  "native_api": 44,
+  "ffi_symbols": 3,
+  "native_historical_checks": 2256,
+  "new_ffi_cases": 52,
+  "ffi_values": 230,
+  "ffi_contracts": 40,
+  "native_cases_total": 2348,
+  "ctest_release": "15/15",
+  "ctest_sanitizers": "15/15",
+  "ctest_mantissa64": "15/15",
+  "spectral_external": "1084/1084",
+  "hilbert": "9 native states",
+  "python_unittest": "52/52",
+  "python_ffi": "52/52 cases, 230/230 values exact bits",
+  "composition": "5/5 C23 and Python, 79/79 values exact bits",
+  "pinned_sources": "10/10 remote blob matches",
+  "R": "prepared_not_executed",
+  "R_exports": 49,
+  "macOS_D": "pending",
+  "integral_script": "interrupted after native install and external spectral; later controls executed separately",
+  "performance": "not remeasured",
+  "publication": "not_started"
+}

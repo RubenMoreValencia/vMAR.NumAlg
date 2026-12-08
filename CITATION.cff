@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this distribution with its exact version and evidence manifest."
+title: "vMAR.NumAlg: Numerical Algebra (MP-F2-Final)"
+authors:
+  - family-names: "More Valencia"
+    given-names: "Rubén Alexander"
+version: "1.0.0"
+license: MIT

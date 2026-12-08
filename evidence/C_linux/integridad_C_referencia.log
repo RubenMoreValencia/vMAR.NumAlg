@@ -1,0 +1,14 @@
+ESPECIFICACION_C.md: OK
+README.md: OK
+banco.py: OK
+banco_contratos.csv: OK
+numalg_contract.h: OK
+numalg_linear_contract.h: OK
+numalg_spectral_contract.h: OK
+oraculo_R.R: OK
+propiedad_C.csv: OK
+regularizacion.csv: OK
+repositorios.csv: OK
+resultados.csv: OK
+resumen.json: OK
+validacion_header.log: OK

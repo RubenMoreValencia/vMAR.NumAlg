@@ -1,0 +1,32 @@
+[  3%] Building C object CMakeFiles/vmar_numalg.dir/src/linear.c.o
+[  6%] Linking C shared library libvmar_numalg.so
+[ 12%] Built target vmar_numalg
+[ 15%] Linking C executable fixtures
+[ 18%] Built target fixtures
+[ 21%] Linking C executable contracts
+[ 24%] Built target contracts
+[ 27%] Linking C executable random_cases
+[ 30%] Built target random_cases
+[ 33%] Linking C executable frontiers
+[ 39%] Built target frontiers
+[ 42%] Linking C executable linear_reference
+[ 45%] Built target linear_reference
+[ 48%] Building C object CMakeFiles/linear_contracts.dir/tests/linear_contracts.c.o
+[ 51%] Linking C executable linear_contracts
+[ 51%] Built target linear_contracts
+[ 54%] Linking C executable linear_workspace
+[ 57%] Built target linear_workspace
+[ 60%] Linking C executable linear_quality_exact
+[ 63%] Built target linear_quality_exact
+[ 66%] Linking C executable linear_division_exact
+[ 69%] Built target linear_division_exact
+[ 72%] Linking C executable linear_factor_bank
+[ 75%] Built target linear_factor_bank
+[ 78%] Linking C executable numalg_bench
+[ 81%] Built target numalg_bench
+[ 84%] Linking C executable numalg_adversarial
+[ 87%] Built target numalg_adversarial
+[ 90%] Linking C executable numalg_hilbert
+[ 93%] Built target numalg_hilbert
+[ 96%] Linking C executable numalg_bench_B
+[100%] Built target numalg_bench_B

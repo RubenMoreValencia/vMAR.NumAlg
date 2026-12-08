@@ -1,0 +1,2379 @@
+Internal ctest changing into directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+UpdateCTestConfiguration  from :/mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/DartConfiguration.tcl
+Parse Config file:/mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/DartConfiguration.tcl
+Parse Config file:/mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/DartConfiguration.tcl
+Test project /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+      Start  1: fixtures
+
+1: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/fixtures
+1: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+1: Test timeout computed to be: 1500
+1: N01 PASS
+1: N02 PASS
+1: N03 PASS
+1: N04 PASS
+1: N05 PASS
+1: N06 PASS
+1: N07 PASS
+1: N08 PASS
+1: N09 PASS
+1: N10 PASS
+1: N11 PASS
+1: N12 PASS
+1: N13 PASS
+1: N14 PASS
+1: N15 PASS
+1: D01 PASS
+1: D02 PASS
+1: D03 PASS
+1: D04 PASS
+1: D05 PASS
+1: D06 PASS
+1: D07 PASS
+1: D08 PASS
+1: D09 PASS
+1: D10 PASS
+1: S01 PASS
+1: S02 PASS
+1: S03 PASS
+1: S04 PASS
+1: S05 PASS
+1: S06 PASS
+1: V01 PASS
+1: V02 PASS
+1: V03 PASS
+1: V04 PASS
+1: V05 PASS
+1: V06 PASS
+1: V07 PASS
+1: V08 PASS
+1: V09 PASS
+1: V10 PASS
+1: M01 PASS
+1: M02 PASS
+1: M03 PASS
+1: M04 PASS
+1: M05 PASS
+1: M06 PASS
+1: M07 PASS
+1: M08 PASS
+1: M09 PASS
+1: M10 PASS
+1: M11 PASS
+1: 52/52 PASS
+ 1/13 Test  #1: fixtures .........................   Passed    0.00 sec
+test 2
+      Start  2: contracts
+
+2: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/contracts
+2: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+2: Test timeout computed to be: 1500
+2: CT-A01 PASS
+2: CT-A02 PASS
+2: CT-A03 PASS
+2: CT-A04 PASS
+2: CT-A05 PASS
+2: CT-A06 PASS
+2: CT-A07 PASS
+2: CT-A08 PASS
+2: CT-A09 PASS
+2: CT-A10 PASS
+2: CT-A11 PASS
+2: CT-A12 PASS
+2: CT-A13 PASS
+2: CT-A14 PASS
+2: CT-A15 PASS
+2: CT-A16 PASS
+2: CT-A17 PASS
+2: CT-A18 PASS
+2: CT-A19 PASS
+2: CT-A20 PASS
+2: CT-A21 PASS
+2: CT-A22 PASS
+2: CT-A23 PASS
+2: CT-A24 PASS
+2: CT-A25 PASS
+2: CT-A26 PASS
+2: CT-A27 PASS
+2: CT-A28 PASS
+2: CT-A29 PASS
+2: CT-A30 PASS
+2: 30/30 PASS
+ 2/13 Test  #2: contracts ........................   Passed    0.00 sec
+test 3
+      Start  3: random_cases
+
+3: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/random_cases
+3: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+3: Test timeout computed to be: 1500
+3: R000_dot PASS
+3: R000_distance PASS
+3: R000_l2 PASS
+3: R000_l1 PASS
+3: R001_dot PASS
+3: R001_distance PASS
+3: R001_l2 PASS
+3: R001_l1 PASS
+3: R002_dot PASS
+3: R002_distance PASS
+3: R002_l2 PASS
+3: R002_l1 PASS
+3: R003_dot PASS
+3: R003_distance PASS
+3: R003_l2 PASS
+3: R003_l1 PASS
+3: R004_dot PASS
+3: R004_distance PASS
+3: R004_l2 PASS
+3: R004_l1 PASS
+3: R005_dot PASS
+3: R005_distance PASS
+3: R005_l2 PASS
+3: R005_l1 PASS
+3: R006_dot PASS
+3: R006_distance PASS
+3: R006_l2 PASS
+3: R006_l1 PASS
+3: R007_dot PASS
+3: R007_distance PASS
+3: R007_l2 PASS
+3: R007_l1 PASS
+3: R008_dot PASS
+3: R008_distance PASS
+3: R008_l2 PASS
+3: R008_l1 PASS
+3: R009_dot PASS
+3: R009_distance PASS
+3: R009_l2 PASS
+3: R009_l1 PASS
+3: R010_dot PASS
+3: R010_distance PASS
+3: R010_l2 PASS
+3: R010_l1 PASS
+3: R011_dot PASS
+3: R011_distance PASS
+3: R011_l2 PASS
+3: R011_l1 PASS
+3: R012_dot PASS
+3: R012_distance PASS
+3: R012_l2 PASS
+3: R012_l1 PASS
+3: R013_dot PASS
+3: R013_distance PASS
+3: R013_l2 PASS
+3: R013_l1 PASS
+3: R014_dot PASS
+3: R014_distance PASS
+3: R014_l2 PASS
+3: R014_l1 PASS
+3: R015_dot PASS
+3: R015_distance PASS
+3: R015_l2 PASS
+3: R015_l1 PASS
+3: R016_dot PASS
+3: R016_distance PASS
+3: R016_l2 PASS
+3: R016_l1 PASS
+3: R017_dot PASS
+3: R017_distance PASS
+3: R017_l2 PASS
+3: R017_l1 PASS
+3: R018_dot PASS
+3: R018_distance PASS
+3: R018_l2 PASS
+3: R018_l1 PASS
+3: R019_dot PASS
+3: R019_distance PASS
+3: R019_l2 PASS
+3: R019_l1 PASS
+3: R020_dot PASS
+3: R020_distance PASS
+3: R020_l2 PASS
+3: R020_l1 PASS
+3: R021_dot PASS
+3: R021_distance PASS
+3: R021_l2 PASS
+3: R021_l1 PASS
+3: R022_dot PASS
+3: R022_distance PASS
+3: R022_l2 PASS
+3: R022_l1 PASS
+3: R023_dot PASS
+3: R023_distance PASS
+3: R023_l2 PASS
+3: R023_l1 PASS
+3: R024_dot PASS
+3: R024_distance PASS
+3: R024_l2 PASS
+3: R024_l1 PASS
+3: R025_dot PASS
+3: R025_distance PASS
+3: R025_l2 PASS
+3: R025_l1 PASS
+3: R026_dot PASS
+3: R026_distance PASS
+3: R026_l2 PASS
+3: R026_l1 PASS
+3: R027_dot PASS
+3: R027_distance PASS
+3: R027_l2 PASS
+3: R027_l1 PASS
+3: R028_dot PASS
+3: R028_distance PASS
+3: R028_l2 PASS
+3: R028_l1 PASS
+3: R029_dot PASS
+3: R029_distance PASS
+3: R029_l2 PASS
+3: R029_l1 PASS
+3: R030_dot PASS
+3: R030_distance PASS
+3: R030_l2 PASS
+3: R030_l1 PASS
+3: R031_dot PASS
+3: R031_distance PASS
+3: R031_l2 PASS
+3: R031_l1 PASS
+3: R032_dot PASS
+3: R032_distance PASS
+3: R032_l2 PASS
+3: R032_l1 PASS
+3: R033_dot PASS
+3: R033_distance PASS
+3: R033_l2 PASS
+3: R033_l1 PASS
+3: R034_dot PASS
+3: R034_distance PASS
+3: R034_l2 PASS
+3: R034_l1 PASS
+3: R035_dot PASS
+3: R035_distance PASS
+3: R035_l2 PASS
+3: R035_l1 PASS
+3: R036_dot PASS
+3: R036_distance PASS
+3: R036_l2 PASS
+3: R036_l1 PASS
+3: R037_dot PASS
+3: R037_distance PASS
+3: R037_l2 PASS
+3: R037_l1 PASS
+3: R038_dot PASS
+3: R038_distance PASS
+3: R038_l2 PASS
+3: R038_l1 PASS
+3: R039_dot PASS
+3: R039_distance PASS
+3: R039_l2 PASS
+3: R039_l1 PASS
+3: R040_dot PASS
+3: R040_distance PASS
+3: R040_l2 PASS
+3: R040_l1 PASS
+3: R041_dot PASS
+3: R041_distance PASS
+3: R041_l2 PASS
+3: R041_l1 PASS
+3: R042_dot PASS
+3: R042_distance PASS
+3: R042_l2 PASS
+3: R042_l1 PASS
+3: R043_dot PASS
+3: R043_distance PASS
+3: R043_l2 PASS
+3: R043_l1 PASS
+3: R044_dot PASS
+3: R044_distance PASS
+3: R044_l2 PASS
+3: R044_l1 PASS
+3: R045_dot PASS
+3: R045_distance PASS
+3: R045_l2 PASS
+3: R045_l1 PASS
+3: R046_dot PASS
+3: R046_distance PASS
+3: R046_l2 PASS
+3: R046_l1 PASS
+3: R047_dot PASS
+3: R047_distance PASS
+3: R047_l2 PASS
+3: R047_l1 PASS
+3: R048_dot PASS
+3: R048_distance PASS
+3: R048_l2 PASS
+3: R048_l1 PASS
+3: R049_dot PASS
+3: R049_distance PASS
+3: R049_l2 PASS
+3: R049_l1 PASS
+3: R050_dot PASS
+3: R050_distance PASS
+3: R050_l2 PASS
+3: R050_l1 PASS
+3: R051_dot PASS
+3: R051_distance PASS
+3: R051_l2 PASS
+3: R051_l1 PASS
+3: R052_dot PASS
+3: R052_distance PASS
+3: R052_l2 PASS
+3: R052_l1 PASS
+3: R053_dot PASS
+3: R053_distance PASS
+3: R053_l2 PASS
+3: R053_l1 PASS
+3: R054_dot PASS
+3: R054_distance PASS
+3: R054_l2 PASS
+3: R054_l1 PASS
+3: R055_dot PASS
+3: R055_distance PASS
+3: R055_l2 PASS
+3: R055_l1 PASS
+3: R056_dot PASS
+3: R056_distance PASS
+3: R056_l2 PASS
+3: R056_l1 PASS
+3: R057_dot PASS
+3: R057_distance PASS
+3: R057_l2 PASS
+3: R057_l1 PASS
+3: R058_dot PASS
+3: R058_distance PASS
+3: R058_l2 PASS
+3: R058_l1 PASS
+3: R059_dot PASS
+3: R059_distance PASS
+3: R059_l2 PASS
+3: R059_l1 PASS
+3: R060_dot PASS
+3: R060_distance PASS
+3: R060_l2 PASS
+3: R060_l1 PASS
+3: R061_dot PASS
+3: R061_distance PASS
+3: R061_l2 PASS
+3: R061_l1 PASS
+3: R062_dot PASS
+3: R062_distance PASS
+3: R062_l2 PASS
+3: R062_l1 PASS
+3: R063_dot PASS
+3: R063_distance PASS
+3: R063_l2 PASS
+3: R063_l1 PASS
+3: R064_dot PASS
+3: R064_distance PASS
+3: R064_l2 PASS
+3: R064_l1 PASS
+3: R065_dot PASS
+3: R065_distance PASS
+3: R065_l2 PASS
+3: R065_l1 PASS
+3: R066_dot PASS
+3: R066_distance PASS
+3: R066_l2 PASS
+3: R066_l1 PASS
+3: R067_dot PASS
+3: R067_distance PASS
+3: R067_l2 PASS
+3: R067_l1 PASS
+3: R068_dot PASS
+3: R068_distance PASS
+3: R068_l2 PASS
+3: R068_l1 PASS
+3: R069_dot PASS
+3: R069_distance PASS
+3: R069_l2 PASS
+3: R069_l1 PASS
+3: R070_dot PASS
+3: R070_distance PASS
+3: R070_l2 PASS
+3: R070_l1 PASS
+3: R071_dot PASS
+3: R071_distance PASS
+3: R071_l2 PASS
+3: R071_l1 PASS
+3: R072_dot PASS
+3: R072_distance PASS
+3: R072_l2 PASS
+3: R072_l1 PASS
+3: R073_dot PASS
+3: R073_distance PASS
+3: R073_l2 PASS
+3: R073_l1 PASS
+3: R074_dot PASS
+3: R074_distance PASS
+3: R074_l2 PASS
+3: R074_l1 PASS
+3: R075_dot PASS
+3: R075_distance PASS
+3: R075_l2 PASS
+3: R075_l1 PASS
+3: R076_dot PASS
+3: R076_distance PASS
+3: R076_l2 PASS
+3: R076_l1 PASS
+3: R077_dot PASS
+3: R077_distance PASS
+3: R077_l2 PASS
+3: R077_l1 PASS
+3: R078_dot PASS
+3: R078_distance PASS
+3: R078_l2 PASS
+3: R078_l1 PASS
+3: R079_dot PASS
+3: R079_distance PASS
+3: R079_l2 PASS
+3: R079_l1 PASS
+3: R080_dot PASS
+3: R080_distance PASS
+3: R080_l2 PASS
+3: R080_l1 PASS
+3: R081_dot PASS
+3: R081_distance PASS
+3: R081_l2 PASS
+3: R081_l1 PASS
+3: R082_dot PASS
+3: R082_distance PASS
+3: R082_l2 PASS
+3: R082_l1 PASS
+3: R083_dot PASS
+3: R083_distance PASS
+3: R083_l2 PASS
+3: R083_l1 PASS
+3: R084_dot PASS
+3: R084_distance PASS
+3: R084_l2 PASS
+3: R084_l1 PASS
+3: R085_dot PASS
+3: R085_distance PASS
+3: R085_l2 PASS
+3: R085_l1 PASS
+3: R086_dot PASS
+3: R086_distance PASS
+3: R086_l2 PASS
+3: R086_l1 PASS
+3: R087_dot PASS
+3: R087_distance PASS
+3: R087_l2 PASS
+3: R087_l1 PASS
+3: R088_dot PASS
+3: R088_distance PASS
+3: R088_l2 PASS
+3: R088_l1 PASS
+3: R089_dot PASS
+3: R089_distance PASS
+3: R089_l2 PASS
+3: R089_l1 PASS
+3: R090_dot PASS
+3: R090_distance PASS
+3: R090_l2 PASS
+3: R090_l1 PASS
+3: R091_dot PASS
+3: R091_distance PASS
+3: R091_l2 PASS
+3: R091_l1 PASS
+3: R092_dot PASS
+3: R092_distance PASS
+3: R092_l2 PASS
+3: R092_l1 PASS
+3: R093_dot PASS
+3: R093_distance PASS
+3: R093_l2 PASS
+3: R093_l1 PASS
+3: R094_dot PASS
+3: R094_distance PASS
+3: R094_l2 PASS
+3: R094_l1 PASS
+3: R095_dot PASS
+3: R095_distance PASS
+3: R095_l2 PASS
+3: R095_l1 PASS
+3: R096_dot PASS
+3: R096_distance PASS
+3: R096_l2 PASS
+3: R096_l1 PASS
+3: R097_dot PASS
+3: R097_distance PASS
+3: R097_l2 PASS
+3: R097_l1 PASS
+3: R098_dot PASS
+3: R098_distance PASS
+3: R098_l2 PASS
+3: R098_l1 PASS
+3: R099_dot PASS
+3: R099_distance PASS
+3: R099_l2 PASS
+3: R099_l1 PASS
+3: R100_dot PASS
+3: R100_distance PASS
+3: R100_l2 PASS
+3: R100_l1 PASS
+3: R101_dot PASS
+3: R101_distance PASS
+3: R101_l2 PASS
+3: R101_l1 PASS
+3: R102_dot PASS
+3: R102_distance PASS
+3: R102_l2 PASS
+3: R102_l1 PASS
+3: R103_dot PASS
+3: R103_distance PASS
+3: R103_l2 PASS
+3: R103_l1 PASS
+3: R104_dot PASS
+3: R104_distance PASS
+3: R104_l2 PASS
+3: R104_l1 PASS
+3: R105_dot PASS
+3: R105_distance PASS
+3: R105_l2 PASS
+3: R105_l1 PASS
+3: R106_dot PASS
+3: R106_distance PASS
+3: R106_l2 PASS
+3: R106_l1 PASS
+3: R107_dot PASS
+3: R107_distance PASS
+3: R107_l2 PASS
+3: R107_l1 PASS
+3: R108_dot PASS
+3: R108_distance PASS
+3: R108_l2 PASS
+3: R108_l1 PASS
+3: R109_dot PASS
+3: R109_distance PASS
+3: R109_l2 PASS
+3: R109_l1 PASS
+3: R110_dot PASS
+3: R110_distance PASS
+3: R110_l2 PASS
+3: R110_l1 PASS
+3: R111_dot PASS
+3: R111_distance PASS
+3: R111_l2 PASS
+3: R111_l1 PASS
+3: R112_dot PASS
+3: R112_distance PASS
+3: R112_l2 PASS
+3: R112_l1 PASS
+3: R113_dot PASS
+3: R113_distance PASS
+3: R113_l2 PASS
+3: R113_l1 PASS
+3: R114_dot PASS
+3: R114_distance PASS
+3: R114_l2 PASS
+3: R114_l1 PASS
+3: R115_dot PASS
+3: R115_distance PASS
+3: R115_l2 PASS
+3: R115_l1 PASS
+3: R116_dot PASS
+3: R116_distance PASS
+3: R116_l2 PASS
+3: R116_l1 PASS
+3: R117_dot PASS
+3: R117_distance PASS
+3: R117_l2 PASS
+3: R117_l1 PASS
+3: R118_dot PASS
+3: R118_distance PASS
+3: R118_l2 PASS
+3: R118_l1 PASS
+3: R119_dot PASS
+3: R119_distance PASS
+3: R119_l2 PASS
+3: R119_l1 PASS
+3: R120_dot PASS
+3: R120_distance PASS
+3: R120_l2 PASS
+3: R120_l1 PASS
+3: R121_dot PASS
+3: R121_distance PASS
+3: R121_l2 PASS
+3: R121_l1 PASS
+3: R122_dot PASS
+3: R122_distance PASS
+3: R122_l2 PASS
+3: R122_l1 PASS
+3: R123_dot PASS
+3: R123_distance PASS
+3: R123_l2 PASS
+3: R123_l1 PASS
+3: R124_dot PASS
+3: R124_distance PASS
+3: R124_l2 PASS
+3: R124_l1 PASS
+3: R125_dot PASS
+3: R125_distance PASS
+3: R125_l2 PASS
+3: R125_l1 PASS
+3: R126_dot PASS
+3: R126_distance PASS
+3: R126_l2 PASS
+3: R126_l1 PASS
+3: R127_dot PASS
+3: R127_distance PASS
+3: R127_l2 PASS
+3: R127_l1 PASS
+3: R128_dot PASS
+3: R128_distance PASS
+3: R128_l2 PASS
+3: R128_l1 PASS
+3: R129_dot PASS
+3: R129_distance PASS
+3: R129_l2 PASS
+3: R129_l1 PASS
+3: R130_dot PASS
+3: R130_distance PASS
+3: R130_l2 PASS
+3: R130_l1 PASS
+3: R131_dot PASS
+3: R131_distance PASS
+3: R131_l2 PASS
+3: R131_l1 PASS
+3: R132_dot PASS
+3: R132_distance PASS
+3: R132_l2 PASS
+3: R132_l1 PASS
+3: R133_dot PASS
+3: R133_distance PASS
+3: R133_l2 PASS
+3: R133_l1 PASS
+3: R134_dot PASS
+3: R134_distance PASS
+3: R134_l2 PASS
+3: R134_l1 PASS
+3: R135_dot PASS
+3: R135_distance PASS
+3: R135_l2 PASS
+3: R135_l1 PASS
+3: R136_dot PASS
+3: R136_distance PASS
+3: R136_l2 PASS
+3: R136_l1 PASS
+3: R137_dot PASS
+3: R137_distance PASS
+3: R137_l2 PASS
+3: R137_l1 PASS
+3: R138_dot PASS
+3: R138_distance PASS
+3: R138_l2 PASS
+3: R138_l1 PASS
+3: R139_dot PASS
+3: R139_distance PASS
+3: R139_l2 PASS
+3: R139_l1 PASS
+3: R140_dot PASS
+3: R140_distance PASS
+3: R140_l2 PASS
+3: R140_l1 PASS
+3: R141_dot PASS
+3: R141_distance PASS
+3: R141_l2 PASS
+3: R141_l1 PASS
+3: R142_dot PASS
+3: R142_distance PASS
+3: R142_l2 PASS
+3: R142_l1 PASS
+3: R143_dot PASS
+3: R143_distance PASS
+3: R143_l2 PASS
+3: R143_l1 PASS
+3: R144_dot PASS
+3: R144_distance PASS
+3: R144_l2 PASS
+3: R144_l1 PASS
+3: R145_dot PASS
+3: R145_distance PASS
+3: R145_l2 PASS
+3: R145_l1 PASS
+3: R146_dot PASS
+3: R146_distance PASS
+3: R146_l2 PASS
+3: R146_l1 PASS
+3: R147_dot PASS
+3: R147_distance PASS
+3: R147_l2 PASS
+3: R147_l1 PASS
+3: R148_dot PASS
+3: R148_distance PASS
+3: R148_l2 PASS
+3: R148_l1 PASS
+3: R149_dot PASS
+3: R149_distance PASS
+3: R149_l2 PASS
+3: R149_l1 PASS
+3: R150_dot PASS
+3: R150_distance PASS
+3: R150_l2 PASS
+3: R150_l1 PASS
+3: R151_dot PASS
+3: R151_distance PASS
+3: R151_l2 PASS
+3: R151_l1 PASS
+3: R152_dot PASS
+3: R152_distance PASS
+3: R152_l2 PASS
+3: R152_l1 PASS
+3: R153_dot PASS
+3: R153_distance PASS
+3: R153_l2 PASS
+3: R153_l1 PASS
+3: R154_dot PASS
+3: R154_distance PASS
+3: R154_l2 PASS
+3: R154_l1 PASS
+3: R155_dot PASS
+3: R155_distance PASS
+3: R155_l2 PASS
+3: R155_l1 PASS
+3: R156_dot PASS
+3: R156_distance PASS
+3: R156_l2 PASS
+3: R156_l1 PASS
+3: R157_dot PASS
+3: R157_distance PASS
+3: R157_l2 PASS
+3: R157_l1 PASS
+3: R158_dot PASS
+3: R158_distance PASS
+3: R158_l2 PASS
+3: R158_l1 PASS
+3: R159_dot PASS
+3: R159_distance PASS
+3: R159_l2 PASS
+3: R159_l1 PASS
+3: R160_dot PASS
+3: R160_distance PASS
+3: R160_l2 PASS
+3: R160_l1 PASS
+3: R161_dot PASS
+3: R161_distance PASS
+3: R161_l2 PASS
+3: R161_l1 PASS
+3: R162_dot PASS
+3: R162_distance PASS
+3: R162_l2 PASS
+3: R162_l1 PASS
+3: R163_dot PASS
+3: R163_distance PASS
+3: R163_l2 PASS
+3: R163_l1 PASS
+3: R164_dot PASS
+3: R164_distance PASS
+3: R164_l2 PASS
+3: R164_l1 PASS
+3: R165_dot PASS
+3: R165_distance PASS
+3: R165_l2 PASS
+3: R165_l1 PASS
+3: R166_dot PASS
+3: R166_distance PASS
+3: R166_l2 PASS
+3: R166_l1 PASS
+3: R167_dot PASS
+3: R167_distance PASS
+3: R167_l2 PASS
+3: R167_l1 PASS
+3: R168_dot PASS
+3: R168_distance PASS
+3: R168_l2 PASS
+3: R168_l1 PASS
+3: R169_dot PASS
+3: R169_distance PASS
+3: R169_l2 PASS
+3: R169_l1 PASS
+3: R170_dot PASS
+3: R170_distance PASS
+3: R170_l2 PASS
+3: R170_l1 PASS
+3: R171_dot PASS
+3: R171_distance PASS
+3: R171_l2 PASS
+3: R171_l1 PASS
+3: R172_dot PASS
+3: R172_distance PASS
+3: R172_l2 PASS
+3: R172_l1 PASS
+3: R173_dot PASS
+3: R173_distance PASS
+3: R173_l2 PASS
+3: R173_l1 PASS
+3: R174_dot PASS
+3: R174_distance PASS
+3: R174_l2 PASS
+3: R174_l1 PASS
+3: R175_dot PASS
+3: R175_distance PASS
+3: R175_l2 PASS
+3: R175_l1 PASS
+3: R176_dot PASS
+3: R176_distance PASS
+3: R176_l2 PASS
+3: R176_l1 PASS
+3: R177_dot PASS
+3: R177_distance PASS
+3: R177_l2 PASS
+3: R177_l1 PASS
+3: R178_dot PASS
+3: R178_distance PASS
+3: R178_l2 PASS
+3: R178_l1 PASS
+3: R179_dot PASS
+3: R179_distance PASS
+3: R179_l2 PASS
+3: R179_l1 PASS
+3: R180_dot PASS
+3: R180_distance PASS
+3: R180_l2 PASS
+3: R180_l1 PASS
+3: R181_dot PASS
+3: R181_distance PASS
+3: R181_l2 PASS
+3: R181_l1 PASS
+3: R182_dot PASS
+3: R182_distance PASS
+3: R182_l2 PASS
+3: R182_l1 PASS
+3: R183_dot PASS
+3: R183_distance PASS
+3: R183_l2 PASS
+3: R183_l1 PASS
+3: R184_dot PASS
+3: R184_distance PASS
+3: R184_l2 PASS
+3: R184_l1 PASS
+3: R185_dot PASS
+3: R185_distance PASS
+3: R185_l2 PASS
+3: R185_l1 PASS
+3: R186_dot PASS
+3: R186_distance PASS
+3: R186_l2 PASS
+3: R186_l1 PASS
+3: R187_dot PASS
+3: R187_distance PASS
+3: R187_l2 PASS
+3: R187_l1 PASS
+3: R188_dot PASS
+3: R188_distance PASS
+3: R188_l2 PASS
+3: R188_l1 PASS
+3: R189_dot PASS
+3: R189_distance PASS
+3: R189_l2 PASS
+3: R189_l1 PASS
+3: R190_dot PASS
+3: R190_distance PASS
+3: R190_l2 PASS
+3: R190_l1 PASS
+3: R191_dot PASS
+3: R191_distance PASS
+3: R191_l2 PASS
+3: R191_l1 PASS
+3: R192_dot PASS
+3: R192_distance PASS
+3: R192_l2 PASS
+3: R192_l1 PASS
+3: R193_dot PASS
+3: R193_distance PASS
+3: R193_l2 PASS
+3: R193_l1 PASS
+3: R194_dot PASS
+3: R194_distance PASS
+3: R194_l2 PASS
+3: R194_l1 PASS
+3: R195_dot PASS
+3: R195_distance PASS
+3: R195_l2 PASS
+3: R195_l1 PASS
+3: R196_dot PASS
+3: R196_distance PASS
+3: R196_l2 PASS
+3: R196_l1 PASS
+3: R197_dot PASS
+3: R197_distance PASS
+3: R197_l2 PASS
+3: R197_l1 PASS
+3: R198_dot PASS
+3: R198_distance PASS
+3: R198_l2 PASS
+3: R198_l1 PASS
+3: R199_dot PASS
+3: R199_distance PASS
+3: R199_l2 PASS
+3: R199_l1 PASS
+3: R200_dot PASS
+3: R200_distance PASS
+3: R200_l2 PASS
+3: R200_l1 PASS
+3: R201_dot PASS
+3: R201_distance PASS
+3: R201_l2 PASS
+3: R201_l1 PASS
+3: R202_dot PASS
+3: R202_distance PASS
+3: R202_l2 PASS
+3: R202_l1 PASS
+3: R203_dot PASS
+3: R203_distance PASS
+3: R203_l2 PASS
+3: R203_l1 PASS
+3: R204_dot PASS
+3: R204_distance PASS
+3: R204_l2 PASS
+3: R204_l1 PASS
+3: R205_dot PASS
+3: R205_distance PASS
+3: R205_l2 PASS
+3: R205_l1 PASS
+3: R206_dot PASS
+3: R206_distance PASS
+3: R206_l2 PASS
+3: R206_l1 PASS
+3: R207_dot PASS
+3: R207_distance PASS
+3: R207_l2 PASS
+3: R207_l1 PASS
+3: R208_dot PASS
+3: R208_distance PASS
+3: R208_l2 PASS
+3: R208_l1 PASS
+3: R209_dot PASS
+3: R209_distance PASS
+3: R209_l2 PASS
+3: R209_l1 PASS
+3: R210_dot PASS
+3: R210_distance PASS
+3: R210_l2 PASS
+3: R210_l1 PASS
+3: R211_dot PASS
+3: R211_distance PASS
+3: R211_l2 PASS
+3: R211_l1 PASS
+3: R212_dot PASS
+3: R212_distance PASS
+3: R212_l2 PASS
+3: R212_l1 PASS
+3: R213_dot PASS
+3: R213_distance PASS
+3: R213_l2 PASS
+3: R213_l1 PASS
+3: R214_dot PASS
+3: R214_distance PASS
+3: R214_l2 PASS
+3: R214_l1 PASS
+3: R215_dot PASS
+3: R215_distance PASS
+3: R215_l2 PASS
+3: R215_l1 PASS
+3: R216_dot PASS
+3: R216_distance PASS
+3: R216_l2 PASS
+3: R216_l1 PASS
+3: R217_dot PASS
+3: R217_distance PASS
+3: R217_l2 PASS
+3: R217_l1 PASS
+3: R218_dot PASS
+3: R218_distance PASS
+3: R218_l2 PASS
+3: R218_l1 PASS
+3: R219_dot PASS
+3: R219_distance PASS
+3: R219_l2 PASS
+3: R219_l1 PASS
+3: R220_dot PASS
+3: R220_distance PASS
+3: R220_l2 PASS
+3: R220_l1 PASS
+3: R221_dot PASS
+3: R221_distance PASS
+3: R221_l2 PASS
+3: R221_l1 PASS
+3: R222_dot PASS
+3: R222_distance PASS
+3: R222_l2 PASS
+3: R222_l1 PASS
+3: R223_dot PASS
+3: R223_distance PASS
+3: R223_l2 PASS
+3: R223_l1 PASS
+3: R224_dot PASS
+3: R224_distance PASS
+3: R224_l2 PASS
+3: R224_l1 PASS
+3: R225_dot PASS
+3: R225_distance PASS
+3: R225_l2 PASS
+3: R225_l1 PASS
+3: R226_dot PASS
+3: R226_distance PASS
+3: R226_l2 PASS
+3: R226_l1 PASS
+3: R227_dot PASS
+3: R227_distance PASS
+3: R227_l2 PASS
+3: R227_l1 PASS
+3: R228_dot PASS
+3: R228_distance PASS
+3: R228_l2 PASS
+3: R228_l1 PASS
+3: R229_dot PASS
+3: R229_distance PASS
+3: R229_l2 PASS
+3: R229_l1 PASS
+3: R230_dot PASS
+3: R230_distance PASS
+3: R230_l2 PASS
+3: R230_l1 PASS
+3: R231_dot PASS
+3: R231_distance PASS
+3: R231_l2 PASS
+3: R231_l1 PASS
+3: R232_dot PASS
+3: R232_distance PASS
+3: R232_l2 PASS
+3: R232_l1 PASS
+3: R233_dot PASS
+3: R233_distance PASS
+3: R233_l2 PASS
+3: R233_l1 PASS
+3: R234_dot PASS
+3: R234_distance PASS
+3: R234_l2 PASS
+3: R234_l1 PASS
+3: R235_dot PASS
+3: R235_distance PASS
+3: R235_l2 PASS
+3: R235_l1 PASS
+3: R236_dot PASS
+3: R236_distance PASS
+3: R236_l2 PASS
+3: R236_l1 PASS
+3: R237_dot PASS
+3: R237_distance PASS
+3: R237_l2 PASS
+3: R237_l1 PASS
+3: R238_dot PASS
+3: R238_distance PASS
+3: R238_l2 PASS
+3: R238_l1 PASS
+3: R239_dot PASS
+3: R239_distance PASS
+3: R239_l2 PASS
+3: R239_l1 PASS
+3: R240_dot PASS
+3: R240_distance PASS
+3: R240_l2 PASS
+3: R240_l1 PASS
+3: R241_dot PASS
+3: R241_distance PASS
+3: R241_l2 PASS
+3: R241_l1 PASS
+3: R242_dot PASS
+3: R242_distance PASS
+3: R242_l2 PASS
+3: R242_l1 PASS
+3: R243_dot PASS
+3: R243_distance PASS
+3: R243_l2 PASS
+3: R243_l1 PASS
+3: R244_dot PASS
+3: R244_distance PASS
+3: R244_l2 PASS
+3: R244_l1 PASS
+3: R245_dot PASS
+3: R245_distance PASS
+3: R245_l2 PASS
+3: R245_l1 PASS
+3: R246_dot PASS
+3: R246_distance PASS
+3: R246_l2 PASS
+3: R246_l1 PASS
+3: R247_dot PASS
+3: R247_distance PASS
+3: R247_l2 PASS
+3: R247_l1 PASS
+3: R248_dot PASS
+3: R248_distance PASS
+3: R248_l2 PASS
+3: R248_l1 PASS
+3: R249_dot PASS
+3: R249_distance PASS
+3: R249_l2 PASS
+3: R249_l1 PASS
+3: R250_dot PASS
+3: R250_distance PASS
+3: R250_l2 PASS
+3: R250_l1 PASS
+3: R251_dot PASS
+3: R251_distance PASS
+3: R251_l2 PASS
+3: R251_l1 PASS
+3: R252_dot PASS
+3: R252_distance PASS
+3: R252_l2 PASS
+3: R252_l1 PASS
+3: R253_dot PASS
+3: R253_distance PASS
+3: R253_l2 PASS
+3: R253_l1 PASS
+3: R254_dot PASS
+3: R254_distance PASS
+3: R254_l2 PASS
+3: R254_l1 PASS
+3: R255_dot PASS
+3: R255_distance PASS
+3: R255_l2 PASS
+3: R255_l1 PASS
+3: R256_dot PASS
+3: R256_distance PASS
+3: R256_l2 PASS
+3: R256_l1 PASS
+3: R257_dot PASS
+3: R257_distance PASS
+3: R257_l2 PASS
+3: R257_l1 PASS
+3: R258_dot PASS
+3: R258_distance PASS
+3: R258_l2 PASS
+3: R258_l1 PASS
+3: R259_dot PASS
+3: R259_distance PASS
+3: R259_l2 PASS
+3: R259_l1 PASS
+3: R260_dot PASS
+3: R260_distance PASS
+3: R260_l2 PASS
+3: R260_l1 PASS
+3: R261_dot PASS
+3: R261_distance PASS
+3: R261_l2 PASS
+3: R261_l1 PASS
+3: R262_dot PASS
+3: R262_distance PASS
+3: R262_l2 PASS
+3: R262_l1 PASS
+3: R263_dot PASS
+3: R263_distance PASS
+3: R263_l2 PASS
+3: R263_l1 PASS
+3: R264_dot PASS
+3: R264_distance PASS
+3: R264_l2 PASS
+3: R264_l1 PASS
+3: R265_dot PASS
+3: R265_distance PASS
+3: R265_l2 PASS
+3: R265_l1 PASS
+3: R266_dot PASS
+3: R266_distance PASS
+3: R266_l2 PASS
+3: R266_l1 PASS
+3: R267_dot PASS
+3: R267_distance PASS
+3: R267_l2 PASS
+3: R267_l1 PASS
+3: R268_dot PASS
+3: R268_distance PASS
+3: R268_l2 PASS
+3: R268_l1 PASS
+3: R269_dot PASS
+3: R269_distance PASS
+3: R269_l2 PASS
+3: R269_l1 PASS
+3: R270_dot PASS
+3: R270_distance PASS
+3: R270_l2 PASS
+3: R270_l1 PASS
+3: R271_dot PASS
+3: R271_distance PASS
+3: R271_l2 PASS
+3: R271_l1 PASS
+3: R272_dot PASS
+3: R272_distance PASS
+3: R272_l2 PASS
+3: R272_l1 PASS
+3: R273_dot PASS
+3: R273_distance PASS
+3: R273_l2 PASS
+3: R273_l1 PASS
+3: R274_dot PASS
+3: R274_distance PASS
+3: R274_l2 PASS
+3: R274_l1 PASS
+3: R275_dot PASS
+3: R275_distance PASS
+3: R275_l2 PASS
+3: R275_l1 PASS
+3: R276_dot PASS
+3: R276_distance PASS
+3: R276_l2 PASS
+3: R276_l1 PASS
+3: R277_dot PASS
+3: R277_distance PASS
+3: R277_l2 PASS
+3: R277_l1 PASS
+3: R278_dot PASS
+3: R278_distance PASS
+3: R278_l2 PASS
+3: R278_l1 PASS
+3: R279_dot PASS
+3: R279_distance PASS
+3: R279_l2 PASS
+3: R279_l1 PASS
+3: R280_dot PASS
+3: R280_distance PASS
+3: R280_l2 PASS
+3: R280_l1 PASS
+3: R281_dot PASS
+3: R281_distance PASS
+3: R281_l2 PASS
+3: R281_l1 PASS
+3: R282_dot PASS
+3: R282_distance PASS
+3: R282_l2 PASS
+3: R282_l1 PASS
+3: R283_dot PASS
+3: R283_distance PASS
+3: R283_l2 PASS
+3: R283_l1 PASS
+3: R284_dot PASS
+3: R284_distance PASS
+3: R284_l2 PASS
+3: R284_l1 PASS
+3: R285_dot PASS
+3: R285_distance PASS
+3: R285_l2 PASS
+3: R285_l1 PASS
+3: R286_dot PASS
+3: R286_distance PASS
+3: R286_l2 PASS
+3: R286_l1 PASS
+3: R287_dot PASS
+3: R287_distance PASS
+3: R287_l2 PASS
+3: R287_l1 PASS
+3: R288_dot PASS
+3: R288_distance PASS
+3: R288_l2 PASS
+3: R288_l1 PASS
+3: R289_dot PASS
+3: R289_distance PASS
+3: R289_l2 PASS
+3: R289_l1 PASS
+3: R290_dot PASS
+3: R290_distance PASS
+3: R290_l2 PASS
+3: R290_l1 PASS
+3: R291_dot PASS
+3: R291_distance PASS
+3: R291_l2 PASS
+3: R291_l1 PASS
+3: R292_dot PASS
+3: R292_distance PASS
+3: R292_l2 PASS
+3: R292_l1 PASS
+3: R293_dot PASS
+3: R293_distance PASS
+3: R293_l2 PASS
+3: R293_l1 PASS
+3: R294_dot PASS
+3: R294_distance PASS
+3: R294_l2 PASS
+3: R294_l1 PASS
+3: R295_dot PASS
+3: R295_distance PASS
+3: R295_l2 PASS
+3: R295_l1 PASS
+3: R296_dot PASS
+3: R296_distance PASS
+3: R296_l2 PASS
+3: R296_l1 PASS
+3: R297_dot PASS
+3: R297_distance PASS
+3: R297_l2 PASS
+3: R297_l1 PASS
+3: R298_dot PASS
+3: R298_distance PASS
+3: R298_l2 PASS
+3: R298_l1 PASS
+3: R299_dot PASS
+3: R299_distance PASS
+3: R299_l2 PASS
+3: R299_l1 PASS
+3: 1200/1200 PASS
+ 3/13 Test  #3: random_cases .....................   Passed    0.01 sec
+test 4
+      Start  4: frontiers
+
+4: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/frontiers
+4: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+4: Test timeout computed to be: 1500
+4: FF01 PASS
+4: FF02 internal residual PASS
+4: FF03 partial: signed underflow only; eta reserved B PASS
+4: FF06 root midpoint even PASS
+4: FF07 limb bound PASS
+4: FF11 PASS
+4: FF14 PASS
+4: A-edge-max PASS
+4: A-edge-tie-overflow PASS
+4: A-edge-below-overflow PASS
+4: A-edge-negative-underflow PASS
+4: A-edge-distance-extreme PASS
+4: 12/12 PASS
+ 4/13 Test  #4: frontiers ........................   Passed    0.00 sec
+test 5
+      Start  5: linear_reference
+
+5: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/linear_reference
+5: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+5: Test timeout computed to be: 1500
+5: T01 PASS
+5: T02 PASS
+5: T03 PASS
+5: L01 PASS
+5: S01 PASS
+5: L02 PASS
+5: S02 PASS
+5: L03 PASS
+5: S03 PASS
+5: S04 PASS
+5: Q01a PASS
+5: Q01b PASS
+5: Q02a PASS
+5: Q02b PASS
+5: Q03a PASS
+5: Q03b PASS
+5: Q04a PASS
+5: Q04b PASS
+5: LS01 PASS
+5: LS02 PASS
+5: P01 PASS
+5: P02 PASS
+5: C01 PASS
+5: C02 PASS
+5: C03 PASS
+5: C04 PASS
+5: C05 PASS
+5: D01a PASS
+5: D01b PASS
+5: D02a PASS
+5: D02b PASS
+5: D03a PASS
+5: D03b PASS
+5: D04a PASS
+5: D04b PASS
+5: K01 PASS
+5: K02 PASS
+5: K03 PASS
+5: H03 PASS
+5: R03 PASS
+5: Hilbert n=3 eta=1.513940488125201e-17 refined=1.5139404881251992e-17 accepted=1 correction_inf=1.6653345369377348e-15
+5: H06 PASS
+5: R06 PASS
+5: Hilbert n=6 eta=9.4406719763465873e-18 refined=9.4406719763465873e-18 accepted=0 correction_inf=0
+5: H10 PASS
+5: R10 PASS
+5: Hilbert n=10 eta=6.9610223100874478e-18 refined=6.346236373817935e-18 accepted=1 correction_inf=5.5367580661269677e-05
+5: V01 PASS
+5: 45/45 PASS
+ 5/13 Test  #5: linear_reference .................   Passed    0.00 sec
+test 6
+      Start  6: linear_contracts
+
+6: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/linear_contracts
+6: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+6: Test timeout computed to be: 1500
+6: BC01 PASS
+6: BC02 PASS
+6: BC03 PASS
+6: BC04 PASS
+6: BC05 PASS
+6: BC06 PASS
+6: BC07 PASS
+6: BC08 PASS
+6: BC09 PASS
+6: BC10 PASS
+6: BC11 PASS
+6: BC12 PASS
+6: BC13 PASS
+6: BC14 PASS
+6: BC15 PASS
+6: BC16 PASS
+6: BC17 PASS
+6: BC18 PASS
+6: BC19 PASS
+6: BC20 PASS
+6: BC21 PASS
+6: BC22 PASS
+6: BC23 PASS
+6: BC24 PASS
+6: BC25 PASS
+6: BC25b representable PASS
+6: BC26 PASS
+6: BC27 PASS
+6: BC28 PASS
+6: BC29 PASS
+6: BC30 PASS
+6: BC31 PASS
+6: BC32 PASS
+6: BC33 PASS
+6: BC34 PASS
+6: BC35 PASS
+6: BC36 PASS
+6: FF03 complete PASS
+6: FF04 equal threshold PASS
+6: FF05 unrounded threshold PASS
+6: FF12 workspace B PASS
+6: B-CHOL-SOLVE PASS
+6: B-CHOL-INACTIVE PASS
+6: B-rank-invalid PASS
+6: B-query-alias PASS
+6: B-quality-exact-cancellation PASS
+6: B-refine ill-conditioned warning PASS
+6: B-refine correction range warning PASS
+6: B-refine rounded rcond warning PASS
+6: B-QR range atomic PASS
+6: 50/50 PASS
+ 6/13 Test  #6: linear_contracts .................   Passed    0.00 sec
+test 7
+      Start  7: linear_workspace
+
+7: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/linear_workspace
+7: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+7: Test timeout computed to be: 1500
+7: W-tri full PASS
+7: W-tri short-real PASS
+7: W-tri short-index PASS
+7: W-lu full PASS
+7: W-lu short-real PASS
+7: W-lu short-index PASS
+7: W-lusolve full PASS
+7: W-lusolve short-real PASS
+7: W-lusolve short-index PASS
+7: W-qr full PASS
+7: W-qr short-real PASS
+7: W-qr short-index PASS
+7: W-qform full PASS
+7: W-qform short-real PASS
+7: W-qform short-index PASS
+7: W-chol full PASS
+7: W-chol short-real PASS
+7: W-chol short-index PASS
+7: W-cholsolve full PASS
+7: W-cholsolve short-real PASS
+7: W-cholsolve short-index PASS
+7: W-ls full PASS
+7: W-ls short-real PASS
+7: W-ls short-index PASS
+7: W-project full PASS
+7: W-project short-real PASS
+7: W-project short-index PASS
+7: W-det full PASS
+7: W-det short-real PASS
+7: W-det short-index PASS
+7: W-cond full PASS
+7: W-cond short-real PASS
+7: W-cond short-index PASS
+7: W-quality full PASS
+7: W-quality short-real PASS
+7: W-quality short-index PASS
+7: W-refine full PASS
+7: W-refine short-real PASS
+7: W-refine short-index PASS
+7: 39/39 PASS
+ 7/13 Test  #7: linear_workspace .................   Passed    0.00 sec
+test 8
+      Start  8: linear_quality_exact
+
+8: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/linear_quality_exact
+8: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+8: Test timeout computed to be: 1500
+8: BQ001 PASS
+8: BQ002 PASS
+8: BQ003 PASS
+8: BQ004 PASS
+8: BQ005 PASS
+8: BQ006 PASS
+8: BQ007 PASS
+8: BQ008 PASS
+8: BQ009 PASS
+8: BQ010 PASS
+8: BQ011 PASS
+8: BQ012 PASS
+8: BQ013 PASS
+8: BQ014 PASS
+8: BQ015 PASS
+8: BQ016 PASS
+8: BQ017 PASS
+8: BQ018 PASS
+8: BQ019 PASS
+8: BQ020 PASS
+8: BQ021 PASS
+8: BQ022 PASS
+8: BQ023 PASS
+8: BQ024 PASS
+8: BQ025 PASS
+8: BQ026 PASS
+8: BQ027 PASS
+8: BQ028 PASS
+8: BQ029 PASS
+8: BQ030 PASS
+8: BQ031 PASS
+8: BQ032 PASS
+8: BQ033 PASS
+8: BQ034 PASS
+8: BQ035 PASS
+8: BQ036 PASS
+8: BQ037 PASS
+8: BQ038 PASS
+8: BQ039 PASS
+8: BQ040 PASS
+8: BQ041 PASS
+8: BQ042 PASS
+8: BQ043 PASS
+8: BQ044 PASS
+8: BQ045 PASS
+8: BQ046 PASS
+8: BQ047 PASS
+8: BQ048 PASS
+8: BQ049 PASS
+8: BQ050 PASS
+8: BQ051 PASS
+8: BQ052 PASS
+8: BQ053 PASS
+8: BQ054 PASS
+8: BQ055 PASS
+8: BQ056 PASS
+8: BQ057 PASS
+8: BQ058 PASS
+8: BQ059 PASS
+8: BQ060 PASS
+8: BQ061 PASS
+8: BQ062 PASS
+8: BQ063 PASS
+8: BQ064 PASS
+8: BQ065 PASS
+8: BQ066 PASS
+8: BQ067 PASS
+8: BQ068 PASS
+8: BQ069 PASS
+8: BQ070 PASS
+8: BQ071 PASS
+8: BQ072 PASS
+8: BQ073 PASS
+8: BQ074 PASS
+8: BQ075 PASS
+8: BQ076 PASS
+8: BQ077 PASS
+8: BQ078 PASS
+8: BQ079 PASS
+8: BQ080 PASS
+8: BQ081 PASS
+8: BQ082 PASS
+8: BQ083 PASS
+8: BQ084 PASS
+8: BQ085 PASS
+8: BQ086 PASS
+8: BQ087 PASS
+8: BQ088 PASS
+8: BQ089 PASS
+8: BQ090 PASS
+8: BQ091 PASS
+8: BQ092 PASS
+8: BQ093 PASS
+8: BQ094 PASS
+8: BQ095 PASS
+8: BQ096 PASS
+8: BQ097 PASS
+8: BQ098 PASS
+8: BQ099 PASS
+8: BQ100 PASS
+8: BQ101 PASS
+8: BQ102 PASS
+8: BQ103 PASS
+8: BQ104 PASS
+8: BQ105 PASS
+8: BQ106 PASS
+8: BQ107 PASS
+8: BQ108 PASS
+8: BQ109 PASS
+8: BQ110 PASS
+8: BQ111 PASS
+8: BQ112 PASS
+8: BQ113 PASS
+8: BQ114 PASS
+8: BQ115 PASS
+8: BQ116 PASS
+8: BQ117 PASS
+8: BQ118 PASS
+8: BQ119 PASS
+8: BQ120 PASS
+8: BQ121 PASS
+8: BQ122 PASS
+8: BQ123 PASS
+8: BQ124 PASS
+8: BQ125 PASS
+8: BQ126 PASS
+8: BQ127 PASS
+8: BQ128 PASS
+8: BQ129 PASS
+8: BQ130 PASS
+8: BQ131 PASS
+8: BQ132 PASS
+8: BQ133 PASS
+8: BQ134 PASS
+8: BQ135 PASS
+8: BQ136 PASS
+8: BQ137 PASS
+8: BQ138 PASS
+8: BQ139 PASS
+8: BQ140 PASS
+8: BQ141 PASS
+8: BQ142 PASS
+8: BQ143 PASS
+8: BQ144 PASS
+8: BQ145 PASS
+8: BQ146 PASS
+8: BQ147 PASS
+8: BQ148 PASS
+8: BQ149 PASS
+8: BQ150 PASS
+8: BQ151 PASS
+8: BQ152 PASS
+8: BQ153 PASS
+8: BQ154 PASS
+8: BQ155 PASS
+8: BQ156 PASS
+8: BQ157 PASS
+8: BQ158 PASS
+8: BQ159 PASS
+8: BQ160 PASS
+8: BQ161 PASS
+8: BQ162 PASS
+8: BQ163 PASS
+8: BQ164 PASS
+8: BQ165 PASS
+8: BQ166 PASS
+8: BQ167 PASS
+8: BQ168 PASS
+8: BQ169 PASS
+8: BQ170 PASS
+8: BQ171 PASS
+8: BQ172 PASS
+8: BQ173 PASS
+8: BQ174 PASS
+8: BQ175 PASS
+8: BQ176 PASS
+8: BQ177 PASS
+8: BQ178 PASS
+8: BQ179 PASS
+8: BQ180 PASS
+8: BQ181 PASS
+8: BQ182 PASS
+8: BQ183 PASS
+8: BQ184 PASS
+8: BQ185 PASS
+8: BQ186 PASS
+8: BQ187 PASS
+8: BQ188 PASS
+8: BQ189 PASS
+8: BQ190 PASS
+8: BQ191 PASS
+8: BQ192 PASS
+8: BQ193 PASS
+8: BQ194 PASS
+8: BQ195 PASS
+8: BQ196 PASS
+8: BQ197 PASS
+8: BQ198 PASS
+8: BQ199 PASS
+8: BQ200 PASS
+8: BQ201 PASS
+8: BQ202 PASS
+8: BQ203 PASS
+8: BQ204 PASS
+8: BQ205 PASS
+8: BQ206 PASS
+8: BQ207 PASS
+8: 207/207 PASS
+ 8/13 Test  #8: linear_quality_exact .............   Passed    0.01 sec
+test 9
+      Start  9: linear_division_exact
+
+9: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/linear_division_exact
+9: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+9: Test timeout computed to be: 1500
+9: BD001 PASS
+9: BD002 PASS
+9: BD003 PASS
+9: BD004 PASS
+9: BD005 PASS
+9: BD006 PASS
+9: BD007 PASS
+9: BD008 PASS
+9: BD009 PASS
+9: BD010 PASS
+9: BD011 PASS
+9: BD012 PASS
+9: BD013 PASS
+9: BD014 PASS
+9: BD015 PASS
+9: BD016 PASS
+9: BD017 PASS
+9: BD018 PASS
+9: BD019 PASS
+9: BD020 PASS
+9: BD021 PASS
+9: BD022 PASS
+9: BD023 PASS
+9: BD024 PASS
+9: BD025 PASS
+9: BD026 PASS
+9: BD027 PASS
+9: BD028 PASS
+9: BD029 PASS
+9: BD030 PASS
+9: BD031 PASS
+9: BD032 PASS
+9: BD033 PASS
+9: BD034 PASS
+9: BD035 PASS
+9: BD036 PASS
+9: BD037 PASS
+9: BD038 PASS
+9: BD039 PASS
+9: BD040 PASS
+9: BD041 PASS
+9: BD042 PASS
+9: BD043 PASS
+9: BD044 PASS
+9: BD045 PASS
+9: BD046 PASS
+9: BD047 PASS
+9: BD048 PASS
+9: BD049 PASS
+9: BD050 PASS
+9: BD051 PASS
+9: BD052 PASS
+9: BD053 PASS
+9: BD054 PASS
+9: BD055 PASS
+9: BD056 PASS
+9: BD057 PASS
+9: BD058 PASS
+9: BD059 PASS
+9: BD060 PASS
+9: BD061 PASS
+9: BD062 PASS
+9: BD063 PASS
+9: BD064 PASS
+9: BD065 PASS
+9: BD066 PASS
+9: BD067 PASS
+9: BD068 PASS
+9: BD069 PASS
+9: BD070 PASS
+9: BD071 PASS
+9: BD072 PASS
+9: BD073 PASS
+9: BD074 PASS
+9: BD075 PASS
+9: BD076 PASS
+9: BD077 PASS
+9: BD078 PASS
+9: BD079 PASS
+9: BD080 PASS
+9: BD081 PASS
+9: BD082 PASS
+9: BD083 PASS
+9: BD084 PASS
+9: BD085 PASS
+9: BD086 PASS
+9: BD087 PASS
+9: BD088 PASS
+9: BD089 PASS
+9: BD090 PASS
+9: BD091 PASS
+9: BD092 PASS
+9: BD093 PASS
+9: BD094 PASS
+9: BD095 PASS
+9: BD096 PASS
+9: BD097 PASS
+9: BD098 PASS
+9: BD099 PASS
+9: BD100 PASS
+9: BD101 PASS
+9: BD102 PASS
+9: BD103 PASS
+9: BD104 PASS
+9: BD105 PASS
+9: BD106 PASS
+9: BD107 PASS
+9: BD108 PASS
+9: BD109 PASS
+9: BD110 PASS
+9: BD111 PASS
+9: BD112 PASS
+9: BD113 PASS
+9: BD114 PASS
+9: BD115 PASS
+9: BD116 PASS
+9: BD117 PASS
+9: BD118 PASS
+9: BD119 PASS
+9: BD120 PASS
+9: BD121 PASS
+9: BD122 PASS
+9: BD123 PASS
+9: BD124 PASS
+9: BD125 PASS
+9: BD126 PASS
+9: BD127 PASS
+9: BD128 PASS
+9: BD129 PASS
+9: BD130 PASS
+9: BD131 PASS
+9: BD132 PASS
+9: BD133 PASS
+9: BD134 PASS
+9: BD135 PASS
+9: BD136 PASS
+9: BD137 PASS
+9: BD138 PASS
+9: BD139 PASS
+9: BD140 PASS
+9: BD141 PASS
+9: BD142 PASS
+9: BD143 PASS
+9: BD144 PASS
+9: BD145 PASS
+9: BD146 PASS
+9: BD147 PASS
+9: BD148 PASS
+9: BD149 PASS
+9: BD150 PASS
+9: BD151 PASS
+9: BD152 PASS
+9: BD153 PASS
+9: BD154 PASS
+9: BD155 PASS
+9: BD156 PASS
+9: BD157 PASS
+9: BD158 PASS
+9: BD159 PASS
+9: BD160 PASS
+9: BD161 PASS
+9: BD162 PASS
+9: BD163 PASS
+9: BD164 PASS
+9: BD165 PASS
+9: BD166 PASS
+9: BD167 PASS
+9: BD168 PASS
+9: BD169 PASS
+9: BD170 PASS
+9: BD171 PASS
+9: BD172 PASS
+9: BD173 PASS
+9: BD174 PASS
+9: BD175 PASS
+9: BD176 PASS
+9: BD177 PASS
+9: BD178 PASS
+9: BD179 PASS
+9: BD180 PASS
+9: BD181 PASS
+9: BD182 PASS
+9: BD183 PASS
+9: BD184 PASS
+9: BD185 PASS
+9: BD186 PASS
+9: BD187 PASS
+9: BD188 PASS
+9: BD189 PASS
+9: BD190 PASS
+9: BD191 PASS
+9: BD192 PASS
+9: BD193 PASS
+9: BD-overflow numerator PASS
+9: BD-subnormal numerator PASS
+9: 195/195 PASS
+ 9/13 Test  #9: linear_division_exact ............   Passed    0.00 sec
+test 10
+      Start 10: linear_factor_bank
+
+10: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/linear_factor_bank
+10: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+10: Test timeout computed to be: 1500
+10: BL00 reconstruction PASS
+10: BL00 multi-RHS PASS
+10: BCG00 reconstruction PASS
+10: BCG00 multi-RHS PASS
+10: BQG00 reconstruction PASS
+10: BQG00 orthogonality PASS
+10: BL01 reconstruction PASS
+10: BL01 multi-RHS PASS
+10: BCG01 reconstruction PASS
+10: BCG01 multi-RHS PASS
+10: BQG01 reconstruction PASS
+10: BQG01 orthogonality PASS
+10: BL02 reconstruction PASS
+10: BL02 multi-RHS PASS
+10: BCG02 reconstruction PASS
+10: BCG02 multi-RHS PASS
+10: BQG02 reconstruction PASS
+10: BQG02 orthogonality PASS
+10: BL03 reconstruction PASS
+10: BL03 multi-RHS PASS
+10: BCG03 reconstruction PASS
+10: BCG03 multi-RHS PASS
+10: BQG03 reconstruction PASS
+10: BQG03 orthogonality PASS
+10: BL04 reconstruction PASS
+10: BL04 multi-RHS PASS
+10: BCG04 reconstruction PASS
+10: BCG04 multi-RHS PASS
+10: BQG04 reconstruction PASS
+10: BQG04 orthogonality PASS
+10: BL05 reconstruction PASS
+10: BL05 multi-RHS PASS
+10: BCG05 reconstruction PASS
+10: BCG05 multi-RHS PASS
+10: BQG05 reconstruction PASS
+10: BQG05 orthogonality PASS
+10: BL06 reconstruction PASS
+10: BL06 multi-RHS PASS
+10: BCG06 reconstruction PASS
+10: BCG06 multi-RHS PASS
+10: BQG06 reconstruction PASS
+10: BQG06 orthogonality PASS
+10: BL07 reconstruction PASS
+10: BL07 multi-RHS PASS
+10: BCG07 reconstruction PASS
+10: BCG07 multi-RHS PASS
+10: BQG07 reconstruction PASS
+10: BQG07 orthogonality PASS
+10: BL08 reconstruction PASS
+10: BL08 multi-RHS PASS
+10: BCG08 reconstruction PASS
+10: BCG08 multi-RHS PASS
+10: BQG08 reconstruction PASS
+10: BQG08 orthogonality PASS
+10: BL09 reconstruction PASS
+10: BL09 multi-RHS PASS
+10: BCG09 reconstruction PASS
+10: BCG09 multi-RHS PASS
+10: BQG09 reconstruction PASS
+10: BQG09 orthogonality PASS
+10: BL10 reconstruction PASS
+10: BL10 multi-RHS PASS
+10: BCG10 reconstruction PASS
+10: BCG10 multi-RHS PASS
+10: BQG10 reconstruction PASS
+10: BQG10 orthogonality PASS
+10: BL11 reconstruction PASS
+10: BL11 multi-RHS PASS
+10: BCG11 reconstruction PASS
+10: BCG11 multi-RHS PASS
+10: BQG11 reconstruction PASS
+10: BQG11 orthogonality PASS
+10: BL12 reconstruction PASS
+10: BL12 multi-RHS PASS
+10: BCG12 reconstruction PASS
+10: BCG12 multi-RHS PASS
+10: BQG12 reconstruction PASS
+10: BQG12 orthogonality PASS
+10: BL13 reconstruction PASS
+10: BL13 multi-RHS PASS
+10: BCG13 reconstruction PASS
+10: BCG13 multi-RHS PASS
+10: BQG13 reconstruction PASS
+10: BQG13 orthogonality PASS
+10: BL14 reconstruction PASS
+10: BL14 multi-RHS PASS
+10: BCG14 reconstruction PASS
+10: BCG14 multi-RHS PASS
+10: BQG14 reconstruction PASS
+10: BQG14 orthogonality PASS
+10: BL15 reconstruction PASS
+10: BL15 multi-RHS PASS
+10: BCG15 reconstruction PASS
+10: BCG15 multi-RHS PASS
+10: BQG15 reconstruction PASS
+10: BQG15 orthogonality PASS
+10: BL16 reconstruction PASS
+10: BL16 multi-RHS PASS
+10: BCG16 reconstruction PASS
+10: BCG16 multi-RHS PASS
+10: BQG16 reconstruction PASS
+10: BQG16 orthogonality PASS
+10: BL17 reconstruction PASS
+10: BL17 multi-RHS PASS
+10: BCG17 reconstruction PASS
+10: BCG17 multi-RHS PASS
+10: BQG17 reconstruction PASS
+10: BQG17 orthogonality PASS
+10: BL18 reconstruction PASS
+10: BL18 multi-RHS PASS
+10: BCG18 reconstruction PASS
+10: BCG18 multi-RHS PASS
+10: BQG18 reconstruction PASS
+10: BQG18 orthogonality PASS
+10: BL19 reconstruction PASS
+10: BL19 multi-RHS PASS
+10: BCG19 reconstruction PASS
+10: BCG19 multi-RHS PASS
+10: BQG19 reconstruction PASS
+10: BQG19 orthogonality PASS
+10: B-QR tiny reflector PASS
+10: B-rcond minimum scale PASS
+10: 122/122 PASS
+10/13 Test #10: linear_factor_bank ...............   Passed    0.01 sec
+test 11
+      Start 11: spectral_contracts
+
+11: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/spectral_contracts
+11: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+11: Test timeout computed to be: 1500
+11: CTC01 PASS
+11: CTC02 PASS
+11: CTC03 PASS
+11: CTC04 PASS
+11: CTC05 PASS
+11: CTC06 PASS
+11: CTC07 PASS
+11: CTC08 PASS
+11: CTC09 PASS
+11: CTC10 PASS
+11: CTC11 PASS
+11: CTC12 PASS
+11: CTC13 PASS
+11: CTC14 PASS
+11: CTC15 PASS
+11: CTC16 PASS
+11: CTC17 PASS
+11: CTC18 PASS
+11: CTC19 PASS
+11: CTC20 PASS
+11: CTC21 PASS
+11: CTC23 PASS
+11: CTC24 PASS
+11: CTC26 PASS
+11: CTC29 PASS
+11: CTC28 PASS
+11: CTC27 PASS
+11: CTC22 PASS
+11: CTC25 PASS
+11: CTC30 PASS
+11: CTC31 PASS
+11: CTC32 PASS
+11: CTC33 PASS
+11: CTC34 PASS
+11: CTC35 PASS
+11: CTC36 PASS
+11: CTC37 PASS
+11: CTC38 PASS
+11: CTC39 PASS
+11: CTC40 PASS
+11: CTC41 PASS
+11: CTC42 PASS
+11: FF05 PASS
+11: FF05-exact-boundary PASS
+11: FF13 PASS
+11: FF08 PASS
+11: 46/46 PASS
+11/13 Test #11: spectral_contracts ...............   Passed    0.00 sec
+test 12
+      Start 12: spectral_workspace
+
+12: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/spectral_workspace
+12: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+12: Test timeout computed to be: 1500
+12: CWS0-exact PASS
+12: CWS0-real-short PASS
+12: CWS0-index-short PASS
+12: CWS0-alias PASS
+12: CWS1-exact PASS
+12: CWS1-real-short PASS
+12: CWS1-index-short PASS
+12: CWS1-alias PASS
+12: CWS2-exact PASS
+12: CWS2-real-short PASS
+12: CWS2-index-short PASS
+12: CWS2-alias PASS
+12: CWS3-exact PASS
+12: CWS3-real-short PASS
+12: CWS3-index-short PASS
+12: CWS3-alias PASS
+12: CWS4-exact PASS
+12: CWS4-real-short PASS
+12: CWS4-index-short PASS
+12: CWS4-alias PASS
+12: CWS5-exact PASS
+12: CWS5-real-short PASS
+12: CWS5-index-short PASS
+12: CWS5-alias PASS
+12: CWS6-exact PASS
+12: CWS6-real-short PASS
+12: CWS6-index-short PASS
+12: CWS6-alias PASS
+12: 28/28 PASS
+12/13 Test #12: spectral_workspace ...............   Passed    0.00 sec
+test 13
+      Start 13: spectral_bank
+
+13: Test command: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release/spectral_bank
+13: Working Directory: /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/release
+13: Test timeout computed to be: 1500
+13: SB2x2-0-status PASS
+13: SB2x2-0-spectrum PASS
+13: SB2x2-0-reconstruction PASS
+13: SB2x2-0-orthogonal PASS
+13: SB2x2-0-residuals PASS
+13: SB2x2-0-rank PASS
+13: SB2x2-1-status PASS
+13: SB2x2-1-spectrum PASS
+13: SB2x2-1-reconstruction PASS
+13: SB2x2-1-orthogonal PASS
+13: SB2x2-1-residuals PASS
+13: SB2x2-1-rank PASS
+13: SB2x2-2-status PASS
+13: SB2x2-2-spectrum PASS
+13: SB2x2-2-reconstruction PASS
+13: SB2x2-2-orthogonal PASS
+13: SB2x2-2-residuals PASS
+13: SB2x2-2-rank PASS
+13: SB2x2-3-status PASS
+13: SB2x2-3-spectrum PASS
+13: SB2x2-3-reconstruction PASS
+13: SB2x2-3-orthogonal PASS
+13: SB2x2-3-residuals PASS
+13: SB2x2-3-rank PASS
+13: SB2x2-4-status PASS
+13: SB2x2-4-spectrum PASS
+13: SB2x2-4-reconstruction PASS
+13: SB2x2-4-orthogonal PASS
+13: SB2x2-4-residuals PASS
+13: SB2x2-4-rank PASS
+13: SB5x3-0-status PASS
+13: SB5x3-0-spectrum PASS
+13: SB5x3-0-reconstruction PASS
+13: SB5x3-0-orthogonal PASS
+13: SB5x3-0-residuals PASS
+13: SB5x3-0-rank PASS
+13: SB5x3-1-status PASS
+13: SB5x3-1-spectrum PASS
+13: SB5x3-1-reconstruction PASS
+13: SB5x3-1-orthogonal PASS
+13: SB5x3-1-residuals PASS
+13: SB5x3-1-rank PASS
+13: SB5x3-2-status PASS
+13: SB5x3-2-spectrum PASS
+13: SB5x3-2-reconstruction PASS
+13: SB5x3-2-orthogonal PASS
+13: SB5x3-2-residuals PASS
+13: SB5x3-2-rank PASS
+13: SB5x3-3-status PASS
+13: SB5x3-3-spectrum PASS
+13: SB5x3-3-reconstruction PASS
+13: SB5x3-3-orthogonal PASS
+13: SB5x3-3-residuals PASS
+13: SB5x3-3-rank PASS
+13: SB5x3-4-status PASS
+13: SB5x3-4-spectrum PASS
+13: SB5x3-4-reconstruction PASS
+13: SB5x3-4-orthogonal PASS
+13: SB5x3-4-residuals PASS
+13: SB5x3-4-rank PASS
+13: SB3x5-0-status PASS
+13: SB3x5-0-spectrum PASS
+13: SB3x5-0-reconstruction PASS
+13: SB3x5-0-orthogonal PASS
+13: SB3x5-0-residuals PASS
+13: SB3x5-0-rank PASS
+13: SB3x5-1-status PASS
+13: SB3x5-1-spectrum PASS
+13: SB3x5-1-reconstruction PASS
+13: SB3x5-1-orthogonal PASS
+13: SB3x5-1-residuals PASS
+13: SB3x5-1-rank PASS
+13: SB3x5-2-status PASS
+13: SB3x5-2-spectrum PASS
+13: SB3x5-2-reconstruction PASS
+13: SB3x5-2-orthogonal PASS
+13: SB3x5-2-residuals PASS
+13: SB3x5-2-rank PASS
+13: SB3x5-3-status PASS
+13: SB3x5-3-spectrum PASS
+13: SB3x5-3-reconstruction PASS
+13: SB3x5-3-orthogonal PASS
+13: SB3x5-3-residuals PASS
+13: SB3x5-3-rank PASS
+13: SB3x5-4-status PASS
+13: SB3x5-4-spectrum PASS
+13: SB3x5-4-reconstruction PASS
+13: SB3x5-4-orthogonal PASS
+13: SB3x5-4-residuals PASS
+13: SB3x5-4-rank PASS
+13: SB8x8-0-status PASS
+13: SB8x8-0-spectrum PASS
+13: SB8x8-0-reconstruction PASS
+13: SB8x8-0-orthogonal PASS
+13: SB8x8-0-residuals PASS
+13: SB8x8-0-rank PASS
+13: SB8x8-1-status PASS
+13: SB8x8-1-spectrum PASS
+13: SB8x8-1-reconstruction PASS
+13: SB8x8-1-orthogonal PASS
+13: SB8x8-1-residuals PASS
+13: SB8x8-1-rank PASS
+13: SB8x8-2-status PASS
+13: SB8x8-2-spectrum PASS
+13: SB8x8-2-reconstruction PASS
+13: SB8x8-2-orthogonal PASS
+13: SB8x8-2-residuals PASS
+13: SB8x8-2-rank PASS
+13: SB8x8-3-status PASS
+13: SB8x8-3-spectrum PASS
+13: SB8x8-3-reconstruction PASS
+13: SB8x8-3-orthogonal PASS
+13: SB8x8-3-residuals PASS
+13: SB8x8-3-rank PASS
+13: SB8x8-4-status PASS
+13: SB8x8-4-spectrum PASS
+13: SB8x8-4-reconstruction PASS
+13: SB8x8-4-orthogonal PASS
+13: SB8x8-4-residuals PASS
+13: SB8x8-4-rank PASS
+13: SB12x6-0-status PASS
+13: SB12x6-0-spectrum PASS
+13: SB12x6-0-reconstruction PASS
+13: SB12x6-0-orthogonal PASS
+13: SB12x6-0-residuals PASS
+13: SB12x6-0-rank PASS
+13: SB12x6-1-status PASS
+13: SB12x6-1-spectrum PASS
+13: SB12x6-1-reconstruction PASS
+13: SB12x6-1-orthogonal PASS
+13: SB12x6-1-residuals PASS
+13: SB12x6-1-rank PASS
+13: SB12x6-2-status PASS
+13: SB12x6-2-spectrum PASS
+13: SB12x6-2-reconstruction PASS
+13: SB12x6-2-orthogonal PASS
+13: SB12x6-2-residuals PASS
+13: SB12x6-2-rank PASS
+13: SB12x6-3-status PASS
+13: SB12x6-3-spectrum PASS
+13: SB12x6-3-reconstruction PASS
+13: SB12x6-3-orthogonal PASS
+13: SB12x6-3-residuals PASS
+13: SB12x6-3-rank PASS
+13: SB12x6-4-status PASS
+13: SB12x6-4-spectrum PASS
+13: SB12x6-4-reconstruction PASS
+13: SB12x6-4-orthogonal PASS
+13: SB12x6-4-residuals PASS
+13: SB12x6-4-rank PASS
+13: SB6x12-0-status PASS
+13: SB6x12-0-spectrum PASS
+13: SB6x12-0-reconstruction PASS
+13: SB6x12-0-orthogonal PASS
+13: SB6x12-0-residuals PASS
+13: SB6x12-0-rank PASS
+13: SB6x12-1-status PASS
+13: SB6x12-1-spectrum PASS
+13: SB6x12-1-reconstruction PASS
+13: SB6x12-1-orthogonal PASS
+13: SB6x12-1-residuals PASS
+13: SB6x12-1-rank PASS
+13: SB6x12-2-status PASS
+13: SB6x12-2-spectrum PASS
+13: SB6x12-2-reconstruction PASS
+13: SB6x12-2-orthogonal PASS
+13: SB6x12-2-residuals PASS
+13: SB6x12-2-rank PASS
+13: SB6x12-3-status PASS
+13: SB6x12-3-spectrum PASS
+13: SB6x12-3-reconstruction PASS
+13: SB6x12-3-orthogonal PASS
+13: SB6x12-3-residuals PASS
+13: SB6x12-3-rank PASS
+13: SB6x12-4-status PASS
+13: SB6x12-4-spectrum PASS
+13: SB6x12-4-reconstruction PASS
+13: SB6x12-4-orthogonal PASS
+13: SB6x12-4-residuals PASS
+13: SB6x12-4-rank PASS
+13: EB2-0-status PASS
+13: EB2-0-spectrum PASS
+13: EB2-0-residual PASS
+13: EB2-0-orthogonal PASS
+13: EB2-1-status PASS
+13: EB2-1-spectrum PASS
+13: EB2-1-residual PASS
+13: EB2-1-orthogonal PASS
+13: EB4-0-status PASS
+13: EB4-0-spectrum PASS
+13: EB4-0-residual PASS
+13: EB4-0-orthogonal PASS
+13: EB4-1-status PASS
+13: EB4-1-spectrum PASS
+13: EB4-1-residual PASS
+13: EB4-1-orthogonal PASS
+13: EB6-0-status PASS
+13: EB6-0-spectrum PASS
+13: EB6-0-residual PASS
+13: EB6-0-orthogonal PASS
+13: EB6-1-status PASS
+13: EB6-1-spectrum PASS
+13: EB6-1-residual PASS
+13: EB6-1-orthogonal PASS
+13: EB8-0-status PASS
+13: EB8-0-spectrum PASS
+13: EB8-0-residual PASS
+13: EB8-0-orthogonal PASS
+13: EB8-1-status PASS
+13: EB8-1-spectrum PASS
+13: EB8-1-residual PASS
+13: EB8-1-orthogonal PASS
+13: EB10-0-status PASS
+13: EB10-0-spectrum PASS
+13: EB10-0-residual PASS
+13: EB10-0-orthogonal PASS
+13: EB10-1-status PASS
+13: EB10-1-spectrum PASS
+13: EB10-1-residual PASS
+13: EB10-1-orthogonal PASS
+13: EB12-0-status PASS
+13: EB12-0-spectrum PASS
+13: EB12-0-residual PASS
+13: EB12-0-orthogonal PASS
+13: EB12-1-status PASS
+13: EB12-1-spectrum PASS
+13: EB12-1-residual PASS
+13: EB12-1-orthogonal PASS
+13: CE-lstsq-tiny-reciprocal PASS
+13: CE-tikhonov-max PASS
+13: 230/230 PASS
+13/13 Test #13: spectral_bank ....................   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 13
+
+Total Test time (real) =   0.07 sec

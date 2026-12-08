@@ -1,0 +1,46 @@
+{
+  "phase": "MP-F2-B",
+  "version": "0.2.0-dev",
+  "api": 35,
+  "A_regression": 1294,
+  "B": 658,
+  "total_native_per_run": 1952,
+  "release_ctest": "10/10",
+  "sanitizers_ctest": "10/10",
+  "B_historical_external": "47/47",
+  "B_native_applicable": "45/45",
+  "B_contract_original": "36/36",
+  "B_contract_suite": "50/50",
+  "B_workspace": "39/39",
+  "B_quality": "207/207",
+  "B_division": "195/195",
+  "B_factor_bank": "122/122",
+  "installed_symbols": "35/35",
+  "consumer_A_cases": 10,
+  "consumer_A_values": 24,
+  "consumer_B_cases": 15,
+  "consumer_B_values": 44,
+  "hilbert_native_states": 9,
+  "R": "pending; no Rscript",
+  "macOS": "pending",
+  "benchmark_full_rows": 46,
+  "benchmark_full_core_dims": [
+    8,
+    32,
+    128,
+    256
+  ],
+  "benchmark_full_diag_dims": [
+    8,
+    32
+  ],
+  "benchmark_full_build": "arithmetic identical precursor before required-pointer checks; see provenance",
+  "benchmark_final_repeat_rows": 26,
+  "pending": [
+    "macOS and independent R-C23",
+    "final full-grid benchmark; diagnostics 128/256",
+    "MP-F0 source recovery",
+    "FFI and C",
+    "publication/ABI ratification"
+  ]
+}

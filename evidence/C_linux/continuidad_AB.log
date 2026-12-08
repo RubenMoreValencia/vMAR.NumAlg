@@ -1,0 +1,5 @@
+src/numalg.c: idéntico
+src/exact.c: idéntico
+src/exact.h: idéntico
+src/linear.c: idéntico
+src/linear_internal.h: idéntico

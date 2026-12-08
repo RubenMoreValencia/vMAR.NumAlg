@@ -1,0 +1,18 @@
+Package: vmar.numalg
+Type: Package
+Title: R Consumer of the Native vMAR.NumAlg C23 Engine
+Version: 1.0.0
+Authors@R: person("Rubén Alexander", "More Valencia", role = c("aut", "cre"), email = "rmorev@unp.edu.pe")
+Description: Calls the independently installed vMAR.NumAlg shared library through
+    its versioned flat-buffer foreign function interface. Provides shape-aware
+    wrappers for algebraic, linear and spectral operations. Does not implement
+    or emulate numerical algorithms in R. Requires the matching native engine.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 4.2.0)
+Suggests: testthat (>= 3.0.0), roxygen2
+Config/testthat/edition: 3
+NeedsCompilation: no
+SystemRequirements: Independently installed vMAR.NumAlg native shared library, FFI v1

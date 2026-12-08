@@ -1,0 +1,64 @@
+{
+  "version": "0.3.0-dev",
+  "api": 44,
+  "baseline_B_manifest": 139,
+  "mp_f1_final_manifest": 75,
+  "reference_C_manifest": 14,
+  "native_A_B": 1952,
+  "native_C": {
+    "contracts_and_frontiers": 46,
+    "workspace": 28,
+    "spectral_bank": 230
+  },
+  "native_total": 2256,
+  "ctest_release": "13/13",
+  "ctest_sanitizers": "13/13",
+  "external_C": {
+    "historical_applicable": 88,
+    "additional": 996,
+    "total": 1084,
+    "passed": 1084
+  },
+  "mantissa64": {
+    "ctest": "13/13",
+    "native": 2256,
+    "external": 1084
+  },
+  "consumers": {
+    "A": [
+      10,
+      24
+    ],
+    "B": [
+      15,
+      44
+    ],
+    "C": [
+      13,
+      36
+    ]
+  },
+  "benchmark_C": {
+    "rows": 20,
+    "dimensions_base": [
+      8,
+      32
+    ],
+    "warmups": 5,
+    "repetitions": 20,
+    "partial_repeat_rows": 14
+  },
+  "integral_exit": 0,
+  "integral_benchmarks_disabled": true,
+  "R_C": "prepared_not_executed",
+  "macOS_C": "pending",
+  "publication": "not_started",
+  "profile": "separate exponent and mantissa; default long double precision, forced binary64 verified",
+  "pending": [
+    "benchmark C 128/256",
+    "macOS AppleClang",
+    "R-C23 C",
+    "MP-F2-D FFI",
+    "MP-F0 outstanding sources"
+  ]
+}

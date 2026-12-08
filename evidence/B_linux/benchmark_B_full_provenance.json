@@ -1,0 +1,20 @@
+{
+  "source_linear_sha256_reconstructed_before_required_pointer_gates": "2eb2c6a3f1091163fea522aed53c3434260148f215d9205027c89764f521fbb6",
+  "bench_executable_sha256": "7b213d5b7277dd04322abadcd2118eccc36c024805af16c30cac548fb5038dd0",
+  "shared_library_sha256": "a5fb76f209bfd48761f0a8d72daced495f99e18bc6487ab99ced9d0af0bb3eb4",
+  "source_benchmark_sha256": "3b05dfd7f52e3f91f520570be11e43d88f5bea07115725a310f2d69539a6235f",
+  "scope": "pre-final successful arithmetic, before explicit null-pointer gates and formatting; no source arithmetic change afterwards",
+  "grid": [
+    8,
+    32,
+    128,
+    256
+  ],
+  "diag_grid": [
+    8,
+    32
+  ],
+  "warmups": 5,
+  "measured_repeats": 20,
+  "exit_code": 0
+}

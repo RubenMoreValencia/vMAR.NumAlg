@@ -1,0 +1,61 @@
+[  2%] Building C object CMakeFiles/vmar_numalg.dir/src/numalg.c.o
+[  4%] Building C object CMakeFiles/vmar_numalg.dir/src/exact.c.o
+[  7%] Building C object CMakeFiles/vmar_numalg.dir/src/linear.c.o
+[  9%] Building C object CMakeFiles/vmar_numalg.dir/src/spectral.c.o
+[ 11%] Linking C shared library libvmar_numalg.so
+[ 11%] Built target vmar_numalg
+[ 14%] Building C object CMakeFiles/fixtures.dir/tests/fixtures.c.o
+[ 16%] Linking C executable fixtures
+[ 16%] Built target fixtures
+[ 19%] Building C object CMakeFiles/contracts.dir/tests/contracts.c.o
+[ 21%] Linking C executable contracts
+[ 21%] Built target contracts
+[ 23%] Building C object CMakeFiles/random_cases.dir/tests/random_cases.c.o
+[ 26%] Linking C executable random_cases
+[ 26%] Built target random_cases
+[ 28%] Building C object CMakeFiles/frontiers.dir/tests/frontiers.c.o
+[ 30%] Building C object CMakeFiles/frontiers.dir/src/exact.c.o
+[ 33%] Linking C executable frontiers
+[ 33%] Built target frontiers
+[ 35%] Building C object CMakeFiles/linear_reference.dir/tests/linear_reference.c.o
+[ 38%] Linking C executable linear_reference
+[ 38%] Built target linear_reference
+[ 40%] Building C object CMakeFiles/linear_contracts.dir/tests/linear_contracts.c.o
+[ 42%] Linking C executable linear_contracts
+[ 42%] Built target linear_contracts
+[ 45%] Building C object CMakeFiles/linear_workspace.dir/tests/linear_workspace.c.o
+[ 47%] Linking C executable linear_workspace
+[ 47%] Built target linear_workspace
+[ 50%] Building C object CMakeFiles/linear_quality_exact.dir/tests/linear_quality_exact.c.o
+[ 52%] Linking C executable linear_quality_exact
+[ 52%] Built target linear_quality_exact
+[ 54%] Building C object CMakeFiles/linear_division_exact.dir/tests/linear_division_exact.c.o
+[ 57%] Linking C executable linear_division_exact
+[ 57%] Built target linear_division_exact
+[ 59%] Building C object CMakeFiles/linear_factor_bank.dir/tests/linear_factor_bank.c.o
+[ 61%] Linking C executable linear_factor_bank
+[ 61%] Built target linear_factor_bank
+[ 64%] Building C object CMakeFiles/spectral_contracts.dir/tests/spectral_contracts.c.o
+[ 66%] Linking C executable spectral_contracts
+[ 66%] Built target spectral_contracts
+[ 69%] Building C object CMakeFiles/spectral_workspace.dir/tests/spectral_workspace.c.o
+[ 71%] Linking C executable spectral_workspace
+[ 71%] Built target spectral_workspace
+[ 73%] Building C object CMakeFiles/spectral_bank.dir/tests/spectral_bank.c.o
+[ 76%] Linking C executable spectral_bank
+[ 76%] Built target spectral_bank
+[ 78%] Building C object CMakeFiles/numalg_bench.dir/benchmarks/bench.c.o
+[ 80%] Linking C executable numalg_bench
+[ 80%] Built target numalg_bench
+[ 83%] Building C object CMakeFiles/numalg_adversarial.dir/benchmarks/adversarial.c.o
+[ 85%] Linking C executable numalg_adversarial
+[ 85%] Built target numalg_adversarial
+[ 88%] Building C object CMakeFiles/numalg_hilbert.dir/benchmarks/hilbert.c.o
+[ 90%] Linking C executable numalg_hilbert
+[ 90%] Built target numalg_hilbert
+[ 92%] Building C object CMakeFiles/numalg_bench_B.dir/benchmarks/bench_linear.c.o
+[ 95%] Linking C executable numalg_bench_B
+[ 95%] Built target numalg_bench_B
+[ 97%] Building C object CMakeFiles/numalg_bench_C.dir/benchmarks/bench_spectral.c.o
+[100%] Linking C executable numalg_bench_C
+[100%] Built target numalg_bench_C

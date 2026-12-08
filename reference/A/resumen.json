@@ -1,0 +1,11 @@
+{
+  "estado": "especificacion_candidata",
+  "oracle_python_pass": 52,
+  "oracle_python_total": 52,
+  "contratos_pendientes": 30,
+  "oracle_R_pendiente": 10,
+  "header_sintaxis": "PASS clang 17 C2x",
+  "motor_numalg_ejecutado": false,
+  "revision_repositorios": 8,
+  "pruebas_macos_reportadas": 90
+}

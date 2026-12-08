@@ -1,0 +1,37 @@
+id,operacion,escenario,esperado
+BC01,tri,diagonal cero,ERR_ZERO_PIVOT salida intacta
+BC02,tri,triangulo inactivo NaN,no leer
+BC03,tri,diagonal unitaria NaN,no leer diagonal
+BC04,tri,transpuesta,solucion analitica
+BC05,tri,multiples RHS,solucion analitica
+BC06,LU,pivote inicial cero,perm correcta
+BC07,LU,empate pivote,primer indice
+BC08,LU,pivote cero tardio,salidas intactas
+BC09,LU,perm repetida,ERR_ARGUMENT
+BC10,LU,perm fuera de rango,ERR_ARGUMENT
+BC11,QR,matriz alta,reconstruccion y ortogonalidad
+BC12,QR,matriz ancha,reconstruccion y ortogonalidad
+BC13,QR,cola cero,tau cero
+BC14,QR,columna cero,factor valido
+BC15,QR,empate norma,primer indice
+BC16,QR,escala extrema,contrato de rango
+BC17,QR,rango deficiente,diagnostico prefijo
+BC18,LS,rango deficiente,ERR_RANK_POLICY
+BC19,LS,matriz ancha,ERR_DIMENSION
+BC20,LS,residuo no cero,estacionariedad
+BC21,Cholesky,no simetrica,ERR_NOT_SYMMETRIC
+BC22,Cholesky,indefinida,ERR_NOT_POSDEF
+BC23,Cholesky,semidefinida,ERR_NOT_POSDEF
+BC24,det,producto fuera de rango,logabs finito
+BC25,cond,diagonal mal condicionada,rcond analitico
+BC26,cond,escala global extrema,rcond invariante
+BC27,refine,estancamiento,conservar mejor eta
+BC28,refine,iteraciones cero,diagnostico sin correccion
+BC29,project,idempotencia,proyeccion ortogonal
+BC30,todos,workspace insuficiente,ERR_WORKSPACE
+BC31,todos,alias de salidas,ERR_ALIAS
+BC32,todos,capacidad overflow,ERR_CAPACITY
+BC33,todos,padding sentinel,conservar bits
+BC34,todos,entrada activa NaN,ERR_NONFINITE
+BC35,todos,fallo tardio,atomicidad de todas salidas
+BC36,todos,entorno incompatible,ERR_ENV

@@ -1,0 +1,955 @@
+[
+  {
+    "id": "N01",
+    "op": "l2",
+    "args": [
+      [
+        "0x1.8000000000000p+1",
+        "0x1.0000000000000p+2"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.4000000000000p+2",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N02",
+    "op": "l2",
+    "args": [
+      [
+        "0x1.0000000000000p+600",
+        "0x0.0p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.0000000000000p+600",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N03",
+    "op": "l2",
+    "args": [
+      [
+        "0x1.0000000000000p-600",
+        "0x0.0p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.0000000000000p-600",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N04",
+    "op": "l2",
+    "args": [
+      [
+        "0x1.4e718d7d7625ap+664",
+        "0x1.4e718d7d7625ap+664"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.d8f9811335b57p+664",
+    "reference": "Contraste libm hypot independiente"
+  },
+  {
+    "id": "N05",
+    "op": "l2",
+    "args": [
+      [
+        "0x1.87e92154ef7acp-665",
+        "0x1.87e92154ef7acp-665"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.151f68876f410p-664",
+    "reference": "Contraste libm hypot independiente"
+  },
+  {
+    "id": "N06",
+    "op": "l2",
+    "args": [
+      [
+        "0x0.0000000000001p-1022",
+        "0x0.0000000000001p-1022"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x0.0000000000001p-1022",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N07",
+    "op": "l2",
+    "args": [
+      [
+        "0x1.fffffffffffffp+1023",
+        "0x1.fffffffffffffp+1023"
+      ]
+    ],
+    "status": "ERR_RANGE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N08",
+    "op": "l2",
+    "args": [
+      [
+        "-0x0.0p+0",
+        "0x0.0p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x0.0p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N09",
+    "op": "l1",
+    "args": [
+      [
+        "-0x1.8000000000000p+1",
+        "0x1.0000000000000p+2"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.c000000000000p+2",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N10",
+    "op": "l1",
+    "args": [
+      [
+        "0x1.fffffffffffffp+1023",
+        "0x1.fffffffffffffp+1023"
+      ]
+    ],
+    "status": "ERR_RANGE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N11",
+    "op": "linf",
+    "args": [
+      [
+        "-0x1.8000000000000p+1",
+        "0x1.0000000000000p+2"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.0000000000000p+2",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N12",
+    "op": "l2",
+    "args": [
+      [
+        "nan",
+        "0x1.0000000000000p+0"
+      ]
+    ],
+    "status": "ERR_NONFINITE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N13",
+    "op": "l1",
+    "args": [
+      [
+        "inf"
+      ]
+    ],
+    "status": "ERR_NONFINITE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N14",
+    "op": "l1",
+    "args": [
+      [
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p-53"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.0000000000000p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "N15",
+    "op": "l1",
+    "args": [
+      [
+        "0x1.0000000000000p+0",
+        "0x1.8000000000000p-52"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.0000000000002p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D01",
+    "op": "dot",
+    "args": [
+      [
+        "0x1.1c37937e08000p+53",
+        "0x1.0000000000000p+0",
+        "-0x1.1c37937e08000p+53"
+      ],
+      [
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.0000000000000p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D02",
+    "op": "dot",
+    "args": [
+      [
+        "0x1.0000000000000p+600",
+        "0x1.0000000000000p+600",
+        "0x1.0000000000000p+0"
+      ],
+      [
+        "0x1.0000000000000p+600",
+        "-0x1.0000000000000p+600",
+        "0x1.0000000000000p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.0000000000000p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D03",
+    "op": "dot",
+    "args": [
+      [
+        "0x1.0000000000000p+600",
+        "0x1.0000000000000p-600"
+      ],
+      [
+        "0x1.0000000000000p-600",
+        "0x1.0000000000000p+600"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.0000000000000p+1",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D04",
+    "op": "dot",
+    "args": [
+      [
+        "0x0.0000000000001p-1022"
+      ],
+      [
+        "0x1.0000000000000p-1"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x0.0p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D05",
+    "op": "dot",
+    "args": [
+      [
+        "-0x0.0000000000001p-1022"
+      ],
+      [
+        "0x1.0000000000000p-1"
+      ]
+    ],
+    "status": "OK",
+    "expected": "-0x0.0p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D06",
+    "op": "dot",
+    "args": [
+      [
+        "0x0.0000000000001p-1022",
+        "0x0.0000000000001p-1022"
+      ],
+      [
+        "0x1.0000000000000p-1",
+        "0x1.0000000000000p-1"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x0.0000000000001p-1022",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D07",
+    "op": "dot",
+    "args": [
+      [
+        "0x1.fffffffffffffp+1023"
+      ],
+      [
+        "0x1.0000000000000p+1"
+      ]
+    ],
+    "status": "ERR_RANGE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D08",
+    "op": "dot",
+    "args": [
+      [
+        "inf"
+      ],
+      [
+        "0x0.0p+0"
+      ]
+    ],
+    "status": "ERR_NONFINITE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D09",
+    "op": "dot",
+    "args": [
+      [
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+1",
+        "0x1.8000000000000p+1"
+      ],
+      [
+        "0x1.0000000000000p+2",
+        "-0x1.4000000000000p+2",
+        "0x1.8000000000000p+2"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.8000000000000p+3",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "D10",
+    "op": "dot",
+    "args": [
+      [
+        "0x1.fffffffffffffp+1023",
+        "0x1.fffffffffffffp+1023"
+      ],
+      [
+        "0x1.0000000000000p+0",
+        "-0x1.0000000000000p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x0.0p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "S01",
+    "op": "distance",
+    "args": [
+      [
+        "0x1.8000000000000p+1",
+        "0x1.0000000000000p+2"
+      ],
+      [
+        "0x0.0p+0",
+        "0x0.0p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.4000000000000p+2",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "S02",
+    "op": "distance",
+    "args": [
+      [
+        "0x1.fffffffffffffp+1023"
+      ],
+      [
+        "-0x1.fffffffffffffp+1023"
+      ]
+    ],
+    "status": "ERR_RANGE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "S03",
+    "op": "distance",
+    "args": [
+      [
+        "0x0.0000000000001p-1022"
+      ],
+      [
+        "0x0.0p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x0.0000000000001p-1022",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "S04",
+    "op": "distance",
+    "args": [
+      [
+        "0x1.0000000000000p+600"
+      ],
+      [
+        "0x1.0000000000000p+600"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x0.0p+0",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "S05",
+    "op": "distance",
+    "args": [
+      [
+        "0x1.4e718d7d7625ap+664",
+        "0x1.4e718d7d7625ap+664"
+      ],
+      [
+        "0x0.0p+0",
+        "0x0.0p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.d8f9811335b57p+664",
+    "reference": "Contraste libm hypot"
+  },
+  {
+    "id": "S06",
+    "op": "distance",
+    "args": [
+      [
+        "0x1.87e92154ef7acp-665",
+        "0x1.87e92154ef7acp-665"
+      ],
+      [
+        "0x0.0p+0",
+        "0x0.0p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.151f68876f410p-664",
+    "reference": "Contraste libm hypot"
+  },
+  {
+    "id": "V01",
+    "op": "copy",
+    "args": [
+      [
+        "-0x0.0p+0",
+        "0x1.0000000000000p+0",
+        "0x0.0000000000001p-1022"
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      "-0x0.0p+0",
+      "0x1.0000000000000p+0",
+      "0x0.0000000000001p-1022"
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V02",
+    "op": "scale",
+    "args": [
+      [
+        "0x1.0000000000000p+1",
+        "-0x1.8000000000000p+1"
+      ],
+      "0x1.0000000000000p+1"
+    ],
+    "status": "OK",
+    "expected": [
+      "0x1.0000000000000p+2",
+      "-0x1.8000000000000p+2"
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V03",
+    "op": "scale",
+    "args": [
+      [
+        "0x1.fffffffffffffp+1023"
+      ],
+      "0x1.0000000000000p+1"
+    ],
+    "status": "ERR_RANGE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V04",
+    "op": "add",
+    "args": [
+      [
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+1"
+      ],
+      [
+        "0x1.8000000000000p+1",
+        "0x1.0000000000000p+2"
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      "0x1.0000000000000p+2",
+      "0x1.8000000000000p+2"
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V05",
+    "op": "sub",
+    "args": [
+      [
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+1"
+      ],
+      [
+        "0x1.8000000000000p+1",
+        "0x1.0000000000000p+2"
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      "-0x1.0000000000000p+1",
+      "-0x1.0000000000000p+1"
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V06",
+    "op": "axpy",
+    "args": [
+      [
+        "0x1.fffffffffffffp+1023"
+      ],
+      [
+        "-0x1.fffffffffffffp+1023"
+      ],
+      "0x1.0000000000000p+1"
+    ],
+    "status": "OK",
+    "expected": [
+      "0x1.fffffffffffffp+1023"
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V07",
+    "op": "axpy",
+    "args": [
+      [
+        "nan"
+      ],
+      [
+        "0x1.0000000000000p+0"
+      ],
+      "0x0.0p+0"
+    ],
+    "status": "ERR_NONFINITE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V08",
+    "op": "outer",
+    "args": [
+      [
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+1"
+      ],
+      [
+        "0x1.8000000000000p+1",
+        "0x1.0000000000000p+2",
+        "0x1.4000000000000p+2"
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      [
+        "0x1.8000000000000p+1",
+        "0x1.0000000000000p+2",
+        "0x1.4000000000000p+2"
+      ],
+      [
+        "0x1.8000000000000p+2",
+        "0x1.0000000000000p+3",
+        "0x1.4000000000000p+3"
+      ]
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V09",
+    "op": "outer",
+    "args": [
+      [
+        "0x1.fffffffffffffp+1023"
+      ],
+      [
+        "0x1.0000000000000p+1"
+      ]
+    ],
+    "status": "ERR_RANGE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "V10",
+    "op": "add",
+    "args": [
+      [
+        "0x1.0000000000000p+0",
+        "0x1.fffffffffffffp+1023"
+      ],
+      [
+        "0x1.0000000000000p+0",
+        "0x1.fffffffffffffp+1023"
+      ]
+    ],
+    "status": "ERR_RANGE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M01",
+    "op": "gemv",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x1.0000000000000p+1",
+          "0x1.8000000000000p+1"
+        ],
+        [
+          "0x1.0000000000000p+2",
+          "0x1.4000000000000p+2",
+          "0x1.8000000000000p+2"
+        ]
+      ],
+      [
+        "0x1.0000000000000p+0",
+        "0x0.0p+0",
+        "-0x1.0000000000000p+0"
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      "-0x1.0000000000000p+1",
+      "-0x1.0000000000000p+1"
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M02",
+    "op": "gemm",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x1.0000000000000p+1",
+          "0x1.8000000000000p+1"
+        ],
+        [
+          "0x1.0000000000000p+2",
+          "0x1.4000000000000p+2",
+          "0x1.8000000000000p+2"
+        ]
+      ],
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x1.0000000000000p+1"
+        ],
+        [
+          "0x0.0p+0",
+          "0x1.0000000000000p+0"
+        ],
+        [
+          "-0x1.0000000000000p+0",
+          "0x0.0p+0"
+        ]
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      [
+        "-0x1.0000000000000p+1",
+        "0x1.0000000000000p+2"
+      ],
+      [
+        "-0x1.0000000000000p+1",
+        "0x1.a000000000000p+3"
+      ]
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M03",
+    "op": "gemm",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+600",
+          "0x1.0000000000000p+600",
+          "0x1.0000000000000p+0"
+        ]
+      ],
+      [
+        [
+          "0x1.0000000000000p+600"
+        ],
+        [
+          "-0x1.0000000000000p+600"
+        ],
+        [
+          "0x1.0000000000000p+0"
+        ]
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      [
+        "0x1.0000000000000p+0"
+      ]
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M04",
+    "op": "transpose",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "-0x0.0p+0",
+          "0x1.8000000000000p+1"
+        ],
+        [
+          "0x1.0000000000000p+2",
+          "0x1.4000000000000p+2",
+          "0x1.8000000000000p+2"
+        ]
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      [
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+2"
+      ],
+      [
+        "-0x0.0p+0",
+        "0x1.4000000000000p+2"
+      ],
+      [
+        "0x1.8000000000000p+1",
+        "0x1.8000000000000p+2"
+      ]
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M05",
+    "op": "frobenius",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x1.0000000000000p+1"
+        ],
+        [
+          "0x1.0000000000000p+1",
+          "0x1.0000000000000p+2"
+        ]
+      ]
+    ],
+    "status": "OK",
+    "expected": "0x1.4000000000000p+2",
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M06",
+    "op": "gemv",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x1.0000000000000p+0"
+        ],
+        [
+          "0x1.fffffffffffffp+1023",
+          "0x1.fffffffffffffp+1023"
+        ]
+      ],
+      [
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+0"
+      ]
+    ],
+    "status": "ERR_RANGE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M07",
+    "op": "gemm",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x0.0p+0"
+        ]
+      ],
+      [
+        [
+          "0x0.0p+0"
+        ],
+        [
+          "nan"
+        ]
+      ]
+    ],
+    "status": "ERR_NONFINITE",
+    "expected": null,
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M08",
+    "op": "copy_mat",
+    "args": [
+      [
+        [
+          "-0x0.0p+0",
+          "0x1.0000000000000p+0"
+        ],
+        [
+          "0x1.0000000000000p+1",
+          "0x1.8000000000000p+1"
+        ]
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      [
+        "-0x0.0p+0",
+        "0x1.0000000000000p+0"
+      ],
+      [
+        "0x1.0000000000000p+1",
+        "0x1.8000000000000p+1"
+      ]
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M09",
+    "op": "scale_mat",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x1.0000000000000p+1"
+        ],
+        [
+          "0x1.8000000000000p+1",
+          "0x1.0000000000000p+2"
+        ]
+      ],
+      "-0x1.0000000000000p+1"
+    ],
+    "status": "OK",
+    "expected": [
+      [
+        "-0x1.0000000000000p+1",
+        "-0x1.0000000000000p+2"
+      ],
+      [
+        "-0x1.8000000000000p+2",
+        "-0x1.0000000000000p+3"
+      ]
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M10",
+    "op": "add_mat",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x1.0000000000000p+1"
+        ]
+      ],
+      [
+        [
+          "0x1.8000000000000p+1",
+          "0x1.0000000000000p+2"
+        ]
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      [
+        "0x1.0000000000000p+2",
+        "0x1.8000000000000p+2"
+      ]
+    ],
+    "reference": "Referencia anal\u00edtica"
+  },
+  {
+    "id": "M11",
+    "op": "sub_mat",
+    "args": [
+      [
+        [
+          "0x1.0000000000000p+0",
+          "0x1.0000000000000p+1"
+        ]
+      ],
+      [
+        [
+          "0x1.8000000000000p+1",
+          "0x1.0000000000000p+2"
+        ]
+      ]
+    ],
+    "status": "OK",
+    "expected": [
+      [
+        "-0x1.0000000000000p+1",
+        "-0x1.0000000000000p+1"
+      ]
+    ],
+    "reference": "Referencia anal\u00edtica"
+  }
+]

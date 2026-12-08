@@ -1,0 +1,10 @@
+requisito,operacion,antecedente,propiedad_actual,propiedad_objetivo,decision,evidencia,pendiente
+C-001,vistas vectoriales,vmar state_layout y campos,vMAR,NumAlg,G,contratos históricos,no migrar
+C-002,vistas matriciales,MLP y Prototypes,MLP/Prototypes,NumAlg,G,fuentes locales y API histórica,probar layouts
+C-003,operaciones algebraicas,perdida_gradiente.R,DSNeuralRNAS,NumAlg,G,producto y crossprod R,oráculo independiente
+C-004,dot y outer,src/vmar_regime.c y src/mlp.c,vMAR/MLP,NumAlg,G,acumulación especializada,contrastar rendimiento
+C-004,gemv y gemm,src/mlp.c,MLP,NumAlg,G,gemv especializado; gemm general no localizado,verificar fuente adicional
+C-005,norma L2,src/metrics.c,vMAR.ML,NumAlg,G,B2 hypot estable; referencia exacta nueva,no migrar automáticamente
+C-005,distancia L2,src/prototypes.c,Prototypes,NumAlg,G/D,B2 local 0.3.2; remoto 0.3.5 inspección previa; release PASS macOS,no implica nueva prueba de extremos 0.3.5
+C-005,L1 Linf Frobenius,operaciones matemáticas generales,no determinado,NumAlg,P,especificación candidata,recuperar antes de producción
+C-006,proyección vectorial,forma cuadrática R,no determinado,NumAlg,P,definición matemática,API diferida B/C

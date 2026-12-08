@@ -1,0 +1,19 @@
+Oráculo Python: 52/52 PASS; no se ejecutó NumAlg C23
+Banco histórico y 1200 referencias racionales adicionales reproducidos; fuentes C generadas idénticas.
+B: 207 referencias de calidad, 193 cocientes racionales y datos sellados de Hilbert reproducidos.
+{'total': 47, 'passed': 47, 'numpy': '2.3.5', 'scipy': '1.17.0', 'python': '3.13.5', 'motor': 'referencias externas SciPy/NumPy y Fraction; no NumAlg C23'}
+ESPECIFICACION_C.md: OK
+README.md: OK
+banco.py: OK
+banco_contratos.csv: OK
+numalg_contract.h: OK
+numalg_linear_contract.h: OK
+numalg_spectral_contract.h: OK
+oraculo_R.R: OK
+propiedad_C.csv: OK
+regularizacion.csv: OK
+repositorios.csv: OK
+resultados.csv: OK
+resumen.json: OK
+validacion_header.log: OK
+{'total': 96, 'passed': 96, 'python': '3.13.5', 'numpy': '2.3.5', 'scipy': '1.17.0', 'motor': 'external references, no NumAlg C23'}

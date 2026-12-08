@@ -1,0 +1,19 @@
+# Local build and validation results (sealed published evidence is in evidence/).
+/build-evidence/
+/build/
+/build-*/
+/stage/
+/consumer-build/
+/cmake-build-*/
+/.idea/
+/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/*.egg-info/
+**/.pytest_cache/
+**/.DS_Store
+**/.Rhistory
+**/.RData
+**/*.Rcheck/
+**/.Rproj.user/
+/bindings/python/build/

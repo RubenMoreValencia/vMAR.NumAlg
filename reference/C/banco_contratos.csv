@@ -1,0 +1,43 @@
+id,operacion,escenario,aceptacion,estado
+CTC01,eigen,no simétrica,ERR_NOT_SYMMETRIC,pendiente F2
+CTC02,eigen,matriz cero,"OK, Q ortogonal",pendiente F2
+CTC03,eigen,valores repetidos,proyector de cluster correcto,pendiente F2
+CTC04,eigen,presupuesto agotado,"ERR_NO_CONVERGENCE, salida intacta",pendiente F2
+CTC05,svd,alta,reconstrucción y ortogonalidad,pendiente F2
+CTC06,svd,ancha,formas económicas correctas,pendiente F2
+CTC07,svd,cero,"sigma cero, bases ortogonales",pendiente F2
+CTC08,svd,rango deficiente,reconstrucción sin truncamiento,pendiente F2
+CTC09,svd,escala 1e200 y 1e-200,preservar ambos valores o error explícito,pendiente F2
+CTC10,svd,sigma fuera de rango,ERR_RANGE,pendiente F2
+CTC11,svd,subnormal,no borrar silenciosamente,pendiente F2
+CTC12,svd,presupuesto agotado,ERR_NO_CONVERGENCE,pendiente F2
+CTC13,rank,sigma igual al umbral,excluir,pendiente F2
+CTC14,rank,rango cero,OK,pendiente F2
+CTC15,rank,sigma desordenado,ERR_ARGUMENT,pendiente F2
+CTC16,rank,sigma negativo,ERR_ARGUMENT,pendiente F2
+CTC17,rank,tolerancia negativa,ERR_ARGUMENT,pendiente F2
+CTC18,pinv,rango cero,salida cero,pendiente F2
+CTC19,pinv,truncamiento,MP respecto A_r,pendiente F2
+CTC20,pinv,recíproco fuera de rango,ERR_RANGE si salida no representable,pendiente F2
+CTC21,lstsq,ancha,norma mínima,pendiente F2
+CTC22,lstsq,deficiente,estacionariedad modelo retenido,pendiente F2
+CTC23,lstsq,múltiples RHS,columnas independientes,pendiente F2
+CTC24,project,núcleo derecho ancho,complemento completo,pendiente F2
+CTC25,project,núcleo izquierdo alto,complemento completo,pendiente F2
+CTC26,project,idempotencia,residuo según tolerancia,pendiente F2
+CTC27,basis,rango cero,base núcleo completa,pendiente F2
+CTC28,basis,rango completo,padding lógico cero,pendiente F2
+CTC29,basis,espacio nulo rectangular,dimensión d-r,pendiente F2
+CTC30,tikhonov,lambda cero,ERR_ARGUMENT,pendiente F2
+CTC31,tikhonov,lambda negativo,ERR_ARGUMENT,pendiente F2
+CTC32,tikhonov,lambda extremo,filtro escalado,pendiente F2
+CTC33,tikhonov,sigma cero,contribución cero,pendiente F2
+CTC34,all,NaN activo,ERR_NONFINITE,pendiente F2
+CTC35,all,stride colisiona,ERR_DIMENSION,pendiente F2
+CTC36,all,capacidad insuficiente,ERR_CAPACITY,pendiente F2
+CTC37,all,alias salida entrada,ERR_ALIAS,pendiente F2
+CTC38,all,workspace insuficiente,ERR_WORKSPACE,pendiente F2
+CTC39,all,padding protegido,sin escritura en padding,pendiente F2
+CTC40,all,fallo tardío,todas salidas intactas,pendiente F2
+CTC41,all,overflow dimensión,error checked,pendiente F2
+CTC42,all,entorno FP incompatible,ERR_ENV,pendiente F2

@@ -1,0 +1,7 @@
+id,direct,stable,exact_status,exact_value
+cancel,0,1,0,1
+products_overflow,nan,nan,0,1
+products_underflow,0,0,0,4.9406564584124654e-324
+norm_large,inf,1.414213562373095e+200,0,1.414213562373095e+200
+norm_small,0,1.414213562373095e-200,0,1.414213562373095e-200
+norm_overflow,inf,inf,7,77

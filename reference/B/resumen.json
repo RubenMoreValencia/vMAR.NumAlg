@@ -1,0 +1,8 @@
+{
+  "total": 47,
+  "passed": 47,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python": "3.13.5",
+  "motor": "referencias externas SciPy/NumPy y Fraction; no NumAlg C23"
+}

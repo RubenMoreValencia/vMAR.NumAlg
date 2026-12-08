@@ -1,0 +1,14 @@
+# vmar-numalg 1.0.0
+
+Pure-Python consumer of the native vMAR.NumAlg C23 engine (FFI protocol 1.0.0). Install the C23 engine with CMake first; this wheel does not bundle or emulate it. Set `VMAR_NUMALG_LIBRARY_PATH` to the absolute shared-library filename (or pass it to `NumAlg`). Python >=3.10. No NumPy dependency or fallback to external solvers.
+
+```python
+from vmar_numalg import NumAlg
+na = NumAlg()
+print(na.dot([1e16, 1, -1e16], [1, 1, 1]))  # 1.0
+print(na.solve([[4, 1], [1, 3]], [7, -1]))
+```
+
+All 44 operations are available via high-level methods and `NumAlg.raw`. Matrices are lists of rows, permutations are zero-based, and solve-like methods return matrices for a vector or matrix RHS. Errors raise `NumAlgError` with `code`. The FFI accounts for a maximum of 256 MiB of declared buffers and temporary allocations, not whole-process memory. See the distribution's `README.md`, `docs/API.md` and `docs/FFI_V1.md` for installation, operation catalogue and contracts.
+
+Linux validation: 52 installed-package tests; 230 values bitwise identical to the direct C23 API; 79 scientific composition values. The prior D-HF2 package passed macOS; new optimized 1.0.0 macOS/R runs remain to be recorded. Author: Rubén Alexander More Valencia. MIT.

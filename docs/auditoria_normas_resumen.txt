@@ -1,0 +1,2 @@
+[('vMAR_Proyecto.zip', 323), ('vMAR.Prototypes.zip', 14), ('ProyectosR_FilosfiaDSNeuralRNAS.zip', 133), ('EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip', 181), ('DSNeural_ST2.zip', 9), ('vMAR.ADTR.zip', 77)]
+Coincidencias: 168. Búsqueda textual dirigida, no demuestra inexistencia de algoritmos equivalentes.

@@ -1,0 +1,13 @@
+id,capacidad,antecedente,clasificacion,decision
+C01,Eigen simétrico,"DSNeuralRNAS/R/geometria_aprendizaje.R:197,210",G/N candidato,Jacobi propio; R eigen antecedente
+C02,Subespacios propios,mismo antecedente,E/N candidato,bases e invariantes
+C03,SVD,B3 oráculo externo,P/N candidato,Jacobi unilateral
+C04,Rango,B QRCP,E,política espectral distinta
+C05,Pseudoinversa,B3 oráculo externo,P/N candidato,MP sobre modelo retenido
+C06,Espacios fundamentales,B QR,E,completar núcleo
+C07,Proyectores,B QR,E,rango arbitrario
+C08,LS generalizado,B LS,E,norma mínima
+C09,Tikhonov,banco C,P/N candidato,lambda explícito
+C10,Calidad espectral,B calidad,E,residuos y ortogonalidad
+C11,Schur general,"EQUDIF/R/73_f20a1_semantica_espectral.R:49,55",G/N candidato,extensión posterior
+C12,Escalabilidad,A/B contratos,E,benchmark futuro

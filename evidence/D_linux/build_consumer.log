@@ -1,0 +1,12 @@
+[ 12%] Building C object CMakeFiles/numalg_consumer.dir/mnt/data/MP-F2/D/vMAR.NumAlg/examples/consumer.c.o
+[ 25%] Linking C executable numalg_consumer
+[ 25%] Built target numalg_consumer
+[ 37%] Building C object CMakeFiles/numalg_consumer_B.dir/mnt/data/MP-F2/D/vMAR.NumAlg/examples/consumer_B.c.o
+[ 50%] Linking C executable numalg_consumer_B
+[ 50%] Built target numalg_consumer_B
+[ 62%] Building C object CMakeFiles/numalg_consumer_C.dir/mnt/data/MP-F2/D/vMAR.NumAlg/examples/consumer_C.c.o
+[ 75%] Linking C executable numalg_consumer_C
+[ 75%] Built target numalg_consumer_C
+[ 87%] Building C object CMakeFiles/numalg_consumer_D.dir/mnt/data/MP-F2/D/vMAR.NumAlg/examples/consumer_D.c.o
+[100%] Linking C executable numalg_consumer_D
+[100%] Built target numalg_consumer_D

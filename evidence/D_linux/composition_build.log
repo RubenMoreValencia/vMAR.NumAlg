@@ -1,0 +1,11 @@
+[ 25%] Building C object CMakeFiles/pinned_curvature.dir/pinned/vMAR/src/vmar_curvature.c.o
+[ 25%] Building C object CMakeFiles/pinned_equdif.dir/pinned/vMAR.EQUDIF/src/problem.c.o
+[ 50%] Building C object CMakeFiles/pinned_equdif.dir/pinned/vMAR.EQUDIF/src/solver.c.o
+[ 50%] Building C object CMakeFiles/pinned_equdif.dir/pinned/vMAR.EQUDIF/src/expression.c.o
+[ 62%] Linking C static library libpinned_curvature.a
+[ 62%] Built target pinned_curvature
+[ 75%] Linking C static library libpinned_equdif.a
+[ 75%] Built target pinned_equdif
+[ 87%] Building C object CMakeFiles/compose_D.dir/compose_D.c.o
+[100%] Linking C executable compose_D
+[100%] Built target compose_D

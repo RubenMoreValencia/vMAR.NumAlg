@@ -1,0 +1,4 @@
+Oráculo Python: 52/52 PASS; no se ejecutó NumAlg C23
+Banco histórico y 1200 referencias racionales adicionales reproducidos; fuentes C generadas idénticas.
+B: 207 referencias de calidad, 193 cocientes racionales y datos sellados de Hilbert reproducidos.
+{'total': 47, 'passed': 47, 'numpy': '2.3.5', 'scipy': '1.17.0', 'python': '3.13.5', 'motor': 'referencias externas SciPy/NumPy y Fraction; no NumAlg C23'}

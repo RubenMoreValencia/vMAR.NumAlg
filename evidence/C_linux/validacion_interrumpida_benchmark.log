@@ -1,0 +1,40 @@
+MP-F2-C: compilación Release y regresión A-HF1 + B + C
+1: 52/52 PASS
+2: 30/30 PASS
+3: 1200/1200 PASS
+4: 12/12 PASS
+5: 45/45 PASS
+6: 50/50 PASS
+7: 39/39 PASS
+8: 207/207 PASS
+9: 195/195 PASS
+10: 122/122 PASS
+11: 46/46 PASS
+12: 28/28 PASS
+13: 230/230 PASS
+100% tests passed, 0 tests failed out of 13
+MP-F2-C: compilación con ASan + UBSan
+1: 52/52 PASS
+2: 30/30 PASS
+3: 1200/1200 PASS
+4: 12/12 PASS
+5: 45/45 PASS
+6: 50/50 PASS
+7: 39/39 PASS
+8: 207/207 PASS
+9: 195/195 PASS
+10: 122/122 PASS
+11: 46/46 PASS
+12: 28/28 PASS
+13: 230/230 PASS
+100% tests passed, 0 tests failed out of 13
+MP-F2-C: instalación y consumidores independientes
+Consumidor instalado C23: 10/10 casos, 24 valores PASS
+Consumidor B instalado: 15/15 casos, 44 valores PASS
+Consumidor C instalado: 13/13 casos, 36 valores PASS
+Símbolos NumAlg instalados: 44/44; A=20, B=15, C=9; núcleos privados no exportados
+C historical applicable: 88 /88; C additional: 996 / 996
+Hilbert paired PASS: 9 native states; eta/berr exact-bit, non-increasing accepted criterion; forward errors against exact rational inputs
+Rscript no disponible: contrastes A, B y C pendientes; ejecutar en RStudio.
+Banco de rendimiento omitido por NA_RUN_BENCH=0; gate local de rendimiento no completado.
+Banco espectral C: dimensión base máxima=32

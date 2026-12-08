@@ -1,0 +1,18 @@
+-- Install configuration: "Release"
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/lib/libvmar_numalg.so
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/status.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/factorization.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/linear.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/diagnostics.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/vector.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/types.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/spectral.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/workspace.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/matrix.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/numalg.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/include/vmar_numalg/ffi.h
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/lib/cmake/vmar_numalg/vmar_numalgTargets.cmake
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/lib/cmake/vmar_numalg/vmar_numalgTargets-release.cmake
+-- Installing: /mnt/data/MP-F2/D/vMAR.NumAlg/build-evidence/install/lib/cmake/vmar_numalg/vmar_numalgConfig.cmake

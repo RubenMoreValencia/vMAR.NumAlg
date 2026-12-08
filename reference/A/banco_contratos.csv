@@ -1,0 +1,31 @@
+id,caso,esperado,gate
+CT-A01,vector longitud cero,ERR_DIMENSION,F2
+CT-A02,stride cero,ERR_DIMENSION,F2
+CT-A03,matriz rectangular row-major,OK,F2
+CT-A04,matriz rectangular column-major,OK,F2
+CT-A05,subvista con padding NaN no activo,OK y padding intacto,F2
+CT-A06,matriz transpuesta por intercambio strides,OK,F2
+CT-A07,strides 2 y 4 en matriz 3x2 producen colisión,ERR_DIMENSION,F2
+CT-A08,overflow de indice vectorial size_t,ERR_CAPACITY,F2
+CT-A09,overflow de suma de offsets matriciales,ERR_CAPACITY,F2
+CT-A10,capacidad menor que indice máximo mas uno,ERR_CAPACITY,F2
+CT-A11,capacidad excede SIZE_MAX/sizeof(double),ERR_CAPACITY,F2
+CT-A12,puntero nulo con dimensión positiva,ERR_ARGUMENT,F2
+CT-A13,dot dimensiones incompatibles,ERR_DIMENSION,F2
+CT-A14,gemm dimensiones incompatibles,ERR_DIMENSION,F2
+CT-A15,salida alias exacto entrada,ERR_ALIAS,F2
+CT-A16,salida alias parcial entrada,ERR_ALIAS,F2
+CT-A17,inputs alias entre sí,OK,F2
+CT-A18,workspace alias salida,ERR_ALIAS,F2
+CT-A19,workspace insuficiente,ERR_WORKSPACE,F2
+CT-A20,overflow producto dimensiones workspace,ERR_CAPACITY,F2
+CT-A21,NaN activo aunque coeficiente cero,ERR_NONFINITE y salida intacta,F2
+CT-A22,resultado tardío fuera de rango en gemv,ERR_RANGE y salida intacta,F2
+CT-A23,resultado tardío fuera de rango en add,ERR_RANGE y salida intacta,F2
+CT-A24,redondeo no nearest-even,ERR_ENV,F2
+CT-A25,FTZ/DAZ activo si disponible,ERR_ENV,F2
+CT-A26,scalar output solapa input,ERR_ALIAS,F2
+CT-A27,workspace exacto suficiente,OK,F2
+CT-A28,matriz singleton stride positivo,OK,F2
+CT-A29,intervalos solapan solo padding,ERR_ALIAS conservador,F2
+CT-A30,copy conserva cero negativo,OK y bits exactos,F2

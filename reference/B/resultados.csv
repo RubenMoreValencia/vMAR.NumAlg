@@ -1,0 +1,48 @@
+id,grupo,metrica,valor,umbral,estado
+T01,triangular,error,0.0,1e-12,PASS
+T02,triangular,error,0.0,1e-12,PASS
+T03,triangular,multiple RHS,0.0,1e-12,PASS
+L01,LU,reconstruccion,0.0,1e-12,PASS
+S01,solve,error respecto racional,0.0,1e-12,PASS
+L02,LU,reconstruccion,0.0,1e-12,PASS
+S02,solve,error respecto racional,0.0,1e-12,PASS
+L03,LU,reconstruccion,0.0,1e-12,PASS
+S03,solve,error respecto racional,0.0,1e-12,PASS
+S04,solve,multiple RHS,0.0,1e-12,PASS
+Q01a,QR,reconstruccion,1.4802973661668753e-16,1e-12,PASS
+Q01b,QR,ortogonalidad,3.2376724161060364e-16,1e-12,PASS
+Q02a,QR,reconstruccion,1.3877787807814457e-16,1e-12,PASS
+Q02b,QR,ortogonalidad,3.320044696772242e-17,1e-12,PASS
+Q03a,QR,reconstruccion,0.0,1e-12,PASS
+Q03b,QR,ortogonalidad,0.0,1e-12,PASS
+Q04a,QR,reconstruccion,1.2335811384723962e-16,1e-12,PASS
+Q04b,QR,ortogonalidad,2.8233479811586304e-16,1e-12,PASS
+LS01,minimos cuadrados,solucion analitica,8.881784197001252e-16,1e-12,PASS
+LS02,minimos cuadrados,estacionariedad,1.9984014443252818e-15,1e-12,PASS
+P01,proyeccion,ortogonalidad residual,4.440892098500626e-16,1e-12,PASS
+P02,proyeccion,idempotencia,4.440892098500626e-16,1e-12,PASS
+C01,Cholesky,reconstruccion,7.401486830834377e-17,1e-12,PASS
+C02,Cholesky,reconstruccion,0.0,1e-12,PASS
+C03,Cholesky,reconstruccion,0.0,1e-12,PASS
+C04,Cholesky,rechazo no SPD,0.0,0.0,PASS
+C05,Cholesky,rechazo no SPD,0.0,0.0,PASS
+D01a,determinante,signo,0.0,0.0,PASS
+D01b,determinante,logabs,0.0,1e-12,PASS
+D02a,determinante,signo,0.0,0.0,PASS
+D02b,determinante,logabs,0.0,1e-12,PASS
+D03a,determinante,signo,0.0,0.0,PASS
+D03b,determinante,logabs,0.0,1e-12,PASS
+D04a,determinante,signo,0.0,0.0,PASS
+D04b,determinante,logabs,0.0,1e-12,PASS
+D05a,determinante,signo,0.0,0.0,PASS
+D05b,determinante,logabs,0.0,1e-12,PASS
+K01,condicion,error relativo kappa_inf,0.0,1e-12,PASS
+K02,condicion,error relativo kappa_inf,0.0,1e-12,PASS
+K03,condicion,error relativo kappa_inf,0.0,1e-12,PASS
+H03,Hilbert,error hacia atras,1.5139404881252072e-17,1e-14,PASS
+R03,refinamiento,no empeora eta,0.0,0.0,PASS
+H06,Hilbert,error hacia atras,2.9077269687747155e-17,1e-14,PASS
+R06,refinamiento,no empeora eta,0.0,0.0,PASS
+H10,Hilbert,error hacia atras,1.0774906269788392e-17,1e-14,PASS
+R10,refinamiento,no empeora eta,0.0,0.0,PASS
+V01,EQUDIF,pesos analiticos,2.379049338482478e-16,1e-12,PASS

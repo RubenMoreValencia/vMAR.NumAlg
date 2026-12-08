@@ -1,0 +1,18 @@
+1: 52/52 PASS
+2: 30/30 PASS
+3: 1200/1200 PASS
+4: 12/12 PASS
+5: 45/45 PASS
+6: 50/50 PASS
+7: 39/39 PASS
+8: 207/207 PASS
+9: 195/195 PASS
+10: 122/122 PASS
+11: 46/46 PASS
+12: 28/28 PASS
+13: 230/230 PASS
+100% tests passed, 0 tests failed out of 13
+C historical applicable: 88 /88; C additional: 996 / 996
+Perfil mantisa binary64 separado del exponente: controles completados. /mnt/data/MP-F2/C/vMAR.NumAlg/build-evidence/mantisa64
+
+Código de salida: 0

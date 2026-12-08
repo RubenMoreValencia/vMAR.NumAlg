@@ -1,0 +1,11 @@
+id,requisito,antecedente,propiedad_objetivo,estado
+B01,C-008,EQUDIF R solve indirecto,NumAlg,especificacion candidata
+B02,C-009,solve R externo sin LU propia demostrada,NumAlg,especificacion candidata
+B03,C-008,EQUDIF R 95_f20l33 linea 40,NumAlg,referencia V01 ejecutada
+B04,C-009,oraculo externo QR,NumAlg,especificacion candidata
+B05,C-009,oraculo externo Cholesky,NumAlg,especificacion candidata
+B06,C-008,QR externo,NumAlg,solo rango columna completo
+B07,C-007,LU,NumAlg,logdet candidato
+B08,C-008,Hilbert B3 y banco actual,NumAlg,estimacion candidata
+B09,C-008,residuo exacto A ampliado,NumAlg,referencia ejecutada
+B10,C-006,QR,NumAlg,rango completo; general en C

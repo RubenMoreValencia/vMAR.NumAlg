@@ -1,0 +1,169 @@
+archivo_zip,fuente,linea,coincidencia
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 7/R/test_rl_dynamic_study.R,19,max(abs(c23[[field]] - result[[field]]))
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 7/R/test_train_parity.R,76,error <- max(abs(got - expected))
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 7/R/test_rl02_parity.R,22,max(abs(c_trace[[field]] - study$training_trace[[field]]))
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 7/R/test_rl02_parity.R,24,reward_difference <- max(abs(c_summary$total_reward - study$summary$total_reward))
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 7/R/test_rl02_parity.R,40,parameter_difference <- max(abs(c_matrix - study$parameter_trajectory))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ADTR/reference/oracle_adtr_f3.R,181,"abs(a-b) > 1e-12 + 1e-10 * max(abs(a), abs(b))) {"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ADTR/reference/oracle_adtr_f4.R,131,"abs(a-b) > 1e-12 + 1e-10 * max(abs(a), abs(b))) {"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ADTR/reference/oracle_adtr_f5.R,136,"abs(a-b) > 1e-12 + 1e-10 * max(abs(a), abs(b))) {"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ADTR/reference/oracle_adtr_f2.R,204,"abs(a - b) > (1e-12 + 1e-10 * max(abs(a), abs(b)))) {"
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 6/R/test_train_parity.R,76,error <- max(abs(got - expected))
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 6/R/test_rl02_parity.R,22,max(abs(c_trace[[field]] - study$training_trace[[field]]))
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 6/R/test_rl02_parity.R,24,reward_difference <- max(abs(c_summary$total_reward - study$summary$total_reward))
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 6/R/test_rl02_parity.R,40,parameter_difference <- max(abs(c_matrix - study$parameter_trajectory))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_second_moment_audit.R,74,"stopifnot(nrow(wide)==12L,max(abs(wide$observe_minus_m1))<1e-12)"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_second_moment_audit.R,87,"""ties:"",sum(abs(wide$control_minus_observe)<=1e-12),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_curvature_trajectory.R,74,"hessian_method_disagreement = max(abs(a$hessian - b$hessian)),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_transfer_audit.R,92,"""| ties:"",sum(abs(wide$adaptive_minus_observe)<=1e-12),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_multilayer_value_audit.R,122,"""| ties:"", sum(abs(paired$delta_loss_vs_M1) <= 1e-10),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_stability_control_audit.R,27,max_theta <- max(abs(state[1:3]))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_stability_control_audit.R,28,max_memory <- max(abs(state[4:6]))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_stability_control_audit.R,42,if (max(abs(state[4:6]))>0.5) h <- h*0.5
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_stability_control_audit.R,107,max_theta <- max(abs(state[1:3])); max_memory <- max(abs(state[4:6]))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_curvature_pilot.R,55,if (max(abs(H - t(H))) > tol) {
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_curvature_pilot.R,66,symmetry_error = max(abs(H-t(H))))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_curvature_pilot.R,93,"unsymmetrized_error = max(abs(H - t(H))),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_curvature_pilot.R,117,"method_disagreement = max(abs(from_loss$hessian - from_gradient$hessian)),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_curvature_pilot.R,157,"max_abs_error = max(abs(estimate$hessian - A)),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_robustness_audit.R,27,if(max(abs(state[4:6]))>0.5) h <- h*0.5
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/generate_R_control_fixtures.R,25,if (max(abs(state[4:6]))>threshold) step <- step*reduction
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_coupling_audit.R,36,"theta_error=max(abs(s[1:4]-reference[1:4])),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_coupling_audit.R,37,"state_error=max(abs(s-reference)),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_coupling_audit.R,47,"theta_error=max(abs(s[1:4]-reference[1:4])),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_coupling_audit.R,48,state_error=max(abs(s-reference)))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR/reference/run_R_coupling_audit.R,86,"max(abs(unlist(a[1,paste0(""theta"",1:4)],use.names=FALSE)-"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.EQUDIF/reference/oracle_EQ_F1.R,175,"max(abs(as.numeric(states[1L, ]) - expected_init))"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.EQUDIF_EQ_F1/reference/oracle_EQ_F1.R,175,"max(abs(as.numeric(states[1L, ]) - expected_init))"
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 4/R/test_train_parity.R,76,error <- max(abs(got - expected))
+vMAR_Proyecto.zip,vMAR_Proyecto/g11r_examples 5/R/test_train_parity.R,76,error <- max(abs(got - expected))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ML/ML_MC_F1/reference/run_in_RStudio_MC_F1.R,43,"abs(actual - expected) > atol + rtol * max(abs(actual), abs(expected))) {"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ML/ML_MC_F5/reference/run_in_RStudio_MC_F5.R,315,"abs(a-b)>atol+rtol*max(abs(a),abs(b)))"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ML/ML_MC_F5/reference/run_in_RStudio_MC_F5.R,406,"external_jumps=sum(abs(r$external_loss_jump)>1e-10),"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ML/ML_MC_F2/reference/run_in_RStudio_MC_F2.R,33,"abs(actual - expected) > atol + rtol * max(abs(actual), abs(expected))) {"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ML/ML_MC_F3/reference/run_in_RStudio_MC_F3.R,54,"abs(c23-r) > atol + rtol*max(abs(c23), abs(r))) {"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.ML/ML_MC_F4/reference/run_in_RStudio_MC_F4.R,204,"abs(a-b)>atol+rtol*max(abs(a),abs(b)))"
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.MLP/R-package/R/dynamics.R,80,max(abs(memory)) > control$memory_threshold) {
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/R/test_rl_dynamic_study.R,19,max(abs(c23[[field]] - result[[field]]))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/R/test_train_parity.R,76,error <- max(abs(got - expected))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/R/test_rl02_parity.R,22,max(abs(c_trace[[field]] - study$training_trace[[field]]))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/R/test_rl02_parity.R,24,reward_difference <- max(abs(c_summary$total_reward - study$summary$total_reward))
+vMAR_Proyecto.zip,vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/R/test_rl02_parity.R,40,parameter_difference <- max(abs(c_matrix - study$parameter_trajectory))
+ProyectosR_FilosfiaDSNeuralRNAS.zip,ML.DSNeuralRNAS/R/ml_roles_sistemicos.R,46,"max_delta_abs = ifelse(length(dx) > 0, max(abs(dx)), NA_real_)"
+ProyectosR_FilosfiaDSNeuralRNAS.zip,ML.DSNeuralRNAS/R/ml_roles_sistemicos.R,85,"escala <- max(abs(x), na.rm = TRUE)"
+ProyectosR_FilosfiaDSNeuralRNAS.zip,DSNeuralRNAS/R/control_eta.R,443,eta_cambios <- sum(abs(diff(trayectoria_df$eta)) > .Machine$double.eps)
+ProyectosR_FilosfiaDSNeuralRNAS.zip,DSNeuralRNAS/R/control_optimo.R,516,"eta_cambios = sum(abs(diff(trayectoria_df$eta)) > .Machine$double.eps),"
+ProyectosR_FilosfiaDSNeuralRNAS.zip,DSNeuralRNAS/R/geometria_aprendizaje.R,214,n_zero <- sum(abs(vals) <= tol)
+ProyectosR_FilosfiaDSNeuralRNAS.zip,DSNeuralRNAS.MLP/R/06_demanda_stock.R,319,"error_max_abs = max(abs(e)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/38_f143_fidelidad_dinamica.R,89,all(is.finite(campo_eq)) && max(abs(campo_eq))<=tolerancia
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/38_f143_fidelidad_dinamica.R,98,"residuo_maximo=max(abs(res)),residuo_ci=rci,"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/38_f143_fidelidad_dinamica.R,104,"if(all(is.finite(campo_eq))) max(abs(campo_eq)) else Inf,"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/50_f16_exactas_primer_orden.R,93,!length(d)||max(abs(d))<=tolerance
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/50_f16_exactas_primer_orden.R,262,#' stopifnot(max(abs(a$datos$residuo_potencial_rk4))<1e-3)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/50_f16_exactas_primer_orden.R,434,"residuo_maximo=max(abs(rr)),rmse_potencial=sqrt(mean(potencial_residuo^2)),residuo_ci=abs(pred(ci$x0)-ci$y0),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/50_f16_exactas_primer_orden.R,436,"error_maximo_referencia=if(is.null(diferencia)) NA_real_ else max(abs(diferencia)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/87_f20i3_gad_rm_memoria.R,35,"v <- residuos[,j]; scale <- max(abs(v))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/87_f20i3_gad_rm_memoria.R,90,estado_critico <- keys[candidatos[which.max(abs(relativo[candidatos]))]]
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/91_f20l23_hf1_convergencia.R,81,"100*.Machine$double.eps*max(1,max(abs(exact))))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/43_f151_experimentos_lineales.R,114,error_maximo_exacto <- max(abs(yn-ye))
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/84_f20g_control_adaptativo.R,25,"cambio <- (actual$perdida-anterior$perdida)/max(abs(anterior$perdida),1e-12)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/71_f20a_ir_orden_n.R,219,valid <- structural && max(abs(kinematic))<=tolerance &&
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/71_f20a_ir_orden_n.R,220,max(abs(direct-final_state_residual))<=tolerance
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/71_f20a_ir_orden_n.R,222,"error_cinematico_max=max(abs(kinematic)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/71_f20a_ir_orden_n.R,223,"error_equivalencia_max=max(abs(direct-final_state_residual)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/35_f14_nucleo_separable.R,229,"residuo_maximo=max(abs(rr)),residuo_ci=abs(pred(ci$x0)-ci$y0),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/35_f14_nucleo_separable.R,231,"error_maximo_referencia=if(is.null(diferencia)) NA_real_ else max(abs(diferencia)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/35_f14_nucleo_separable.R,347,"residuo_rmse=sqrt(mean(residuo^2)),residuo_maximo=max(abs(residuo)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/20_f121_experimentos.R,118,"residuo_maximo=max(abs(residuo)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/20_f121_experimentos.R,120,"error_maximo_referencia=max(abs(e)),puntos=nrow(d),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/20_f121_experimentos.R,161,"cambio_tramos <- (tramo_final-tramo_inicial)/max(abs(tramo_inicial),1e-12)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/94_f20l32_auditoria_editables.R,145,"max_diferencia=max(abs(delta)),rmse_diferencia=sqrt(mean(delta^2)))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/94_f20l32_auditoria_editables.R,206,max(abs(old$coeficientes[[nm]](xs)-new$coeficientes[[nm]](xs)))
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/94_f20l32_auditoria_editables.R,209,"max(abs(old$campo_estado(x,c(0.3,-0.2))-"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/94_f20l32_auditoria_editables.R,214,"error_ci=max(abs(old$estado_inicial-new$estado_inicial)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/59_f19a_orden_superior_contratos.R,98,#' stopifnot(max(abs(r$datos$residuo_directo)) < 1e-10)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/73_f20a1_semantica_espectral.R,15,"scale <- max(1, max(abs(z)))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/73_f20a1_semantica_espectral.R,17,max(abs(z - ref)) <= tol * scale
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/44_f152_busqueda_multirreferencial.R,215,"residuo_ci_max = max(abs(u$residuo_ci)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/63_f19d1_refinamiento_experimental.R,172,emax<-if(is.null(energy)) NA_real_ else max(abs(energy$deriva_neuronal))
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/63_f19d1_refinamiento_experimental.R,174,e_rk4<-if(is.null(energy)) NA_real_ else max(abs(energy$deriva_rk4))
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/69_f19f_shiny_segundo_orden.R,45,"if(max(abs(original$y-corrida$datos$y_neuronal),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/65_f19d1b_iteraciones_trayectorias.R,150,max(abs(r$condiciones_iniciales_error))>1e-10)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/89_f20l2_variacion_parametros.R,82,if (max(abs(wronskiano-wronskiano_esperado))>1e-10)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/89_f20l2_variacion_parametros.R,90,"if (max(abs(c(homogeneous_residual,exact_residual)))>1e-10)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/89_f20l2_variacion_parametros.R,107,"max_rk4_vs_exacta=max(abs(tr$y_rk4-tr$y_exacta)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/89_f20l2_variacion_parametros.R,109,"max_variacion_vs_exacta=max(abs(tr$y_variacion-tr$y_exacta)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/89_f20l2_variacion_parametros.R,110,"max_rk4_derivada=max(abs(tr$dy_rk4-tr$dy_exacta)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/89_f20l2_variacion_parametros.R,111,max_variacion_derivada=max(abs(tr$dy_variacion-tr$dy_exacta)))
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/89_f20l2_variacion_parametros.R,117,"residual_homogeneo_max=max(abs(homogeneous_residual)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/89_f20l2_variacion_parametros.R,118,"residual_exacto_max=max(abs(exact_residual)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/19_f12_aprendizaje_diferencial.R,185,"error_maximo_referencia=max(abs(err)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/67_f19d1d_auditoria_consolidacion.R,134,"if(max(abs(last$y-corrida$datos$y_neuronal),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/67_f19d1d_auditoria_consolidacion.R,151,max(abs((ev$y^2+ev$dy^2)/2-
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/47_f1541_estudio_unificado.R,224,"tail_gain <- (init-utils::tail(loss,1L))/max(abs(init),1e-12)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/21_f122_interoperabilidad_diagnostico.R,147,"rmse_edo=sqrt(mean(r^2)),residuo_maximo=max(abs(r)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/21_f122_interoperabilidad_diagnostico.R,148,"error_rmse_referencia=sqrt(mean(e^2)),error_maximo_referencia=max(abs(e))),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/21_f122_interoperabilidad_diagnostico.R,184,subumbral <- sum(abs(dif)<=tolerancia)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/42_f15_lineales_primer_orden.R,309,"residuo_maximo=max(abs(rr)),residuo_ci=abs(pred(ci$x0)-ci$y0),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/42_f15_lineales_primer_orden.R,311,"error_maximo_referencia=if(is.null(diferencia)) NA_real_ else max(abs(diferencia)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/42_f15_lineales_primer_orden.R,346,"metricas=list(rmse=sqrt(mean(d^2)),error_maximo=max(abs(d)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/90_f20l23_coeficientes_variables.R,133,"list(valido=max(abs(c(direct,kin,dyn,error_ci)))<=limit,"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/90_f20l23_coeficientes_variables.R,134,"error_residuo_directo_max=max(abs(direct)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/90_f20l23_coeficientes_variables.R,135,"error_residuo_estados_max=max(abs(c(kin,dyn))),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/90_f20l23_coeficientes_variables.R,183,"err <- list(max_y=max(abs(u[,1L]-y)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/90_f20l23_coeficientes_variables.R,185,"max_dy=max(abs(u[,2L]-dy)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/58_f18e_hf1_consolidacion.R,26,max(abs(f-der))>1e-9 || abs(evaluator(x0)-y0)>1e-10)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/10_f04_2_transformacion.R,120,error_maximo <- max(abs(residuos))
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/40_f1442_doble_fidelidad.R,245,"limite <- max(abs(err),to)*1.12"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/37_f142_dinamica_separable.R,88,"list(residuo=max(abs(f)),derivada=der)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/37_f142_dinamica_separable.R,181,"mejora <- (inicial-final)/max(abs(inicial),.Machine$double.eps)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/37_f142_dinamica_separable.R,186,"residuo_maximo=max(abs(r)),error_referencia_rmse=if(all(is.na(ref)))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/37_f142_dinamica_separable.R,191,"max(abs(mean(segmento)),.Machine$double.eps),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/88_f20l2_euler_cauchy.R,102,"max_residuo_operador=max(abs(residual)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/49_f1543_analisis_diferencial.R,103,"residual <- max(abs(dzdx-as.numeric(campo$f(xx,z))))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/86_f20i2_gad_m_memoria.R,52,"relativo <- delta/max(abs(previa),1e-12)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/95_f20l33_sin_solucion_exacta.R,86,"function(z) max(abs(z)),numeric(1L)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/95_f20l33_sin_solucion_exacta.R,145,"max_diferencia_u1=max(abs(gap[,1L])),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/95_f20l33_sin_solucion_exacta.R,146,"max_diferencia_u2=max(abs(gap[,2L])),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/95_f20l33_sin_solucion_exacta.R,147,"amplificacion_max=max(abs(gap))/delta,"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/39_f144_integracion_dinamica_semantica.R,56,"discrepancia_amplificacion_maxima=max(abs(diferencia)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/72_f20a_referencias_y_compatibilidad.R,109,max(abs(old-new))
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/72_f20a_referencias_y_compatibilidad.R,111,"coefficient_error <- max(abs(unname(expanded$coeficientes)-c(unname(co[[""b""]]),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/93_f20l3_gramatica_operadores.R,151,"if (any(!is.finite(c(lhs,err0))) || max(abs(c(lhs,err0)))>1e-8)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/93_f20l3_gramatica_operadores.R,212,"errors <- list(max_y=max(abs(tr$y_rk4-tr$y_exacta)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/93_f20l3_gramatica_operadores.R,213,"max_dy=max(abs(tr$dy_rk4-tr$dy_exacta)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/85_f20g2_comparacion_politicas.R,72,"oscilacion_tasa=sum(abs(prev)),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/R/92_f20l24_auditoria_catalogo.R,111,"max(abs(c(z$trayectoria$y-y,z$trayectoria$dy-dy)))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F17_BERNOULLI.R,6,stopifnot(max(abs(a$datos$y_transformada-1/(1+a$datos$x)))<1e-5)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F19D1A_MULTISEMILLA.R,21,"max(abs(r$condiciones_iniciales_error))<1e-12,logical(1))),"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F19D1B_ITERACIONES.R,39,"max(abs(r$condiciones_iniciales_error))<1e-10,logical(1))))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F19D_APRENDIZAJE.R,55,"max(abs(r$condiciones_iniciales_error)) < 1e-12,"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F20AB_ESPECTRO_RK4_PROYECCIONES.R,22,max(abs(r$error_ci))==0)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F20AB_ESPECTRO_RK4_PROYECCIONES.R,45,"stopifnot(max(abs(r$estados[,1L]-r$trayectoria$x*sin(r$trayectoria$x)))<1e-6,"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F20AB_ESPECTRO_RK4_PROYECCIONES.R,46,"max(abs(r$estados[,1L]))>6)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F19D1_REFINAMIENTO.R,33,"max(abs(r$condiciones_iniciales_error))<1e-12,logical(1))))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F19D1C_NEURONAS.R,43,"max(abs(r$condiciones_iniciales_error))<1e-10,logical(1))))"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F20E_EXCITACION_LAPLACE.R,10,"stopifnot(!is.null(exact),max(abs(rk$estados[,1L]-exact$d0))<1e-5)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F16_EXACTAS.R,21,"max(abs(analisis$datos$residuo_potencial_rk4)),""\n"")"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F16_EXACTAS.R,22,stopifnot(max(abs(analisis$datos$residuo_potencial_rk4))<1e-4)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f171/app.R,857,"lim<-max(abs(vals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f171/app.R,1056,"output$be_error_plot<-renderPlot({d<-combined();s<-be_state$study;allvals<-unlist(lapply(d,function(z)z$y_neuronal-z$y_rk4_original));lim<-max(abs(allvals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f171/app.R,1061,"output$be_residual_plot<-renderPlot({d<-combined();s<-be_state$study;vals<-unlist(lapply(d,function(z)z$residuo_bernoulli));lim<-max(abs(vals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f19f/app.R,1289,"lim<-max(abs(vals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f19f/app.R,1488,"output$be_error_plot<-renderPlot({d<-combined();s<-be_state$study;allvals<-unlist(lapply(d,function(z)z$y_neuronal-z$y_rk4_original));lim<-max(abs(allvals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f19f/app.R,1493,"output$be_residual_plot<-renderPlot({d<-combined();s<-be_state$study;vals<-unlist(lapply(d,function(z)z$residuo_bernoulli));lim<-max(abs(vals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f18e/app.R,1172,"lim<-max(abs(vals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f18e/app.R,1371,"output$be_error_plot<-renderPlot({d<-combined();s<-be_state$study;allvals<-unlist(lapply(d,function(z)z$y_neuronal-z$y_rk4_original));lim<-max(abs(allvals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f18e/app.R,1376,"output$be_residual_plot<-renderPlot({d<-combined();s<-be_state$study;vals<-unlist(lapply(d,function(z)z$residuo_bernoulli));lim<-max(abs(vals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f17/app.R,103,"output$error_plot<-renderPlot({d<-combined();s<-values$study;allvals<-unlist(lapply(d,function(z)z$y_neuronal-z$y_rk4_original));lim<-max(abs(allvals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/shiny/equdif_lab_f17/app.R,106,"output$residual_plot<-renderPlot({d<-combined();s<-values$study;vals<-unlist(lapply(d,function(z)z$residuo_bernoulli));lim<-max(abs(vals),1e-14)"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F19C_RK4_VECTORIAL.R,17,"max(abs(z$trayectoria$y-expected$y_exacta))<1e-7,"
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F19C_RK4_VECTORIAL.R,18,max(abs(z$trayectoria$dy-expected$dy_exacta))<1e-7)
+EQUDIF.DSNeuralRNAS_0.2.0.27_F20L33_HF1.zip,EQUDIF.DSNeuralRNAS/inst/VALIDAR_F161C_ELEMENTALES.R,13,"cat(""Maximum RK4 potential deviation:"",max(abs(a$datos$residuo_potencial_rk4)),""\n"")"
+DSNeural_ST2.zip,R/PipeSTD2.R,26,max_abs <- max(abs(y))
+DSNeural_ST2.zip,R/LatentSTD2Layer_v2.R,298,"escala_max <- max(abs(y_pos), na.rm = TRUE)"
+DSNeural_ST2.zip,R/LatentSTD2Layer_v2.R,451,"escala_max <- max(abs(base$y_obs), na.rm = TRUE)"
+vMAR.ADTR.zip,vMAR.ADTR/reference/oracle_adtr_f3.R,181,"abs(a-b) > 1e-12 + 1e-10 * max(abs(a), abs(b))) {"
+vMAR.ADTR.zip,vMAR.ADTR/reference/oracle_adtr_f4.R,131,"abs(a-b) > 1e-12 + 1e-10 * max(abs(a), abs(b))) {"
+vMAR.ADTR.zip,vMAR.ADTR/reference/oracle_adtr_f5.R,136,"abs(a-b) > 1e-12 + 1e-10 * max(abs(a), abs(b))) {"
+vMAR.ADTR.zip,vMAR.ADTR/reference/oracle_adtr_f2.R,204,"abs(a - b) > (1e-12 + 1e-10 * max(abs(a), abs(b)))) {"
