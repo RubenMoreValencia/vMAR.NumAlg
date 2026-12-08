@@ -1,0 +1,3 @@
+op,rhs,old_max_n_query,new_max_n_query
+gemm,4,2892,4090
+solve,4,871,1740

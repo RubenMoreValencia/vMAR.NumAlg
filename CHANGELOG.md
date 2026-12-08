@@ -1,3 +1,10 @@
+# 1.2.0 — NA-AD-01
+
+- MF01–MF06: direct native structured GEMM/add/sub/conjugate/scalar division, dual elemental rules, grouped tangents, differentiated LU solve, unpivoted QR, resource query.
+- 47 original symbols retained, 5 new symbols; FFI v1 unchanged. Native math reuses the exact accumulator and Householder/LU implementations. Explicit block paths retained for comparisons.
+- Linux 17/17 Release and ASan/UBSan, 68 Python tests, 528 independent new contrasts, 1084 spectral contrasts; historical FFI and Hilbert CSV unchanged. Structured 302/304 (known exceptions retained). R/macOS reproduction pending.
+- Installed comparison: up to 3.50× solve speedup in tested n=128/p=4 case; n=8 slower. 73.18% lower accounted FFI buffers in the n=128 solve, same 256 MiB ceiling. No general AD tape, reverse-mode, GPU or stiff solver.
+
 # 1.1.0 — NA-CX-01
 
 - Nuevos contextos algebraicos complex, dual y split en los consumidores R/Python, reutilizando el núcleo real y FFI v1.

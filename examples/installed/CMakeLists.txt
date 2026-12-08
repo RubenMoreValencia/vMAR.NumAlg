@@ -18,3 +18,6 @@ target_compile_options(numalg_consumer_D PRIVATE -Wall -Wextra -Werror -pedantic
 add_executable(numalg_quickstart ../quickstart.c)
 target_link_libraries(numalg_quickstart PRIVATE vmar::vmar_numalg m)
 target_compile_options(numalg_quickstart PRIVATE -Wall -Wextra -Werror -pedantic)
+add_executable(numalg_differential ../differential.c)
+target_link_libraries(numalg_differential PRIVATE vmar::vmar_numalg m)
+target_compile_options(numalg_differential PRIVATE -Wall -Wextra -Werror -pedantic -fno-fast-math -ffp-contract=off)

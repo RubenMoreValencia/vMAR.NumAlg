@@ -1,4 +1,6 @@
-# Catálogo de operaciones vMAR.NumAlg 1.0.0
+# Catálogo de operaciones vMAR.NumAlg 1.2.0
+
+**Extensión NA-AD-01:** [diez identificadores, contratos de funciones elementales, tangentes, QR y memoria](DIFERENCIAL_1_2.md). El catálogo siguiente preserva las 44 operaciones históricas.
 
 Las 44 operaciones matemáticas se exponen mediante la API C23 y el protocolo FFI v1. El catálogo identifica las mismas operaciones en Python y R. Las consultas de workspace forman parte del catálogo; `solve` / `na_solve` es una composición adicional de conveniencia (LU + solve), no una nueva operación FFI.
 

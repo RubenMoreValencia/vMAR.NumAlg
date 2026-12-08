@@ -7,7 +7,7 @@ mkdir -p "$OUT"
 [ -f "$VMAR_NUMALG_LIBRARY_PATH" ] || { echo 'Instale primero el motor mediante scripts/validar_D.sh o CMake en stage.' >&2; exit 1; }
 export VMAR_NUMALG_LIBRARY_PATH
 PY_SITE=$(mktemp -d "$OUT/structured-python.XXXXXX")
-python3 -m pip install --no-index --no-deps --target "$PY_SITE" distribution/python/vmar_numalg-1.1.0-py3-none-any.whl
+python3 -m pip install --no-index --no-deps --target "$PY_SITE" distribution/python/vmar_numalg-1.2.0-py3-none-any.whl
 export PYTHONPATH="$PY_SITE" PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
 python3 -m unittest discover -s bindings/python/tests -v
 python3 examples/python/estructuras.py

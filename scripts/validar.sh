@@ -12,17 +12,17 @@ CC=${CC:-clang}
 export CC
 # Fail visibly, including on macOS compilation errors; preserve all log files.
 runlog(){ log=$1; shift; if "$@" > "$log" 2>&1; then :; else code=$?; printf '\nERROR (%s). Log: %s\n' "$code" "$log" >&2; tail -n 60 "$log" >&2; return "$code"; fi; }
-printf '%s\n' 'vMAR.NumAlg 1.1.0 (núcleo real preservado): compilación Release y regresión A-HF1 + B + C + FFI'
+printf '%s\n' 'vMAR.NumAlg 1.2.0 (núcleo real preservado): compilación Release y regresión A-HF1 + B + C + FFI'
 runlog "$OUT/config.log" cmake -S . -B "$OUT/release" -DCMAKE_C_COMPILER="$CC" -DCMAKE_BUILD_TYPE=Release
 runlog "$OUT/build.log" cmake --build "$OUT/release"
 runlog "$OUT/ctest_release.log" ctest --test-dir "$OUT/release" -V
 grep -E '[0-9]+/[0-9]+ PASS|SKIP|100% tests passed' "$OUT/ctest_release.log"
-printf '%s\n' 'vMAR.NumAlg 1.1.0 (núcleo real preservado): compilación con ASan + UBSan'
+printf '%s\n' 'vMAR.NumAlg 1.2.0 (núcleo real preservado): compilación con ASan + UBSan'
 runlog "$OUT/config_sanitizers.log" cmake -S . -B "$OUT/sanitizers" -DCMAKE_C_COMPILER="$CC" -DNA_SANITIZE=ON -DCMAKE_BUILD_TYPE=Debug
 runlog "$OUT/build_sanitizers.log" cmake --build "$OUT/sanitizers"
 runlog "$OUT/ctest_sanitizers.log" ctest --test-dir "$OUT/sanitizers" -V
 grep -E '[0-9]+/[0-9]+ PASS|SKIP|100% tests passed' "$OUT/ctest_sanitizers.log"
-printf '%s\n' 'vMAR.NumAlg 1.1.0 (núcleo real preservado): instalación y consumidores independientes'
+printf '%s\n' 'vMAR.NumAlg 1.2.0 (núcleo real preservado): instalación y consumidores independientes'
 runlog "$OUT/install.log" cmake --install "$OUT/release" --prefix "$OUT/install"
 runlog "$OUT/config_consumer.log" cmake -S examples/installed -B "$OUT/consumer" -DCMAKE_PREFIX_PATH="$OUT/install" -DCMAKE_C_COMPILER="$CC"
 runlog "$OUT/build_consumer.log" cmake --build "$OUT/consumer"

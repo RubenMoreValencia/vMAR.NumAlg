@@ -1,4 +1,4 @@
-# Ejemplos de utilización científica de NumAlg 1.1.0
+# Ejemplos de utilización científica de NumAlg 1.2.0
 
 Todos los ejemplos utilizan el motor C23. Instalar la biblioteca y los consumidores según el [README principal](../README.md).
 
@@ -25,3 +25,7 @@ Los scripts exponen propiedades y resultados de ejemplo, pero no sustituyen las 
 ## NA-CX-01
 
 [Python](python/estructuras.py), [R](R/estructuras.R), [C23](structured.c): tres dominios, resolución compleja, coordenadas polares, espectro hermítico y transporte de tangente dual. Ejecutar `sh scripts/validar_estructuras.sh` después de instalar el núcleo; el banco externo requiere NumPy.
+
+## NA-AD-01
+
+[C23](differential.c), [Python](python/diferencial.py), [R](R/diferencial.R), [Colab](NumAlg_1_2_0_Colab.ipynb). Ejecutar `sh scripts/validar_diferencial.sh` tras `scripts/validar_D.sh`; banco independiente sintético en `reference/NA12/`. El cuaderno y el consumidor R no se ejecutaron en el entorno Linux de entrega.

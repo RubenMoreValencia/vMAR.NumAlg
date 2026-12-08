@@ -56,27 +56,44 @@ class Structured:
     def embed(self,A):
         self._check(A)
         return [list(a)+[self.s*v for v in b] for a,b in zip(A.real,A.imag)] + [list(b)+list(a) for a,b in zip(A.real,A.imag)]
-    def add(self,A,B):
-        self._check(A);self._check(B)
-        return self.pair(self.motor.add_mat(A.real,B.real),self.motor.add_mat(A.imag,B.imag))
-    def sub(self,A,B):
-        self._check(A);self._check(B)
-        return self.pair(self.motor.sub_mat(A.real,B.real),self.motor.sub_mat(A.imag,B.imag))
-    def conjugate(self,A):
-        self._check(A);return self.pair(A.real,[[-v for v in r] for r in A.imag])
+    def _packed(self,A):
+        self._check(A); return [v for part in (A.real,A.imag) for row in part for v in row]
+    def _result(self,z,m,n):
+        return self.pair([z[i*n:(i+1)*n] for i in range(m)],[z[m*n+i*n:m*n+(i+1)*n] for i in range(m)])
+    def _native(self,op,A,B=None):
+        m,n=self._check(A).shape
+        if B is not None and self._check(B).shape!=A.shape:raise ValueError('shape mismatch')
+        ad=self.motor.differential();ad.layout(op,m,n,context=self.s)
+        z=ad.raw(op,m,n,context=self.s,a=self._packed(A),b=self._packed(B) if B is not None else ())
+        return self._result(z,m,n)
+    def add(self,A,B):return self._native('add',A,B)
+    def sub(self,A,B):return self._native('sub',A,B)
+    def conjugate(self,A):return self._native('conjugate',A)
+    def divide(self,A,B):return self._native('divide',A,B)
     def adjoint(self,A):
         self._complex(); C=self.conjugate(A)
         return self.pair(self.motor.transpose(C.real),self.motor.transpose(C.imag))
-    def gemm(self,A,B):
+    def gemm_blocks(self,A,B):
         m,n=self._check(A).shape; k,p=self._check(B).shape
         if n!=k: raise ValueError('matrix shape mismatch')
         self.motor.layout('gemm',2*m,2*n,p)
         return self._unstack(self.motor.gemm(self.embed(A),self.stack(B)))
-    def solve(self,A,B):
+    def solve_blocks(self,A,B):
         m,n=self._check(A).shape; k,p=self._check(B).shape
         if m!=n or k!=m: raise ValueError('square system and matching RHS required')
         self.motor.layout('lu',2*m,2*n);self.motor.layout('lu_solve',2*m,2*n,p)
         return self._unstack(self.motor.solve(self.embed(A),self.stack(B)))
+    def gemm(self,A,B):
+        m,n=self._check(A).shape;k,p=self._check(B).shape
+        if n!=k:raise ValueError('matrix shape mismatch')
+        ad=self.motor.differential();ad.layout('gemm',m,n,p,context=self.s)
+        return self._result(ad.raw('gemm',m,n,p,context=self.s,a=self._packed(A),b=self._packed(B)),m,p)
+    def solve(self,A,B):
+        if self.domain!='dual':return self.solve_blocks(A,B)
+        m,n=self._check(A).shape;k,p=self._check(B).shape
+        if m!=n or k!=m:raise ValueError('square system and matching RHS required')
+        ad=self.motor.differential();ad.layout('solve_dual',m,n,p)
+        return self._result(ad.raw('solve_dual',m,n,p,a=self._packed(A),b=self._packed(B)),m,p)
     def dot(self,A,B):
         """Hermitian product of flattened components; one exact reduction per part."""
         self._complex();self._check(A);self._check(B)

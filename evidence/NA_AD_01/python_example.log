@@ -1,0 +1,7 @@
+sin: [0.479425538604203, 0.8414709848078965] tangents: [[0.8775825618903728, 0.0], [0.0, 0.5403023058681398]]
+dual solve (value, tangent): [[[0.2], [0.6]], [[0.0], [-0.2]]]
+QR: {'Q': [[0.2672612419124243, 0.9630868246861536], [0.5345224838248488, -0.12038585308576912], [0.8017837257372732, -0.24077170617153834]], 'R': [[3.7416573867739413, 7.483314773547883], [0.0, 8.306623862918077]], 'diagonal': [3.7416573867739413, 8.306623862918077], 'quality': {'reconstruction': 4.708394394814358e-17, 'orthogonality': 1.13874324880543e-16}}
+workspace: {'a': 32768, 'b': 1024, 'out': 1024, 'workspace_doubles': 161408, 'workspace_indices': 1184, 'ffi_bytes': 1579264}
+complex PairMatrix(domain='complex', real=((8.0,),), imag=((-1.0,),)) PairMatrix(domain='complex', real=((-0.8,),), imag=((1.4,),))
+dual PairMatrix(domain='dual', real=((2.0,),), imag=((-1.0,),)) PairMatrix(domain='dual', real=((2.0,),), imag=((7.0,),))
+split PairMatrix(domain='split', real=((-4.0,),), imag=((-1.0,),)) PairMatrix(domain='split', real=((-2.6666666666666665,),), imag=((-2.3333333333333335,),))

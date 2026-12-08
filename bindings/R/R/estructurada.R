@@ -8,7 +8,9 @@
 #' @param motor Motor obtenido con `na_abrir`.
 #' @param dominio `complex`, `dual` o `split`.
 #' @return Lista de funciones para construir pares, representar bloques,
-#'   sumar, restar, conjugar, multiplicar y resolver. En el dominio complejo
+#'   sumar, restar, conjugar, multiplicar, dividir escalares y resolver.
+#'   `gemm_blocks` y `solve_blocks` conservan la ruta por bloques como
+#'   referencia explícita, no como sustitución automática. En el dominio complejo
 #'   también incluye producto hermítico, norma, conversiones polares,
 #'   pseudoinversa, mínimos cuadrados, rango, regularización y espectro hermítico.
 #' @export
@@ -48,28 +50,42 @@ na_estructurada <- function(motor, dominio = "complex") {
     embed <- function(A) {
         A <- check(A); rbind(cbind(A$real, s*A$imag), cbind(A$imag, A$real))
     }
-    add <- function(A,B) {
-        A <- check(A); B <- check(B)
-        pair(na_add_mat(motor,A$real,B$real),na_add_mat(motor,A$imag,B$imag))
+    packed <- function(A) { A <- check(A); c(.plano(A$real),.plano(A$imag)) }
+    native_result <- function(z,m,n) pair(.despliega(z[seq_len(m*n)],m,n),.despliega(z[-seq_len(m*n)],m,n))
+    native <- function(op,A,B=NULL) {
+        A<-check(A); m<-nrow(A$real);n<-ncol(A$real)
+        if(!is.null(B)){ B<-check(B);stopifnot(identical(dim(A$real),dim(B$real))) }
+        ad<-na_diferencial(motor);ad$layout(op,m,n,context=s)
+        native_result(ad$raw(op,m,n,context=s,a=packed(A),b=if(is.null(B))numeric() else packed(B)),m,n)
     }
-    sub <- function(A,B) {
-        A <- check(A); B <- check(B)
-        pair(na_sub_mat(motor,A$real,B$real),na_sub_mat(motor,A$imag,B$imag))
-    }
-    conjugate <- function(A) { A <- check(A); pair(A$real,-A$imag) }
+    add <- function(A,B) native("add",A,B)
+    sub <- function(A,B) native("sub",A,B)
+    conjugate <- function(A) native("conjugate",A)
+    divide <- function(A,B) native("divide",A,B)
     adjoint <- function(A) { cx(); A <- conjugate(A); pair(na_transpose(motor,A$real),na_transpose(motor,A$imag)) }
-    gemm <- function(A,B) {
+    gemm_blocks <- function(A,B) {
         A <- check(A); B <- check(B)
         stopifnot(ncol(A$real)==nrow(B$real))
         na_layout(motor,"gemm",2*nrow(A$real),2*ncol(A$real),ncol(B$real))
         unstack(na_gemm(motor,embed(A),stack(B)))
     }
-    solve <- function(A,B) {
+    solve_blocks <- function(A,B) {
         A <- check(A); B <- check(B); m <- nrow(A$real)
         stopifnot(ncol(A$real)==m,nrow(B$real)==m)
         na_layout(motor,"lu",2*m,2*m)
         na_layout(motor,"lu_solve",2*m,2*m,ncol(B$real))
         unstack(na_solve(motor,embed(A),stack(B)))
+    }
+    gemm <- function(A,B) {
+        A<-check(A);B<-check(B);m<-nrow(A$real);n<-ncol(A$real);p<-ncol(B$real)
+        stopifnot(nrow(B$real)==n);ad<-na_diferencial(motor);ad$layout("gemm",m,n,p,context=s)
+        native_result(ad$raw("gemm",m,n,p,context=s,a=packed(A),b=packed(B)),m,p)
+    }
+    solve <- function(A,B) {
+        if(dominio!="dual")return(solve_blocks(A,B))
+        A<-check(A);B<-check(B);m<-nrow(A$real);n<-ncol(A$real);p<-ncol(B$real)
+        stopifnot(m==n,nrow(B$real)==m);ad<-na_diferencial(motor);ad$layout("solve_dual",m,n,p)
+        native_result(ad$raw("solve_dual",m,n,p,a=packed(A),b=packed(B)),m,p)
     }
     dot <- function(A,B) {
         cx(); A <- check(A); B <- check(B); stopifnot(identical(dim(A$real),dim(B$real)))
@@ -127,7 +143,8 @@ na_estructurada <- function(motor, dominio = "complex") {
         list(values=vapply(seq_len(m),function(i) na_dot(motor,P[i,],c(.5,.5)),numeric(1L)),pairs=P,quality_real=f$quality)
     }
     list(pair=pair,cartesian=cartesian,as_complex=as_complex,stack=stack,embed=embed,
-         add=add,sub=sub,conjugate=conjugate,adjoint=adjoint,gemm=gemm,solve=solve,
+         add=add,sub=sub,conjugate=conjugate,divide=divide,adjoint=adjoint,gemm=gemm,solve=solve,
+         gemm_blocks=gemm_blocks,solve_blocks=solve_blocks,
          dot=dot,norm=norm,from_polar=from_polar,to_polar=to_polar,rank=rank,
          lstsq=lstsq,pinv=pinv,tikhonov=tikhonov,eigh_values=eigh_values)
 }

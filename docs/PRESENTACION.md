@@ -1,8 +1,12 @@
-# vMAR.NumAlg 1.1.0 | Presentación científica
+# vMAR.NumAlg 1.2.0 | Presentación científica
 
 **Un fundamento algebraico propio para la expansión matemática del ecosistema vMAR**
 
 Dr. Rubén Alexander More Valencia · Filosofía DSNeuralRNAS · Universidad Nacional de Piura
+
+## Ampliación funcional 1.2.0
+
+**Álgebra diferencial y escalabilidad estructural:** NumAlg opera sobre valores y tangentes con el mismo motor matemático. Las seis mejoras MF01–MF06 incorporan productos estructurados sin duplicar bloques, primitivas duales, direcciones agrupadas, resolución diferenciable mediante LU reutilizada, QR sin pivoteo y recursos consultables. La finalidad es facilitar Jacobianos de modelos compactos, análisis variacional, integración y optimización en los motores especializados, sin duplicarlos. La evidencia de NA-AD-01 incluye 528/528 nuevos contrastes y aceleración observada de 3,50× en el solve dual de dimensión 128/p=4, con reducción de buffers contabilizados de 73,18%. R/macOS pendientes. Véanse [contrato](DIFERENCIAL_1_2.md) y [resultados](RESULTADOS_1_2_0.md). La exposición siguiente conserva los fundamentos históricos de 1.0.0 y 1.1.0.
 
 ## Problema y propósito
 

@@ -1,8 +1,19 @@
 # vMAR.NumAlg — Scientific numerical algebra
 
-**Version 1.1.0 | C23 · R · Python**
+**Version 1.2.0 | C23 · R · Python**
 
-Structured algebras: complex (including scalar polar coordinates), dual and split-complex; same real core and FFI. See [contract and evidence](docs/ESTRUCTURAS_1_1.md). The author reproduced the NA-CX-01 candidate on macOS: 16/16 native Release and sanitizer suites, 60 Python tests, 302/304 structured requests and R CMD check Status: OK. See [1.1.0 evidence](docs/RESULTADOS_1_1_0.md). Historical evidence below refers to 1.0.0.
+**NA-AD-01:** native structured algebra without expanded blocks, first-order dual elementary functions, grouped tangent directions, LU reuse for differentiated solves, unpivoted economy QR, explicit resource queries. The original 44 operations and FFI v1 are preserved; the additive extension provides ten request identifiers through five additional exported symbols. Linux: 17/17 Release and sanitizer suites, 68 Python tests, 528 new independent checks, 1084 historical spectral contrasts. At n=128 with four RHS, observed 3.50× speedup in a differentiated solve and 73.18% lower accounted FFI buffers; a small n=8 case was slower. 256 MiB limit remains. The previously known two non-convergent requests remain explicit. R/macOS 1.2.0 and Colab execution are pending. No general reverse-mode AD, GPU or stiff integrator included. [Contract](docs/DIFERENCIAL_1_2.md) · [Evidence](docs/RESULTADOS_1_2_0.md).
+
+```python
+from vmar_numalg import NumAlg
+na=NumAlg(); ad=na.differential()
+print(ad.unary('sin',[.5,1.],[[1,0],[0,1]]))
+print(ad.qr([[1,10],[2,3],[3,4]],diagnostics=True))
+```
+
+Run `sh scripts/validar_diferencial.sh` after the standard installed-engine validation. [C23](examples/differential.c), [Python](examples/python/diferencial.py), [R](examples/R/diferencial.R), [Colab](examples/NumAlg_1_2_0_Colab.ipynb).
+
+Historical 1.1.0: Structured algebras: complex (including scalar polar coordinates), dual and split-complex; same real core and FFI. See [contract and evidence](docs/ESTRUCTURAS_1_1.md). The author reproduced the NA-CX-01 candidate on macOS: 16/16 native Release and sanitizer suites, 60 Python tests, 302/304 structured requests and R CMD check Status: OK. See [1.1.0 evidence](docs/RESULTADOS_1_1_0.md). Historical evidence below refers to 1.0.0.
 
 Author: **Rubén Alexander More Valencia** — Universidad Nacional de Piura, Peru.
 
@@ -10,7 +21,7 @@ Author: **Rubén Alexander More Valencia** — Universidad Nacional de Piura, Pe
 
 vMAR.NumAlg is a native C23 numerical algebra engine designed as reusable mathematical infrastructure for the vMAR ecosystem. It implements vector and matrix operations, linear factorization and solving, numerical diagnostics, symmetric eigensystems, economic SVD, pseudoinverses, subspaces and Tikhonov regularization. Its R and Python consumers call the same engine through a versioned flat-buffer FFI. BLAS, LAPACK, NumPy and SciPy are not runtime solvers of the engine; external numerical libraries serve as independent references.
 
-The 44 mathematical operations (including three workspace queries) comprise 20 algebraic, 15 linear and 9 spectral operations. Three additional exported symbols define FFI v1.0.0. The engine combines a dyadic exact accumulator, exact magnitude division for selected expressions and separate mantissa/exponent arithmetic for spectral transformations. Exact-rounding contracts apply to specified reductions and expressions, not every factorization or spectral transformation.
+The 44 mathematical operations (including three workspace queries) comprise 20 algebraic, 15 linear and 9 spectral operations. Three historical additional exported symbols define FFI v1.0.0; NA-AD-01 adds two native functions and three extension FFI symbols. The engine combines a dyadic exact accumulator, exact magnitude division for selected expressions and separate mantissa/exponent arithmetic for spectral transformations. Exact-rounding contracts apply to specified reductions and expressions, not every factorization or spectral transformation.
 
 ## Build and use
 
@@ -28,7 +39,7 @@ External CMake consumers link `vmar::vmar_numalg` after `find_package(vmar_numal
 Python (>=3.10): install the pure-Python wheel into your chosen environment and point to the installed shared library. The wheel does not bundle the native engine.
 
 ```sh
-python -m pip install --no-deps distribution/python/vmar_numalg-1.1.0-py3-none-any.whl
+python -m pip install --no-deps distribution/python/vmar_numalg-1.2.0-py3-none-any.whl
 export VMAR_NUMALG_LIBRARY_PATH="$(find "$PWD/stage" -type f \( -name libvmar_numalg.so -o -name libvmar_numalg.dylib \) | head -n 1)"
 python examples/python/todas_las_operaciones.py
 ```
@@ -67,7 +78,7 @@ Native operations use explicit capacities and workspace. The FFI manages tempora
 
 ## Citation and evolution
 
-More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical Algebra and Structured Algebras (version 1.1.0)* [Software]. DSNeuralRNAS philosophy, Universidad Nacional de Piura. See `CITATION.cff`. MIT license; pinned source licenses remain in the composition experiments. Future improvements are released by version, not by reopening completed development stages. Version 1.0.0 is published on GitHub. This 1.1.0 distribution is ready for the author to update the existing repository; no new remote release or CRAN/PyPI publication is asserted.
+More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical, Structured and Differential Algebras (version 1.2.0)* [Software]. DSNeuralRNAS philosophy, Universidad Nacional de Piura. See `CITATION.cff`. MIT license; pinned source licenses remain in the composition experiments. Future improvements are released by version, not by reopening completed development stages. Version 1.1.0 is published on GitHub. This 1.2.0 distribution is prepared for the author to update the existing repository after local reproduction; no new remote release or CRAN/PyPI publication is asserted.
 
 ## Structured algebra quickstart (1.1.0)
 
@@ -83,4 +94,4 @@ x = d.pair([[3]], [[1]])
 print(d.gemm(x, x))  # 9 + 6 epsilon
 ```
 
-R users call `na_estructurada(motor, "complex")`; see [R examples](examples/R/estructuras.R). Direct C23 consumers build structured real blocks as in [structured.c](examples/structured.c). The native signatures and FFI are unchanged. Known limitation: the two `deficient9` requests do not converge; no fallback is used. [Contract](docs/ESTRUCTURAS_1_1.md) · [Evidence](docs/RESULTADOS_1_1_0.md).
+R users call `na_estructurada(motor, "complex")`; see [R examples](examples/R/estructuras.R). Direct C23 consumers build structured real blocks as in [structured.c](examples/structured.c). The original native signatures and FFI v1 are unchanged; the 1.2.0 extension adds native structured operations. Known limitation: the two `deficient9` requests do not converge; no fallback is used. [Contract](docs/ESTRUCTURAS_1_1.md) · [Evidence](docs/RESULTADOS_1_1_0.md).

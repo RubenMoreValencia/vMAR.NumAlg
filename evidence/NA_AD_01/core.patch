@@ -1,0 +1,45 @@
+--- a/src/linear.c
++++ b/src/linear.c
+@@ -319,7 +319,7 @@
+     CHECK(na_view_is_finite(t));
+     for(size_t i=0;i<t.m;i++)if(get(t,i,0)<0||get(t,i,0)>2)return ARG;
+     return OK;
+-} vmar_na_status vmar_nab_qrcp(vmar_na_mat aa,vmar_na_mat_mut qq,vmar_na_vec_mut tt,vmar_na_perm_mut pp,vmar_na_work w) {
++} static vmar_na_status qr_factor(vmar_na_mat aa,vmar_na_mat_mut qq,vmar_na_vec_mut tt,vmar_na_perm_mut pp,vmar_na_work w,bool pivoting) {
+     CHECK(env());
+     if(!aa.data||!qq.data||!tt.data||!pp.data)return ARG;
+     view a=mat(aa),q=mm(qq),t=vm(tt);
+@@ -341,7 +341,7 @@
+         na_int best= {
+             0
+         };
+-        for(size_t l=j;l<n;l++) {
++        for(size_t l=j;pivoting&&l<n;l++) {
+             na_int z= {
+                 0
+             };
+@@ -395,7 +395,15 @@
+     save(t,tau);
+     memcpy(pp.data,p,n*sizeof *p);
+     return OK;
+-} vmar_na_status vmar_nab_qr_form_q(vmar_na_mat aa,vmar_na_vec tt,vmar_na_mat_mut qq,vmar_na_work w) {
++ }
++vmar_na_status vmar_nab_qrcp(vmar_na_mat a,vmar_na_mat_mut q,vmar_na_vec_mut t,vmar_na_perm_mut p,vmar_na_work w){return qr_factor(a,q,t,p,w,true);}
++__attribute__((visibility("hidden"))) vmar_na_status na_qr_unpivoted(vmar_na_mat a,vmar_na_mat_mut q,vmar_na_vec_mut t,vmar_na_perm_mut p,vmar_na_work w){return qr_factor(a,q,t,p,w,false);}
++__attribute__((visibility("hidden"))) vmar_na_status na_ratio_signed(const na_int *a,const na_int *b,double *out){
++    if(!b->n)return ZERO;
++    double v; CHECK(ratio_round(a,b,&v));
++    *out=a->n?copysign(v,a->sign==b->sign?1.0:-1.0):0.0;return OK;
++}
++vmar_na_status vmar_nab_qr_form_q(vmar_na_mat aa,vmar_na_vec tt,vmar_na_mat_mut qq,vmar_na_work w) {
+     CHECK(env());
+     if(!aa.data||!tt.data||!qq.data)return ARG;
+     view a=mat(aa),t=vec(tt),q=mm(qq);
+--- a/include/vmar_numalg/numalg.h
++++ b/include/vmar_numalg/numalg.h
+@@ -5,4 +5,5 @@
+ #include "linear.h"
+ #include "factorization.h"
+ #include "spectral.h"
++#include "differential.h"
+ #endif

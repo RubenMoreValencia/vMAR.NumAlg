@@ -1,10 +1,7 @@
-# vMAR.NumAlg 1.1.0 — NA-CX-01
+# vMAR.NumAlg 1.2.0 — NA-AD-01
 
-Ampliación funcional del mismo motor de álgebra numérica científica: números y matrices complejos, duales y escindidos; coordenadas polares complejas escalares. R y Python reutilizan la API real C23 existente mediante representaciones por componentes y bloques, conservando 44 operaciones nativas, 47 símbolos y FFI v1.0.0. No se incorpora otro motor.
+Ampliación funcional de álgebra estructurada y diferencial. Núcleo propio C23; mismo repositorio y contratos históricos. Diez nuevos identificadores operativos mediante una extensión de cinco símbolos públicos, 52 en total. Productos complejos, duales y escindidos directos; funciones elementales y propagación de múltiples tangentes; solve dual con una sola LU; QR sin pivoteo; consultas anticipadas de recursos. No hay duplicación del motor ni fallback.
 
-- Aritmética estructurada, productos exactos por componente, resolución de sistemas invertibles.
-- Complejos: producto hermítico, adjunto, norma, rango, pseudoinversa, mínimos cuadrados, Tikhonov y valores propios hermíticos conforme al contrato.
-- Evidencias de la candidatura: Linux y macOS 60/60 Python y 302/304 solicitudes estructuradas; macOS 16/16 Release y ASan/UBSan, R CMD check Status: OK.
-- Limitación conocida: deficient9 devuelve ERR_NO_CONVERGENCE en rango y pseudoinversa. No hay fallback ni soporte de Schur general, SVD compleja explícita o autodiferenciación general.
+Evidencia Linux: 17/17 Release y ASan/UBSan, 68/68 Python, 528/528 contrastes nuevos, 1084/1084 espectrales históricos, 230 valores C23–Python bit a bit. Los CSV originales de FFI y Hilbert son idénticos. Se mantienen dos no convergencias de `deficient9` (302/304). En el solve dual n=128 con cuatro RHS se observó 3,50× y 73,18% menos buffers contabilizados; n=8 mostró una regresión. Cota FFI 256 MiB preservada. No es una certificación de rendimiento universal. R/macOS 1.2.0 y Colab pendientes de reproducción; R fuente contiene roxygen, Rd candidatos y testthat.
 
-La distribución 1.1.0 conserva el núcleo publicado 1.0.0. El wheel Python requiere instalar la biblioteca nativa. El paquete R fuente incluye documentación y pruebas; generar el tarball con el procedimiento formal local. [Resultados](RESULTADOS_1_1_0.md) · [Contratos](ESTRUCTURAS_1_1.md). Autor: Rubén Alexander More Valencia. MIT.
+[Contrato](DIFERENCIAL_1_2.md) · [Resultados](RESULTADOS_1_2_0.md) · [Publicación](PUBLICACION.md). Autor: Rubén Alexander More Valencia. MIT.

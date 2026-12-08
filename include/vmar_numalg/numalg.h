@@ -5,4 +5,5 @@
 #include "linear.h"
 #include "factorization.h"
 #include "spectral.h"
+#include "differential.h"
 #endif

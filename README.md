@@ -1,14 +1,35 @@
 # vMAR.NumAlg — Álgebra numérica científica
 
-**Versión 1.1.0 | C23 · R · Python | Filosofía DSNeuralRNAS**
+**Versión 1.2.0 | C23 · R · Python | Filosofía DSNeuralRNAS**
 
 Autor: **Dr. Rubén Alexander More Valencia** — Universidad Nacional de Piura, Perú.
 
 [English README](README.en.md) · [Presentación científica](docs/PRESENTACION.md) · [Catálogo de las 44 funciones](docs/API.md) · [Ejemplos](examples/README.md) · [Resultados experimentales](docs/RESULTADOS_1_0_0.md) · [Licencia MIT](LICENSE)
 
-## Novedad: representaciones estructuradas
+## Novedad 1.2.0 — NA-AD-01: álgebra diferencial y escalabilidad
 
-La ampliación NA-CX-01 incorpora complejos cartesianos y polares escalares, duales y escindidos mediante pares de componentes y bloques reales. No modifica el núcleo 1.0.0 ni la FFI. [Contrato, ejemplos, evidencia y limitaciones](docs/ESTRUCTURAS_1_1.md). Python instalado: 60 pruebas PASS; banco independiente 302/304 (dos solicitudes de un caso de rango deficiente no convergen). En macOS, el investigador reprodujo 16/16 suites Release y ASan/UBSan, 60 pruebas Python, el mismo banco 302/304 y R CMD check: Status: OK (candidatura NA-CX-01). Véase [evidencia de la versión 1.1.0](docs/RESULTADOS_1_1_0.md). La evidencia histórica siguiente corresponde a 1.0.0.
+Ampliación funcional del mismo motor: productos estructurados nativos C23 sin bloques duplicados, división escalar en tres álgebras, primitivas diferenciales elementales, múltiples tangentes, resolución dual mediante una sola LU reutilizada y QR sin pivoteo. Se mantienen las 44 operaciones originales y el protocolo FFI v1; la extensión añade diez identificadores de operación mediante dos funciones nativas y tres símbolos FFI propios (52 símbolos públicos totales). [Contrato diferencial](docs/DIFERENCIAL_1_2.md) · [Resultados 1.2.0](docs/RESULTADOS_1_2_0.md).
+
+```python
+from vmar_numalg import NumAlg
+na = NumAlg(); ad = na.differential()
+print(ad.unary('sin', [.5, 1.], [[1,0],[0,1]]))
+print(ad.solve([[2,1],[1,3]], [[[1,0],[0,1]]], [[1],[2]], [[[0],[0]]]))
+print(ad.qr([[1,10],[2,3],[3,4]], diagnostics=True))
+print(ad.layout('solve_dual',128,128,4))
+```
+
+```r
+library(vmar.numalg)
+motor <- na_abrir(); ad <- na_diferencial(motor)
+print(ad$unary("sin", c(.5,1), diag(2)))
+```
+
+**Evidencia Linux:** 17/17 Release y sanitizadores, 68 pruebas Python, 528 nuevos contrastes independientes, 1084 espectrales históricos reproducidos. En n=128 con cuatro RHS, solve dual observado 3,50× y reducción de buffers FFI de 73,18%; solve n=8 mostró regresión. El máximo consultable para solve pasa de 871 a 1740 (sin ejecutar esas dimensiones); FFI conserva 256 MiB. Banco NA-CX-01: 302/304 con las dos no convergencias conocidas. R/macOS 1.2.0 pendientes. No se incluye AD inversa general, GPU ni un integrador stiff general. Ejemplos: [C23](examples/differential.c), [Python](examples/python/diferencial.py), [R](examples/R/diferencial.R), [Colab](examples/NumAlg_1_2_0_Colab.ipynb).
+
+## Histórico 1.1.0: representaciones estructuradas
+
+La ampliación NA-CX-01 incorpora complejos cartesianos y polares escalares, duales y escindidos mediante pares de componentes y bloques reales. En 1.1.0 no modificó el núcleo 1.0.0 ni la FFI. [Contrato, ejemplos, evidencia y limitaciones](docs/ESTRUCTURAS_1_1.md). Python instalado: 60 pruebas PASS; banco independiente 302/304 (dos solicitudes de un caso de rango deficiente no convergen). En macOS, el investigador reprodujo 16/16 suites Release y ASan/UBSan, 60 pruebas Python, el mismo banco 302/304 y R CMD check: Status: OK (candidatura NA-CX-01). Véase [evidencia de la versión 1.1.0](docs/RESULTADOS_1_1_0.md). La evidencia histórica siguiente corresponde a 1.0.0.
 
 ## ¿Qué es NumAlg y qué aporta?
 
@@ -22,7 +43,7 @@ No es un envoltorio de BLAS, LAPACK, NumPy o SciPy. El motor está implementado 
 | B · Resolución numérica | 15 | LU, QR con pivoteo, Cholesky, sistemas triangulares, mínimos cuadrados, proyección, determinante logarítmico, condición y refinamiento. |
 | C · Álgebra espectral | 9 | Autovalores simétricos, SVD económica, rango, pseudoinversa, espacios fundamentales, mínimos cuadrados generalizados y Tikhonov. |
 
-Las 44 operaciones incluyen tres consultas de workspace. La biblioteca exporta además tres símbolos FFI para identificación de ABI, consulta de tamaños y ejecución. Los métodos `solve` (Python) y `na_solve` (R) son composiciones de LU y resolución, no símbolos matemáticos adicionales.
+Las 44 operaciones incluyen tres consultas de workspace. La biblioteca conserva tres símbolos FFI v1. NA-AD-01 añade cinco símbolos separados, para un total de 52. Los métodos `solve` (Python) y `na_solve` (R) son composiciones de LU y resolución, no símbolos matemáticos adicionales.
 
 ```mermaid
 flowchart TD
@@ -99,7 +120,7 @@ El wheel es un consumidor portable Python, **no contiene** el motor binario. Ins
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install --no-deps distribution/python/vmar_numalg-1.1.0-py3-none-any.whl
+python -m pip install --no-deps distribution/python/vmar_numalg-1.2.0-py3-none-any.whl
 # Linux: libvmar_numalg.so; macOS: libvmar_numalg.dylib
 export VMAR_NUMALG_LIBRARY_PATH="$(find "$PWD/stage" -type f \( -name libvmar_numalg.so -o -name libvmar_numalg.dylib \) | head -n 1)"
 python examples/python/todas_las_operaciones.py
@@ -172,7 +193,7 @@ x <- dual$pair(matrix(3, 1, 1), matrix(1, 1, 1))
 print(dual$gemm(x, x))
 ```
 
-El dominio `split` completa los tres contextos. Para probarlos después de instalar el motor: `sh scripts/validar_estructuras.sh`. El banco externo requiere NumPy y registra expresamente la no convergencia de dos solicitudes sobre `deficient9`. Los ejemplos completos están en [Python](examples/python/estructuras.py), [R](examples/R/estructuras.R) y [C23 directo](examples/structured.c). El núcleo nativo conserva las mismas 44 operaciones y la misma FFI; no existe una API C23 compleja nueva. [Contratos y límites](docs/ESTRUCTURAS_1_1.md).
+El dominio `split` completa los tres contextos. Para probarlos después de instalar el motor: `sh scripts/validar_estructuras.sh`. El banco externo requiere NumPy y registra expresamente la no convergencia de dos solicitudes sobre `deficient9`. Los ejemplos completos están en [Python](examples/python/estructuras.py), [R](examples/R/estructuras.R) y [C23 directo](examples/structured.c). La versión 1.2.0 conserva las 44 operaciones y FFI v1, e incorpora una extensión nativa para aritmética estructurada y diferencial. Los caminos históricos por bloques se mantienen explícitamente. [Contratos y límites](docs/ESTRUCTURAS_1_1.md).
 
 ## ¿Qué problemas puede resolver?
 
@@ -212,6 +233,8 @@ Los datos, parches y registros originales se conservan en [`evidence/Final_linux
 
 ## Validación reproducible de esta distribución
 
+Tras instalar el motor con `scripts/validar_D.sh`, ejecutar `sh scripts/validar_diferencial.sh` para los nuevos ejemplos y bancos; NumPy/SciPy solo como referencias.
+
 Desde la raíz:
 
 ```sh
@@ -226,7 +249,7 @@ NA_COMPARE_SPECTRAL=1 CC=clang sh scripts/validar_mantisa64.sh
 sh scripts/validar_R.sh
 ```
 
-En una máquina sin las dependencias de referencia, se pueden omitir los indicadores externos, pero los controles omitidos no se contabilizan como aprobados. Instalar roxygen2 y testthat con `install.packages(c("roxygen2", "testthat"))` si faltan. El script R reconstruye formalmente la documentación en una copia temporal, instala en `build-evidence/R-library`, ejecuta `R CMD check` y genera el tarball `build-evidence/vmar.numalg_1.1.0.tar.gz` solo al superar la comprobación. Los `.Rd` incluidos son candidatos y se regeneran desde las etiquetas roxygen, no son la prueba de una nueva ejecución de roxygen2 de la distribución final 1.1.0 en Linux.
+En una máquina sin las dependencias de referencia, se pueden omitir los indicadores externos, pero los controles omitidos no se contabilizan como aprobados. Instalar roxygen2 y testthat con `install.packages(c("roxygen2", "testthat"))` si faltan. El script R reconstruye formalmente la documentación en una copia temporal, instala en `build-evidence/R-library`, ejecuta `R CMD check` y genera el tarball `build-evidence/vmar.numalg_1.2.0.tar.gz` solo al superar la comprobación. Los `.Rd` incluidos son candidatos y se regeneran desde las etiquetas roxygen, no son la prueba de una nueva ejecución de roxygen2 de la distribución 1.2.0 en Linux.
 
 Para utilizar desde RStudio el paquete instalado por ese procedimiento (en lugar de la instalación `stage`):
 
@@ -240,7 +263,7 @@ Sys.setenv(VMAR_NUMALG_LIBRARY_PATH = normalizePath(lib))
 source("examples/R/todas_las_operaciones.R", encoding = "UTF-8")
 ```
 
-La carpeta `evidence/publicacion/` registra la instalación limpia adicional efectuada al preparar esta entrega: 16/16 CTest, 52/52 pruebas del wheel reconstruido, 230 valores diferenciales y ejecución de los ejemplos C23 y Python (44/44 operaciones). Los registros de sanitizadores y mantisa binary64 se conservan de MP-F2-Final, pues los archivos del motor y sus envolturas no cambiaron durante el empaquetado.
+La carpeta histórica `evidence/publicacion/` registra la instalación limpia adicional efectuada al preparar esta entrega: 16/16 CTest, 52/52 pruebas del wheel reconstruido, 230 valores diferenciales y ejecución de los ejemplos C23 y Python (44/44 operaciones). Los registros de sanitizadores y mantisa binary64 se conservan de MP-F2-Final, pues los archivos del motor y sus envolturas no cambiaron durante el empaquetado.
 
 Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256 espectral y coste sistemático de FFI son investigación de versiones posteriores, no promesas de rendimiento de 1.0.0. Véase [reproducción de optimizaciones](docs/RESULTADOS_1_0_0.md).
 
@@ -257,8 +280,8 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 | Ruta | Contenido |
 |---|---|
 | `src/`, `include/` | Motor C23 y contratos públicos |
-| `bindings/python/`, `distribution/python/` | Consumidor Python fuente y wheel 1.1.0 |
-| `bindings/R/` | Paquete R fuente 1.1.0 con roxygen y testthat |
+| `bindings/python/`, `distribution/python/` | Consumidor Python fuente y wheel 1.2.0 |
+| `bindings/R/` | Paquete R fuente 1.2.0 con roxygen y testthat |
 | `examples/` | Consumidores C23, ejemplos de todas las operaciones R/Python y Colab |
 | `experiments/` | Composiciones científicas y fuentes fijadas |
 | `tests/`, `reference/` | Pruebas y oráculos independientes |
@@ -268,8 +291,8 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 
 ## Evolución, autoría y licencia
 
-MP-F2-Final entregó la versión 1.0.0, publicada en GitHub. NA-CX-01 amplía esa misma biblioteca en la versión 1.1.0, preparada para actualizar el repositorio existente. MP-RG-001 conserva la consulta de fuentes oficiales antes de nuevas ampliaciones. MP-RG-002 establece que la investigación posterior se incorpore por versionado: correcciones compatibles 1.0.x, ampliaciones compatibles 1.x.0 y cambios incompatibles 2.0.0. Se preserva el protocolo FFI v1 y las firmas públicas de la versión; no se ofrece garantía de ABI binaria entre plataformas o compiladores no validados.
+MP-F2-Final entregó 1.0.0 y NA-CX-01 la versión 1.1.0, ambas publicadas. NA-AD-01 amplía el mismo repositorio hacia 1.2.0. MP-RG-001 conserva la consulta de fuentes oficiales antes de nuevas ampliaciones. MP-RG-002 establece que la investigación posterior se incorpore por versionado: correcciones compatibles 1.0.x, ampliaciones compatibles 1.x.0 y cambios incompatibles 2.0.0. Se preserva el protocolo FFI v1 y las firmas públicas de la versión; no se ofrece garantía de ABI binaria entre plataformas o compiladores no validados.
 
-**Referencia sugerida:** More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical Algebra and Structured Algebras (versión 1.1.0)* [Software]. Filosofía DSNeuralRNAS, Universidad Nacional de Piura. Véase [CITATION.cff](CITATION.cff). Sin DOI asignado en esta distribución.
+**Referencia sugerida:** More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical, Structured and Differential Algebras (versión 1.2.0)* [Software]. Filosofía DSNeuralRNAS, Universidad Nacional de Piura. Véase [CITATION.cff](CITATION.cff). Sin DOI asignado en esta distribución.
 
-Licencia [MIT](LICENSE); las fuentes fijadas de los experimentos mantienen sus licencias originales. Para publicar esta carpeta en GitHub, consultar [PUBLICACION.md](docs/PUBLICACION.md). La biblioteca y sus consumidores se distribuyen aquí como código fuente y wheel. La versión 1.0.0 está publicada en GitHub; esta distribución 1.1.0 se entrega para que el autor actualice el mismo repositorio. No se declara publicación en CRAN ni PyPI.
+Licencia [MIT](LICENSE); las fuentes fijadas de los experimentos mantienen sus licencias originales. Para publicar esta carpeta en GitHub, consultar [PUBLICACION.md](docs/PUBLICACION.md). La biblioteca y sus consumidores se distribuyen aquí como código fuente y wheel. La versión 1.1.0 está publicada en GitHub; esta distribución 1.2.0 se entrega para que el autor actualice el mismo repositorio. No se declara publicación en CRAN ni PyPI.

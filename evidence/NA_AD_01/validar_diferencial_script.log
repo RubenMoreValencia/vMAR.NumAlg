@@ -1,0 +1,111 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./distribution/python/vmar_numalg-1.2.0-py3-none-any.whl
+Installing collected packages: vmar-numalg
+Successfully installed vmar-numalg-1.2.0
+test_binary (test_differential.DifferentialTests.test_binary) ... ok
+test_division (test_differential.DifferentialTests.test_division) ... ok
+test_errors (test_differential.DifferentialTests.test_errors) ... ok
+test_exact_reduction (test_differential.DifferentialTests.test_exact_reduction) ... ok
+test_multiplane (test_differential.DifferentialTests.test_multiplane) ... ok
+test_qr (test_differential.DifferentialTests.test_qr) ... ok
+test_saturation (test_differential.DifferentialTests.test_saturation) ... ok
+test_unary (test_differential.DifferentialTests.test_unary) ... ok
+test_add_mat (test_numalg.NumAlgTests.test_add_mat) ... ok
+test_add_vec (test_numalg.NumAlgTests.test_add_vec) ... ok
+test_axpy (test_numalg.NumAlgTests.test_axpy) ... ok
+test_bad_dimensions (test_numalg.NumAlgTests.test_bad_dimensions) ... ok
+test_basis (test_numalg.NumAlgTests.test_basis) ... ok
+test_catalogue (test_numalg.NumAlgTests.test_catalogue) ... ok
+test_cholesky (test_numalg.NumAlgTests.test_cholesky) ... ok
+test_cholesky_solve (test_numalg.NumAlgTests.test_cholesky_solve) ... ok
+test_copy_mat (test_numalg.NumAlgTests.test_copy_mat) ... ok
+test_copy_vec (test_numalg.NumAlgTests.test_copy_vec) ... ok
+test_distance_l2 (test_numalg.NumAlgTests.test_distance_l2) ... ok
+test_dot (test_numalg.NumAlgTests.test_dot) ... ok
+test_eigh (test_numalg.NumAlgTests.test_eigh) ... ok
+test_explicit_path (test_numalg.NumAlgTests.test_explicit_path) ... ok
+test_extreme_scales (test_numalg.NumAlgTests.test_extreme_scales) ... ok
+test_ffi_native_errors (test_numalg.NumAlgTests.test_ffi_native_errors) ... ok
+test_gemm (test_numalg.NumAlgTests.test_gemm) ... ok
+test_gemv (test_numalg.NumAlgTests.test_gemv) ... ok
+test_linear_workspace_required (test_numalg.NumAlgTests.test_linear_workspace_required) ... ok
+test_lstsq (test_numalg.NumAlgTests.test_lstsq) ... ok
+test_lu (test_numalg.NumAlgTests.test_lu) ... ok
+test_lu_logdet (test_numalg.NumAlgTests.test_lu_logdet) ... ok
+test_lu_rcond_inf (test_numalg.NumAlgTests.test_lu_rcond_inf) ... ok
+test_lu_refine (test_numalg.NumAlgTests.test_lu_refine) ... ok
+test_lu_solve (test_numalg.NumAlgTests.test_lu_solve) ... ok
+test_no_partial_input_mutation (test_numalg.NumAlgTests.test_no_partial_input_mutation) ... ok
+test_norm_frobenius (test_numalg.NumAlgTests.test_norm_frobenius) ... ok
+test_norm_l1 (test_numalg.NumAlgTests.test_norm_l1) ... ok
+test_norm_l2 (test_numalg.NumAlgTests.test_norm_l2) ... ok
+test_norm_linf (test_numalg.NumAlgTests.test_norm_linf) ... ok
+test_outer (test_numalg.NumAlgTests.test_outer) ... ok
+test_pinv (test_numalg.NumAlgTests.test_pinv) ... ok
+test_project (test_numalg.NumAlgTests.test_project) ... ok
+test_qr_form_q (test_numalg.NumAlgTests.test_qr_form_q) ... ok
+test_qr_lstsq (test_numalg.NumAlgTests.test_qr_lstsq) ... ok
+test_qr_project (test_numalg.NumAlgTests.test_qr_project) ... ok
+test_qr_rank (test_numalg.NumAlgTests.test_qr_rank) ... ok
+test_qrcp (test_numalg.NumAlgTests.test_qrcp) ... ok
+test_rank (test_numalg.NumAlgTests.test_rank) ... ok
+test_scale_mat (test_numalg.NumAlgTests.test_scale_mat) ... ok
+test_scale_vec (test_numalg.NumAlgTests.test_scale_vec) ... ok
+test_solution_quality (test_numalg.NumAlgTests.test_solution_quality) ... ok
+test_solve (test_numalg.NumAlgTests.test_solve) ... ok
+test_spectral_workspace_required (test_numalg.NumAlgTests.test_spectral_workspace_required) ... ok
+test_sub_mat (test_numalg.NumAlgTests.test_sub_mat) ... ok
+test_sub_vec (test_numalg.NumAlgTests.test_sub_vec) ... ok
+test_svd (test_numalg.NumAlgTests.test_svd) ... ok
+test_tikhonov (test_numalg.NumAlgTests.test_tikhonov) ... ok
+test_transpose (test_numalg.NumAlgTests.test_transpose) ... ok
+test_tri_solve (test_numalg.NumAlgTests.test_tri_solve) ... ok
+test_workspace_required (test_numalg.NumAlgTests.test_workspace_required) ... ok
+test_zero_rank (test_numalg.NumAlgTests.test_zero_rank) ... ok
+test_complex (test_structured.StructuredTests.test_complex) ... ok
+test_contexts (test_structured.StructuredTests.test_contexts) ... ok
+test_exact_cancellation (test_structured.StructuredTests.test_exact_cancellation) ... ok
+test_invalid (test_structured.StructuredTests.test_invalid) ... ok
+test_polar (test_structured.StructuredTests.test_polar) ... ok
+test_rank_split (test_structured.StructuredTests.test_rank_split) ... ok
+test_spectral (test_structured.StructuredTests.test_spectral) ... ok
+test_zero_divisors (test_structured.StructuredTests.test_zero_divisors) ... ok
+
+----------------------------------------------------------------------
+Ran 68 tests in 0.018s
+
+OK
+sin: [0.479425538604203, 0.8414709848078965] tangents: [[0.8775825618903728, 0.0], [0.0, 0.5403023058681398]]
+dual solve (value, tangent): [[[0.2], [0.6]], [[0.0], [-0.2]]]
+QR: {'Q': [[0.2672612419124243, 0.9630868246861536], [0.5345224838248488, -0.12038585308576912], [0.8017837257372732, -0.24077170617153834]], 'R': [[3.7416573867739413, 7.483314773547883], [0.0, 8.306623862918077]], 'diagonal': [3.7416573867739413, 8.306623862918077], 'quality': {'reconstruction': 4.708394394814358e-17, 'orthogonality': 1.13874324880543e-16}}
+workspace: {'a': 32768, 'b': 1024, 'out': 1024, 'workspace_doubles': 161408, 'workspace_indices': 1184, 'ffi_bytes': 1579264}
+complex PairMatrix(domain='complex', real=((8.0,),), imag=((-1.0,),)) PairMatrix(domain='complex', real=((-0.8,),), imag=((1.4,),))
+dual PairMatrix(domain='dual', real=((2.0,),), imag=((-1.0,),)) PairMatrix(domain='dual', real=((2.0,),), imag=((7.0,),))
+split PairMatrix(domain='split', real=((-4.0,),), imag=((-1.0,),)) PairMatrix(domain='split', real=((-2.6666666666666665,),), imag=((-2.3333333333333335,),))
+Lorenz J= [[-10.0, 10.0, 0.0], [0.8888888888999986, -1.0, 8.123456789], [7.6543210988, -8.123456789, -2.6666666666666665]]
+trigonometric J= [[-0.23632600741994786, 0.9565275656628094], [0.21546322360642356, 0.8823328586101215]]
+Lyapunov synthetic exact-flow [0.029999999999999503, -0.0019999999999998994, -0.035000000000000024] Liouville mismatch 4.163336342344337e-16
+BE 0.05 [0.37688948287300067, 0.3603291394406365] error 0.011963938081455428 field/J evaluations 60
+BE 0.025 [0.372430623697805, 0.356440271121625] error 0.006047463092626839 field/J evaluations 120
+BE 0.0125 [0.37016678676029907, 0.3544610375596346] error 0.0030404179961264085 field/J evaluations 240
+NA12 E01-E06 528/528 PASS (synthetic, independent references)
+deficient9 explicit profile 8.881784197001252e-16 100 svd: ERR_NO_CONVERGENCE
+deficient9 explicit profile 8.881784197001252e-16 500 svd: ERR_NO_CONVERGENCE
+deficient9 explicit profile 1e-12 500 svd: ERR_NO_CONVERGENCE
+302/304 PASS; 184 NumPy requests; 120 Fraction matrix cases (2160 component values); failures explicitly recorded
+gemm 8 4 0.133259 0.079589 1.6743394187638996 4096 2560 0.0
+solve 8 4 0.761154 0.635828 1.197106764722535 34816 15424 1.3877787807814457e-17
+gemm 32 4 1.082338 0.732944 1.4766994477067825 40960 22528 0.0
+solve 32 4 4.805158 2.981766 1.6115141161311786 391456 125440 6.938893903907228e-18
+gemm 64 4 4.938004 2.553551 1.9337792744299998 147456 77824 0.0
+solve 64 4 15.953599 6.651931 2.3983410230803655 1503008 429824 1.734723475976807e-18
+gemm 128 4 16.056134 10.233606 1.5689615175725937 557056 286720 0.0
+solve 128 4 66.759303 18.57077 3.5948591792370483 5888800 1579264 8.673617379884035e-19
+layout only gemm 2892 4090
+layout only solve 871 1740
+tangent block 1 4.12483 12288
+tangent block 4 2.588356 30720
+tangent block 8 2.077209 55296
+tangent block 16 2.339425 104448
+tangent block 32 2.270734 202752
+Known spectral exceptions verified; 302/304 PASS

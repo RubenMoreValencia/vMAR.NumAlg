@@ -1,6 +1,6 @@
-# vmar-numalg 1.1.0
+# vmar-numalg 1.2.0
 
-Pure-Python consumer of the native vMAR.NumAlg C23 engine (FFI protocol 1.0.0). Install the C23 engine with CMake first; this wheel does not bundle or emulate it. Set `VMAR_NUMALG_LIBRARY_PATH` to the absolute shared-library filename (or pass it to `NumAlg`). Python >=3.10. No NumPy dependency or fallback to external solvers.
+Pure-Python consumer of the native vMAR.NumAlg C23 engine (FFI protocol 1.0.0 and additive NA-AD-01). Install the C23 engine with CMake first; this wheel does not bundle or emulate it. Set `VMAR_NUMALG_LIBRARY_PATH` to the absolute shared-library filename (or pass it to `NumAlg`). Python >=3.10. No NumPy dependency or fallback to external solvers.
 
 ```python
 from vmar_numalg import NumAlg
@@ -14,3 +14,12 @@ All 44 operations are available via high-level methods and `NumAlg.raw`. Matrice
 NA-CX-01: 60 installed-package tests; 230 values bitwise identical to the direct C23 API; 79 scientific composition values. The author reproduced the candidate on macOS, including R CMD check Status: OK. Author: Rubén Alexander More Valencia. MIT.
 
 NA-CX-01: structured adapter over the unchanged native 1.0.0 engine. See root docs/ESTRUCTURAS_1_1.md.
+
+## NA-AD-01 (1.2.0)
+
+`na.differential()` exposes native forward-mode primitives, multiple tangent planes,
+linear solves with one reused LU, and unpivoted economy QR. `structured().gemm`
+uses the new native kernels; `gemm_blocks` and `solve_blocks` explicitly retain
+legacy comparison routes. Structured calls of 1.2.0 require a matching native
+extension; old FFI v1 operations still use the original ABI. No reverse-mode AD,
+GPU, or general differentiation of arbitrary Python code is included.

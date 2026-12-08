@@ -6,7 +6,7 @@ from pathlib import Path
 import operator
 from ._ops import OPERATIONS
 
-__version__ = '1.1.0'
+__version__ = '1.2.0'
 ABI_V1 = 10000
 STATUS = ('OK','ERR_ARGUMENT','ERR_DIMENSION','ERR_CAPACITY','ERR_ALIAS','ERR_WORKSPACE',
           'ERR_NONFINITE','ERR_RANGE','ERR_ENV','ERR_ZERO_PIVOT','ERR_NOT_SYMMETRIC',
@@ -79,6 +79,10 @@ class NumAlg:
         if abi.value!=ABI_V1: raise RuntimeError(f'FFI ABI mismatch: {abi.value} != {ABI_V1}')
         self._layout=self._lib.vmar_na_ffi_layout_v1;self._layout.argtypes=[ip,ip,ip];self._layout.restype=None
         self._run=self._lib.vmar_na_ffi_run_v1;self._run.argtypes=[ip,ip]+[dp]*7+[ip];self._run.restype=None
+    def differential(self):
+        """Native forward-mode primitives and QR without pivoting."""
+        from .differential import Differential
+        return Differential(self)
     def structured(self, domain="complex"):
         """Select an explicit structured algebra over the existing real engine."""
         from .structured import Structured
