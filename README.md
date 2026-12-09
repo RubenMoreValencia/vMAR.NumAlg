@@ -4,7 +4,7 @@
 
 Autor: **Dr. Rubén Alexander More Valencia** — Universidad Nacional de Piura, Perú.
 
-[English README](README.en.md) · [Presentación científica](docs/PRESENTACION.md) · [Catálogo de las 44 funciones](docs/API.md) · [Ejemplos](examples/README.md) · [Resultados experimentales](docs/RESULTADOS_1_0_0.md) · [Licencia MIT](LICENSE)
+[English README](README.en.md) · [Presentación científica](docs/PRESENTACION.md) · [Catálogo: 44 operaciones históricas + extensión NA-AD-01](docs/API.md) · [Ejemplos](examples/README.md) · [Resultados 1.2.0](docs/RESULTADOS_1_2_0.md) · [Licencia MIT](LICENSE)
 
 ## Novedad 1.2.0 — NA-AD-01: álgebra diferencial y escalabilidad
 
@@ -25,7 +25,9 @@ motor <- na_abrir(); ad <- na_diferencial(motor)
 print(ad$unary("sin", c(.5,1), diag(2)))
 ```
 
-**Evidencia Linux:** 17/17 Release y sanitizadores, 68 pruebas Python, 528 nuevos contrastes independientes, 1084 espectrales históricos reproducidos. En n=128 con cuatro RHS, solve dual observado 3,50× y reducción de buffers FFI de 73,18%; solve n=8 mostró regresión. El máximo consultable para solve pasa de 871 a 1740 (sin ejecutar esas dimensiones); FFI conserva 256 MiB. Banco NA-CX-01: 302/304 con las dos no convergencias conocidas. R/macOS 1.2.0 pendientes. No se incluye AD inversa general, GPU ni un integrador stiff general. Ejemplos: [C23](examples/differential.c), [Python](examples/python/diferencial.py), [R](examples/R/diferencial.R), [Colab](examples/NumAlg_1_2_0_Colab.ipynb).
+**Evidencia Linux:** 17/17 Release y sanitizadores, 68 pruebas Python, 528 nuevos contrastes independientes, 1084 espectrales históricos reproducidos. En n=128 con cuatro RHS, solve dual observado 3,50× y reducción de buffers FFI de 73,18%; solve n=8 mostró regresión. El máximo consultable para solve pasa de 871 a 1740 (sin ejecutar esas dimensiones); FFI conserva 256 MiB. Banco NA-CX-01: 302/304 con las dos no convergencias conocidas.  No se incluye AD inversa general, GPU ni un integrador stiff general. Ejemplos: [C23](examples/differential.c), [Python](examples/python/diferencial.py), [R](examples/R/diferencial.R), [Colab](examples/NumAlg_1_2_0_Colab.ipynb).
+
+**Reproducción macOS (08/12/2026, registros aportados por el investigador):** CTest Release y ASan/UBSan 17/17, 52 símbolos públicos, Python 68/68, NA12-E01–E06 528/528, espectral histórico 1.084/1.084, banco estructurado 302/304 (excepciones conocidas), `R CMD check: Status: OK`, 52 solicitudes/230 valores R–FFI bit a bit y cinco composiciones/79 valores. En solve dual n=128, p=4: 77,792 → 19,981 ms (3,89×); reducción de buffers contabilizados 73,18%. Colab, perfil mantisa64 y benchmarks históricos A/B/C no se han reproducido en esta validación de 1.2.0.
 
 ## Histórico 1.1.0: representaciones estructuradas
 
@@ -48,9 +50,12 @@ Las 44 operaciones incluyen tres consultas de workspace. La biblioteca conserva 
 ```mermaid
 flowchart TD
   C[Consumidor C23] --> N[vMAR.NumAlg: núcleo C23]
-  R[R / RStudio / Shiny] --> F[FFI v1.0.0]
+  R[R / RStudio / Shiny] --> F[FFI histórica v1]
   P[Python / Jupyter / Colab] --> F
+  R --> AD[Extensión FFI NA-AD-01]
+  P --> AD
   F --> N
+  AD --> N
   N --> A[Acumulación diádica exacta]
   N --> B[División de magnitudes exactas]
   N --> S[Mantisa y exponente separados]
@@ -137,14 +142,15 @@ print(na.lstsq(F, [2, 4]))  # aproximadamente [[1], [1], [2]]
 print(na.basis(F, space="right_null"))
 ```
 
-No es necesario NumPy para utilizar la API. Las matrices se representan como listas de filas, las permutaciones comienzan en cero y las funciones de resolución devuelven matrices incluso para un RHS vectorial. El cuaderno [NumAlg 1.0.0 en Colab](examples/NumAlg_1_0_0_Colab.ipynb) es histórico y requiere el ZIP original 1.0.0; para esta extensión usar `examples/python/estructuras.py`.
+No es necesario NumPy para utilizar la API. Las matrices se representan como listas de filas, las permutaciones comienzan en cero y las funciones de resolución devuelven matrices incluso para un RHS vectorial. El cuaderno [NumAlg 1.0.0 en Colab](examples/NumAlg_1_0_0_Colab.ipynb) es histórico y requiere el ZIP original 1.0.0; para 1.2.0 usar [el cuaderno actualizado](examples/NumAlg_1_2_0_Colab.ipynb) (no ejecutado en Colab), `examples/python/diferencial.py` y `examples/python/estructuras.py`.
 
 ### R y RStudio (R >= 4.2)
 
 El paquete R fuente `bindings/R` consume la biblioteca C23 instalada. Para la instalación básica, desde la raíz, con `VMAR_NUMALG_LIBRARY_PATH` configurada al archivo de `stage` anterior:
 
 ```sh
-R CMD INSTALL bindings/R
+R CMD INSTALL distribution/R/vmar.numalg_1.2.0.tar.gz
+# Alternativa desde fuentes: R CMD INSTALL bindings/R
 ```
 
 En RStudio (ajustar el directorio de trabajo a la raíz de esta distribución):
@@ -205,7 +211,7 @@ El dominio `split` completa los tres contextos. Para probarlos después de insta
 
 [Guía completa, ejemplos de las 44 funciones y convenciones de factores](docs/API.md).
 
-## Resultados científicos y rendimiento
+## Resultados científicos y rendimiento históricos — 1.0.0
 
 Los tiempos son medianas de mediciones Linux x86_64 pareadas entre D-HF2 y la optimización incorporada, con 5 calentamientos y 20 repeticiones por escenario. No son comparaciones de superioridad frente a BLAS/LAPACK ni resultados universales.
 
@@ -263,7 +269,7 @@ Sys.setenv(VMAR_NUMALG_LIBRARY_PATH = normalizePath(lib))
 source("examples/R/todas_las_operaciones.R", encoding = "UTF-8")
 ```
 
-La carpeta histórica `evidence/publicacion/` registra la instalación limpia adicional efectuada al preparar esta entrega: 16/16 CTest, 52/52 pruebas del wheel reconstruido, 230 valores diferenciales y ejecución de los ejemplos C23 y Python (44/44 operaciones). Los registros de sanitizadores y mantisa binary64 se conservan de MP-F2-Final, pues los archivos del motor y sus envolturas no cambiaron durante el empaquetado.
+La carpeta histórica `evidence/publicacion/` registra la instalación limpia adicional efectuada al preparar la entrega 1.0.0: 16/16 CTest, 52/52 pruebas del wheel reconstruido, 230 valores diferenciales y ejecución de los ejemplos C23 y Python (44/44 operaciones). Los registros de sanitizadores y mantisa binary64 se conservan de MP-F2-Final, pues los archivos del motor y sus envolturas no cambiaron durante el empaquetado.
 
 Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256 espectral y coste sistemático de FFI son investigación de versiones posteriores, no promesas de rendimiento de 1.0.0. Véase [reproducción de optimizaciones](docs/RESULTADOS_1_0_0.md).
 
@@ -272,7 +278,7 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 - [Contrato A](docs/CONTRATOS_A.md), [contrato B](docs/CONTRATOS_B.md), [contrato C](docs/CONTRATOS_C.md), [FFI v1](docs/FFI_V1.md) y [catálogo de transporte](docs/FFI_OPERATIONS.csv).
 - API nativa con workspace explícito; FFI con asignación temporal administrada y cota de 256 MiB de buffers contabilizados (no memoria total del proceso). Sin sustitución silenciosa por solvers externos.
 - Factores vinculados a la matriz y política que los originaron; no se autentican automáticamente. Los campos diagnósticos no disponibles se distinguen mediante máscaras. No interpretar un campo cero como medición si su bit no está disponible.
-- Rango operacional dependiente del umbral explícito; la pseudoinversa corresponde al modelo retenido. SVD económica, autovalores reales simétricos; no incluye Schur general ni espectros complejos. Tikhonov exige lambda positiva.
+- Rango operacional dependiente del umbral explícito; la pseudoinversa corresponde al modelo retenido. SVD económica y autovalores reales simétricos; el contexto complejo admite valores propios hermíticos por realificación. No incluye Schur general ni espectros no hermíticos generales. Tikhonov exige lambda positiva.
 - Sin promesa de identidad bit a bit de todos los factores entre arquitecturas. Los contratos exactos se aplican donde están definidos, y los estables se contrastan mediante invariantes y tolerancias.
 
 ## Organización de la distribución
@@ -281,7 +287,7 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 |---|---|
 | `src/`, `include/` | Motor C23 y contratos públicos |
 | `bindings/python/`, `distribution/python/` | Consumidor Python fuente y wheel 1.2.0 |
-| `bindings/R/` | Paquete R fuente 1.2.0 con roxygen y testthat |
+| `bindings/R/`, `distribution/R/` | Paquete R fuente y tarball 1.2.0 validado en macOS |
 | `examples/` | Consumidores C23, ejemplos de todas las operaciones R/Python y Colab |
 | `experiments/` | Composiciones científicas y fuentes fijadas |
 | `tests/`, `reference/` | Pruebas y oráculos independientes |
@@ -295,4 +301,4 @@ MP-F2-Final entregó 1.0.0 y NA-CX-01 la versión 1.1.0, ambas publicadas. NA-AD
 
 **Referencia sugerida:** More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical, Structured and Differential Algebras (versión 1.2.0)* [Software]. Filosofía DSNeuralRNAS, Universidad Nacional de Piura. Véase [CITATION.cff](CITATION.cff). Sin DOI asignado en esta distribución.
 
-Licencia [MIT](LICENSE); las fuentes fijadas de los experimentos mantienen sus licencias originales. Para publicar esta carpeta en GitHub, consultar [PUBLICACION.md](docs/PUBLICACION.md). La biblioteca y sus consumidores se distribuyen aquí como código fuente y wheel. La versión 1.1.0 está publicada en GitHub; esta distribución 1.2.0 se entrega para que el autor actualice el mismo repositorio. No se declara publicación en CRAN ni PyPI.
+Licencia [MIT](LICENSE); las fuentes fijadas de los experimentos mantienen sus licencias originales. Para publicar esta carpeta en GitHub, consultar [PUBLICACION.md](docs/PUBLICACION.md). La versión 1.2.0 está publicada en la rama `main` del mismo repositorio; se distribuyen código fuente, wheel Python y tarball R. El commit de publicación fue `695af3e311f42e9b931d9541d01bc447bd61f5cf`. La publicación de código no equivale a una GitHub Release etiquetada. No se declara publicación en CRAN ni PyPI.

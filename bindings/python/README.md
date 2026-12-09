@@ -23,3 +23,7 @@ uses the new native kernels; `gemm_blocks` and `solve_blocks` explicitly retain
 legacy comparison routes. Structured calls of 1.2.0 require a matching native
 extension; old FFI v1 operations still use the original ABI. No reverse-mode AD,
 GPU, or general differentiation of arbitrary Python code is included.
+
+## Validation of 1.2.0
+
+Linux and author-reported macOS runs passed 68/68 installed Python tests and 528/528 new independent contrasts. The historic FFI check matched 230 values bitwise; five scientific composition examples matched 79 values. See [1.2.0 evidence](../../docs/RESULTADOS_1_2_0.md). The published wheel is not rebuilt by this documentation-only update.

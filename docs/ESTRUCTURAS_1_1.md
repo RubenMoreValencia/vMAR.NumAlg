@@ -1,5 +1,7 @@
 # NumAlg 1.1.0 — Álgebra estructurada (NA-CX-01)
 
+**Documento histórico:** para 1.2.0, las rutas nativas, división escalar, múltiples tangentes y resolución dual reutilizando LU se describen en [DIFERENCIAL_1_2.md](DIFERENCIAL_1_2.md). Las afirmaciones sobre ausencia de nuevos símbolos y rutas por bloques corresponden a 1.1.0.
+
 Extensión compatible por composición sobre vMAR.NumAlg 1.0.0, commit publicado `4a700a68fadabcb2c2175aadd4485bcece4d7918`. No se modifica el núcleo C23 ni la FFI v1.0.0. Distribución Python/R/CMake 1.1.0; los archivos del motor y la FFI conservan el contenido de 1.0.0. La publicación remota de 1.1.0 corresponde al autor.
 
 ## Contrato

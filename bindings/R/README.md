@@ -1,14 +1,26 @@
-# vmar.numalg 1.1.0
+# vmar.numalg 1.2.0
 
-Paquete consumidor R del motor C23 instalado. Configure `VMAR_NUMALG_LIBRARY_PATH` con la ruta absoluta de la biblioteca compartida; `na_abrir()` valida FFI v1.0.0. No duplica algoritmos ni requiere compilación propia del paquete. R >= 4.2. Los factores y diagnósticos son listas; las matrices R se empaquetan por filas y las permutaciones de alto nivel usan base uno. No descargar el DLL mientras existan objetos de motor.
+Paquete consumidor R del motor C23 instalado. R >= 4.2. Configure `VMAR_NUMALG_LIBRARY_PATH` con la ruta absoluta de la biblioteca compartida. `na_abrir()` valida FFI v1.0.0; las operaciones NA-AD-01 requieren además la extensión nativa de 1.2.0. No duplica algoritmos ni necesita compilar código propio del paquete. Los factores y diagnósticos son listas; matrices empaquetadas por filas y permutaciones de alto nivel base uno. No descargar la biblioteca compartida mientras existan objetos de motor.
+
+Desde la raíz del repositorio, después de instalar el motor y configurar su ruta:
+
+```sh
+R CMD INSTALL distribution/R/vmar.numalg_1.2.0.tar.gz
+# Alternativa desde fuentes:
+R CMD INSTALL bindings/R
+```
 
 ```r
 library(vmar.numalg)
 motor <- na_abrir()
 na_dot(motor, c(1e16, 1, -1e16), rep(1, 3))
 na_solve(motor, matrix(c(4, 1, 1, 3), 2, byrow = TRUE), c(7, -1))
+ad <- na_diferencial(motor)
+ad$unary("sin", c(.5, 1), diag(2))
+ad$qr(matrix(c(1,10,2,3,3,4), 3, byrow=TRUE), diagnostics=TRUE)
+ctx <- na_estructurada(motor, "dual")
 ```
 
-Instalar el motor C23 primero. Para regenerar formalmente NAMESPACE y Rd, construir, instalar y validar, ejecutar `scripts/validar_D.sh` y luego `scripts/validar_R.sh` desde la raíz del proyecto. Ver README principal. Los Rd incluidos son candidatos derivados de las etiquetas roxygen. D-HF2 superó `R CMD check: Status: OK`, 52 solicitudes/230 valores diferenciales y 5 composiciones/79 valores; no se ha ejecutado R CMD check de la versión optimizada 1.0.0 en Linux por falta de Rscript. Los parches documentales y Unicode están incorporados. Autor: Rubén Alexander More Valencia. Licencia MIT.
+NA-CX-01: complejos, duales y escindidos. NA-AD-01: primitivas diferenciales nativas, múltiples tangentes, productos estructurados directos, solve dual con LU reutilizada, QR sin pivoteo y consulta de recursos. Consultar [README principal](../../README.md), [contrato diferencial](../../docs/DIFERENCIAL_1_2.md) y [ejemplos R](../../examples/R/diferencial.R).
 
-NA-CX-01: adaptador estructurado sobre el motor nativo 1.0.0 inalterado. Véase docs/ESTRUCTURAS_1_1.md de la raíz. La candidatura NA-CX-01 superó R CMD check en macOS según el registro del investigador; la nueva versión de metadatos 1.1.0 no se ha ejecutado en R aquí.
+Para regenerar formalmente NAMESPACE y Rd, instalar y validar, ejecutar `scripts/validar_D.sh` y `scripts/validar_R.sh` desde la raíz. El 08/12/2026 el investigador reprodujo en macOS `R CMD check: Status: OK`, 52 solicitudes/230 valores R–FFI bit a bit y cinco composiciones/79 valores. El tarball publicado es el resultado de esa ejecución; su README interno conserva el texto de la preparación original. Esta actualización documental no reconstruye el tarball ni modifica el motor. Colab no ejecutado. Autor: Rubén Alexander More Valencia. Licencia MIT.

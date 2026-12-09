@@ -152,4 +152,17 @@ Las 44 operaciones anteriores y FFI v1 permanecen intactas. Python: `ctx=na.stru
 | `rank`, `pinv`, `lstsq`, `tikhonov` | Composición con SVD real, condicionada a convergencia | Complejo |
 | `eigh_values` | Valores propios hermíticos por parejas | Complejo |
 
-Ejemplos: [Python](../examples/python/estructuras.py), [R](../examples/R/estructuras.R), [C23 directo](../examples/structured.c). El ejemplo C23 utiliza bloques explícitos; no existen nuevos símbolos C.
+Ejemplos: [Python](../examples/python/estructuras.py), [R](../examples/R/estructuras.R), [C23 directo](../examples/structured.c). El ejemplo C23 histórico utiliza bloques explícitos; en 1.1.0 no se añadieron símbolos C. En 1.2.0 existen cinco símbolos adicionales y diez identificadores NA-AD-01; véase [contrato diferencial](DIFERENCIAL_1_2.md).
+
+## Acceso a la extensión 1.2.0
+
+| Operación NA-AD-01 | Python | R |
+|---|---|---|
+| Funciones elementales unarias | `ad.unary(...)` | `ad$unary(...)` |
+| Funciones binarias | `ad.binary(...)` | `ad$binary(...)` |
+| GEMM con tangentes | `ad.gemm(...)` | `ad$gemm(...)` |
+| Resolución dual con LU reutilizada | `ad.solve(...)` | `ad$solve(...)` |
+| QR sin pivoteo | `ad.qr(..., diagnostics=True)` | `ad$qr(..., diagnostics=TRUE)` |
+| Consulta anticipada de recursos | `ad.layout(...)` | `ad$layout(...)` |
+
+Crear `ad=na.differential()` en Python o `ad <- na_diferencial(motor)` en R. Consultar el contrato normativo [DIFERENCIAL_1_2.md](DIFERENCIAL_1_2.md) para formas, identificadores, dominios y errores. Los métodos de contexto estructurado incorporan las rutas nuevas en 1.2.0, sin fallback automático.

@@ -2,7 +2,7 @@
 
 - MF01–MF06: direct native structured GEMM/add/sub/conjugate/scalar division, dual elemental rules, grouped tangents, differentiated LU solve, unpivoted QR, resource query.
 - 47 original symbols retained, 5 new symbols; FFI v1 unchanged. Native math reuses the exact accumulator and Householder/LU implementations. Explicit block paths retained for comparisons.
-- Linux 17/17 Release and ASan/UBSan, 68 Python tests, 528 independent new contrasts, 1084 spectral contrasts; historical FFI and Hilbert CSV unchanged. Structured 302/304 (known exceptions retained). R/macOS reproduction pending.
+- Linux 17/17 Release and ASan/UBSan, 68 Python tests, 528 independent new contrasts, 1084 spectral contrasts; historical FFI and Hilbert CSV unchanged. Structured 302/304 (known exceptions retained). macOS and R reproduction subsequently passed on 8 December 2026 (author-provided logs): 17/17 Release and sanitizer suites, 68/68 Python tests, 528/528 new contrasts, R CMD check Status: OK; 230 R–FFI and 79 composition values matched bitwise. macOS solve n=128/p=4: 3.89×. Colab remains unexecuted.
 - Installed comparison: up to 3.50× solve speedup in tested n=128/p=4 case; n=8 slower. 73.18% lower accounted FFI buffers in the n=128 solve, same 256 MiB ceiling. No general AD tape, reverse-mode, GPU or stiff solver.
 
 # 1.1.0 — NA-CX-01

@@ -2,7 +2,7 @@
 
 **Version 1.2.0 | C23 · R · Python**
 
-**NA-AD-01:** native structured algebra without expanded blocks, first-order dual elementary functions, grouped tangent directions, LU reuse for differentiated solves, unpivoted economy QR, explicit resource queries. The original 44 operations and FFI v1 are preserved; the additive extension provides ten request identifiers through five additional exported symbols. Linux: 17/17 Release and sanitizer suites, 68 Python tests, 528 new independent checks, 1084 historical spectral contrasts. At n=128 with four RHS, observed 3.50× speedup in a differentiated solve and 73.18% lower accounted FFI buffers; a small n=8 case was slower. 256 MiB limit remains. The previously known two non-convergent requests remain explicit. R/macOS 1.2.0 and Colab execution are pending. No general reverse-mode AD, GPU or stiff integrator included. [Contract](docs/DIFERENCIAL_1_2.md) · [Evidence](docs/RESULTADOS_1_2_0.md).
+**NA-AD-01:** native structured algebra without expanded blocks, first-order dual elementary functions, grouped tangent directions, LU reuse for differentiated solves, unpivoted economy QR, explicit resource queries. The original 44 operations and FFI v1 are preserved; the additive extension provides ten request identifiers through five additional exported symbols. Linux: 17/17 Release and sanitizer suites, 68 Python tests, 528 new independent checks, 1084 historical spectral contrasts. At n=128 with four RHS, observed 3.50× speedup in a differentiated solve and 73.18% lower accounted FFI buffers; a small n=8 case was slower. 256 MiB limit remains. The previously known two non-convergent requests remain explicit. macOS reproduction (author-provided logs, 8 December 2026): 17/17 Release and sanitizer suites, 68/68 Python tests, 528/528 new checks, 1084/1084 historical spectral contrasts, 52 public symbols and R CMD check Status: OK; 230 R–FFI values and 79 composition values matched bitwise. The n=128, p=4 differentiated solve improved from 77.792 to 19.981 ms (3.89×), with the same 73.18% accounted-buffer reduction. Colab remains unexecuted. No general reverse-mode AD, GPU or stiff integrator included. [Contract](docs/DIFERENCIAL_1_2.md) · [Evidence](docs/RESULTADOS_1_2_0.md).
 
 ```python
 from vmar_numalg import NumAlg
@@ -53,7 +53,7 @@ F = na.svd([[1, 1, 0], [0, 0, 2]])
 print(na.lstsq(F, [2, 4]))  # minimum-norm solution, approximately (1, 1, 2)
 ```
 
-R (>=4.2): use `R CMD INSTALL bindings/R` with the library path configured, then:
+R (>=4.2): use `R CMD INSTALL distribution/R/vmar.numalg_1.2.0.tar.gz` (or `R CMD INSTALL bindings/R` from source) with the library path configured, then:
 
 ```r
 library(vmar.numalg)
@@ -78,7 +78,7 @@ Native operations use explicit capacities and workspace. The FFI manages tempora
 
 ## Citation and evolution
 
-More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical, Structured and Differential Algebras (version 1.2.0)* [Software]. DSNeuralRNAS philosophy, Universidad Nacional de Piura. See `CITATION.cff`. MIT license; pinned source licenses remain in the composition experiments. Future improvements are released by version, not by reopening completed development stages. Version 1.1.0 is published on GitHub. This 1.2.0 distribution is prepared for the author to update the existing repository after local reproduction; no new remote release or CRAN/PyPI publication is asserted.
+More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical, Structured and Differential Algebras (version 1.2.0)* [Software]. DSNeuralRNAS philosophy, Universidad Nacional de Piura. See `CITATION.cff`. MIT license; pinned source licenses remain in the composition experiments. Future improvements are released by version, not by reopening completed development stages. Version 1.2.0 is published on the existing GitHub repository main branch (publication commit `695af3e311f42e9b931d9541d01bc447bd61f5cf`). Source, Python wheel and validated R source tarball are available there. No GitHub Release, CRAN or PyPI publication is asserted.
 
 ## Structured algebra quickstart (1.1.0)
 

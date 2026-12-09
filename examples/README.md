@@ -20,7 +20,7 @@ Rscript examples/R/todas_las_operaciones.R
 
 En RStudio se puede usar `source("examples/R/todas_las_operaciones.R", encoding="UTF-8")` una vez instalada la biblioteca y configurada su ruta. Si se instaló el paquete R mediante `scripts/validar_R.sh`, agregar `build-evidence/R-library` a `.libPaths()` y localizar la biblioteca en `build-evidence/install` (ver README).
 
-Los scripts exponen propiedades y resultados de ejemplo, pero no sustituyen las suites de aceptación ni las referencias científicas. El cuaderno se entrega preparado para Colab; no ha sido ejecutado en dicho servicio. La ejecución nueva del ejemplo R permanece pendiente de un entorno con Rscript.
+Los scripts exponen propiedades y resultados de ejemplo, pero no sustituyen las suites de aceptación ni las referencias científicas. El cuaderno se entrega preparado para Colab; no ha sido ejecutado en dicho servicio. La ejecución de las pruebas del paquete R 1.2.0 en macOS consta como aprobada; no se afirma una ejecución individual adicional de cada ejemplo R.
 
 ## NA-CX-01
 
