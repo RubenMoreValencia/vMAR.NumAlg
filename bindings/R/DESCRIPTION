@@ -1,7 +1,7 @@
 Package: vmar.numalg
 Type: Package
 Title: R Consumer of the Native vMAR.NumAlg C23 Engine
-Version: 1.2.0
+Version: 1.3.0
 Authors@R: person("Rubén Alexander", "More Valencia", role = c("aut", "cre"), email = "rmorev@unp.edu.pe")
 Description: Calls the independently installed vMAR.NumAlg shared library through
     its versioned flat-buffer foreign function interface. Provides shape-aware

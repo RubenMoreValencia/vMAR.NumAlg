@@ -17,8 +17,10 @@ int main(void){double work[4096],l[]={2,0,0,3,1,0,1,-1,4},b[]={4,7,9},bt[]={9,-1
  GO(vmar_nab_tri_solve(M(l,3,3),VMAR_NA_LOWER,0,VMAR_NA_TRANS,M(bt,3,1),MO(o,3,1),W));row("B02",o,3);
  GO(vmar_nab_lu(M(a,2,2),MO(f,2,2),PO(p,2),W));GO(vmar_nab_lu_solve(M(f,2,2),P(p,2),M(rhs,2,1),MO(o,2,1),W));row("B03",o,2);GO(vmar_nab_lu_solve(M(f,2,2),P(p,2),M(a,2,2),MO(o,2,2),W));row("B04",o,4);GO(vmar_nab_lu_logdet(M(f,2,2),P(p,2),&det,W));double dv[]={det.sign,det.logabs};
  double design[]={1,0,1,1,1,2},y[]={1,2,2};GO(vmar_nab_qrcp(M(design,3,2),MO(f,3,2),VO(tau,2),PO(p,2),W));GO(vmar_nab_qr_form_q(M(f,3,2),V(tau,2),MO(q,3,2),W));
- for(size_t i=0;i<3;i++)for(size_t j=0;j<2;j++){double s=0;for(size_t k=0;k<=j;k++)s+=q[i*2+k]*f[k*2+j];o[i*2+p[j]]=s;}row("B05",o,6);
- for(size_t i=0;i<2;i++)for(size_t j=0;j<2;j++){o[i*2+j]=0;for(size_t k=0;k<3;k++)o[i*2+j]+=q[k*2+i]*q[k*2+j];}row("B06",o,4);
+ for(size_t i=0;i<3;i++)for(size_t j=0;j<2;j++){double s=0;for(size_t k=0;k<=j;k++)s+=q[i*2+k]*f[k*2+j];o[i*2+p[j]]=s;}
+ row("B05",o,6);
+ for(size_t i=0;i<2;i++)for(size_t j=0;j<2;j++){o[i*2+j]=0;for(size_t k=0;k<3;k++)o[i*2+j]+=q[k*2+i]*q[k*2+j];}
+ row("B06",o,4);
  GO(vmar_nab_lstsq(M(f,3,2),V(tau,2),P(p,2),RP,M(y,3,1),MO(o,2,1),W));row("B07",o,2);for(size_t i=0;i<3;i++)t[i]=y[i]-o[0]-i*o[1];double station[]={t[0]+t[1]+t[2],t[1]+2*t[2]};row("B08",station,2);
  double c[]={4,2,2,3};GO(vmar_nab_cholesky(M(c,2,2),MO(f,2,2),W));for(size_t i=0;i<2;i++)for(size_t j=0;j<2;j++)o[i*2+j]=f[i*2]*f[j*2]+f[i*2+1]*f[j*2+1];row("B09",o,4);row("B10",dv,2);
  double vand[25],vr[]={0,1,0,0,0};for(size_t j=0;j<5;j++){double v=(double)j-2;vand[j]=1;for(size_t i=1;i<5;i++)vand[i*5+j]=vand[(i-1)*5+j]*v;}GO(vmar_nab_lu(M(vand,5,5),MO(t,5,5),PO(p,5),W));GO(vmar_nab_lu_solve(M(t,5,5),P(p,5),M(vr,5,1),MO(o,5,1),W));row("B11",o,5);

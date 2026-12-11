@@ -1,3 +1,13 @@
+# vMAR.NumAlg 1.3.0 — NA-H01–04
+
+Ampliación del motor C23 para sistemas dinámicos, control y estimación. Añade Schur real, exponencial matricial, Sylvester y Lyapunov continuas y discretas, CARE y DARE. Se agregan tres símbolos nativos. Los 52 símbolos de 1.2.0 permanecen disponibles. Los consumidores Python y R incluyen las ocho operaciones.
+
+La validación macOS registró 18/18 CTest Release, 18/18 ASan/UBSan, 73/73 Python, `R CMD check: Status: OK`, las ocho operaciones NA-H en R y 186 comparaciones numéricas con 12 rechazos previstos. Se verificaron también los 230 valores FFI y 79 valores de composición. Las dos no convergencias históricas de `deficient9` permanecen declaradas. Los bancos de rendimiento locales se omitieron por configuración. Véanse el [contrato e informe](NA_H/Informe_1_3.md) y el [recibo de macOS](../evidence/NA_H/acceptance_macos.md).
+
+NA-H05 permanece condicionado a la aparición de consumidores que lo requieran. La versión no incorpora una biblioteca de optimización ni un controlador. Autor: Rubén Alexander More Valencia. Licencia MIT.
+
+---
+
 # vMAR.NumAlg 1.2.0 — NA-AD-01
 
 Ampliación funcional de álgebra estructurada y diferencial. Núcleo propio C23; mismo repositorio y contratos históricos. Diez nuevos identificadores operativos mediante una extensión de cinco símbolos públicos, 52 en total. Productos complejos, duales y escindidos directos; funciones elementales y propagación de múltiples tangentes; solve dual con una sola LU; QR sin pivoteo; consultas anticipadas de recursos. No hay duplicación del motor ni fallback.

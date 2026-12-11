@@ -1,3 +1,9 @@
+# 1.3.0 — NA-H01–04 · 2026-12-11
+
+Ampliación algebraica para sistemas dinámicos, control y estimación. Ocho operaciones matriciales y tres símbolos públicos nuevos, con consumidores R y Python. Incluye Schur real, exponencial matricial, Sylvester y Lyapunov continuas y discretas, CARE y DARE. NA-H05 sigue condicionado a sus consumidores.
+
+Validación macOS: 18/18 pruebas CTest Release, 18/18 ASan/UBSan, 73/73 pruebas Python, `R CMD check: Status: OK`, ocho operaciones NA-H contrastadas en R y 186 comparaciones numéricas con 12 rechazos esperados. Se conservaron los 52 símbolos anteriores y se verificaron 55/55 símbolos. Los 230 valores del contrato FFI histórico y los 79 valores de composición coincidieron bit a bit. Los bancos de rendimiento locales se omitieron por configuración. Véase [recibo macOS](evidence/NA_H/acceptance_macos.md) y [reporte NA-H](docs/NA_H/Informe_1_3.md).
+
 # 1.2.0 — NA-AD-01
 
 - MF01–MF06: direct native structured GEMM/add/sub/conjugate/scalar division, dual elemental rules, grouped tangents, differentiated LU solve, unpivoted QR, resource query.

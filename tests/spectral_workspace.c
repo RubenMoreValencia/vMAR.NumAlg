@@ -19,7 +19,8 @@ int main(void){double real[8192];size_t ix[256];const size_t ledger[]={10,6+4+2+
     for(int op=0;op<7;op++){
         char id[64];size_t m=op==0?2:3,n=2,p=op==3||op==4||op==6?2:1,nd=0,ni=0;
         if(vmar_nac_workspace_required(m,n,p,&nd,&ni)!=VMAR_NA_OK||nd>=8192||ni>=256)return 1;
-        for(size_t i=0;i<8192;i++)real[i]=77;for(size_t i=0;i<256;i++)ix[i]=77;
+        for(size_t i=0;i<8192;i++)real[i]=77;
+        for(size_t i=0;i<256;i++)ix[i]=77;
         outputs o,old;memset(&o,0x5a,sizeof o);memcpy(&old,&o,sizeof o);
         vmar_na_work w={{real,nd},ix,ni};vmar_na_status st=invoke(op,&o,w);
         int guard=1;for(size_t i=ledger[op];i<8192;i++)if(real[i]!=77)guard=0;for(size_t i=0;i<256;i++)if(ix[i]!=77)guard=0;

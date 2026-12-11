@@ -1,8 +1,24 @@
-# Catálogo de operaciones vMAR.NumAlg 1.2.0
+# Catálogo de operaciones vMAR.NumAlg 1.3.0
 
-**Extensión NA-AD-01:** [diez identificadores, contratos de funciones elementales, tangentes, QR y memoria](DIFERENCIAL_1_2.md). El catálogo siguiente preserva las 44 operaciones históricas.
+El catálogo conserva las 44 operaciones históricas. NA-AD-01 añade diez identificadores y NA-H01–04 incorpora ocho operaciones nuevas. Cada conjunto mantiene su propio contrato.
+
+**Extensión NA-AD-01:** [contratos de funciones elementales, tangentes, QR y memoria](DIFERENCIAL_1_2.md).
 
 Las 44 operaciones matemáticas se exponen mediante la API C23 y el protocolo FFI v1. El catálogo identifica las mismas operaciones en Python y R. Las consultas de workspace forman parte del catálogo; `solve` / `na_solve` es una composición adicional de conveniencia (LU + solve), no una nueva operación FFI.
+
+## Operaciones NA-H01–04 (1.3.0)
+
+La ampliación añade Schur real, exponencial matricial, Sylvester y Lyapunov continuas y discretas, CARE y DARE. Son ocho operaciones disponibles en el consumidor Python y en `na_dinamica()` para R. La API nativa C23 y la memoria de trabajo se definen en [dynamics.h](../include/vmar_numalg/dynamics.h). Consulte el [contrato, ecuaciones, errores y evidencia](NA_H/Informe_1_3.md).
+
+| Familia | Python | R |
+|---|---|---|
+| Schur real | `schur(A)` | `na_dinamica(motor, "schur", A)` |
+| Exponencial | `expm(A)` | `na_dinamica(motor, "expm", A)` |
+| Sylvester | `sylvester(A, B, C, discrete=...)` | `sylc` / `syld` |
+| Lyapunov | `lyapunov(A, C, discrete=...)` | `lyapc` / `lyapd` |
+| Riccati | `care(A,B,Q,R)` / `dare(A,B,Q,R)` | `care` / `dare` |
+
+CARE y DARE devuelven X, K y diagnósticos bajo la convención de control `u = -Kx`. NA-H agrega tres símbolos nativos y conserva los 52 símbolos públicos de la versión 1.2.0. La validación macOS consta en [el recibo 1.3.0](../evidence/NA_H/acceptance_macos.md).
 
 **Ejemplos ejecutables completos:** [Python](../examples/python/todas_las_operaciones.py), [R](../examples/R/todas_las_operaciones.R), [C23](../examples/quickstart.c). Los valores esperados a continuación corresponden a los datos de los ejemplos. Los factores ortogonales pueden cambiar de signo sin cambiar el subespacio. Las cifras con raíces o fracciones admiten las tolerancias contractuales. Véase [FFI_OPERATIONS.csv](FFI_OPERATIONS.csv) para los identificadores y tamaños de transporte.
 
@@ -166,3 +182,21 @@ Ejemplos: [Python](../examples/python/estructuras.py), [R](../examples/R/estruct
 | Consulta anticipada de recursos | `ad.layout(...)` | `ad$layout(...)` |
 
 Crear `ad=na.differential()` en Python o `ad <- na_diferencial(motor)` en R. Consultar el contrato normativo [DIFERENCIAL_1_2.md](DIFERENCIAL_1_2.md) para formas, identificadores, dominios y errores. Los métodos de contexto estructurado incorporan las rutas nuevas en 1.2.0, sin fallback automático.
+
+
+## Acceso a las operaciones de dinámica, control y estimación 1.3.0
+
+La ampliación NA-H se consume desde Python mediante `NumAlg.schur`, `expm`, `sylvester`, `lyapunov`, `care` y `dare`. En R se utiliza `na_dinamica(motor, operacion, ...)`. La interfaz C23 está en [`dynamics.h`](../include/vmar_numalg/dynamics.h) y conserva los otros 52 símbolos públicos.
+
+| Operación | Ecuación o resultado |
+|---|---|
+| Schur real | A = QTQᵀ, con T real cuasitriangular |
+| Exponencial | exp(A) |
+| Sylvester continua | AX + XB = C |
+| Sylvester discreta | X − AXB = C |
+| Lyapunov continua | AX + XAᵀ = −C |
+| Lyapunov discreta | X − AXAᵀ = C |
+| CARE | AᵀX + XA − XBR⁻¹BᵀX + Q = 0 |
+| DARE | AᵀXA − X − AᵀXB(R+BᵀXB)⁻¹BᵀXA + Q = 0 |
+
+CARE y DARE devuelven X, K y diagnósticos para la convención u = −Kx. El motor resuelve sistemas lineales y no forma inversas explícitas. Schur y exponencial matricial reciben matrices reales. Los detalles de memoria, errores, criterios y límites se documentan en el [informe NA-H](NA_H/Informe_1_3.md). La validación macOS quedó registrada en [acceptance_macos.md](../evidence/NA_H/acceptance_macos.md).

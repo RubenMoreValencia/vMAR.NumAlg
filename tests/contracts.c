@@ -32,7 +32,8 @@ for(int i=0;i<8;i++)o[i]=77;
 T(21,vmar_na_scale_vec(0,V(((double[]){1,NAN}),2),VO(o,2),W(w,2))==VMAR_NA_ERR_NONFINITE&&all77(o,8));
 T(22,vmar_na_gemv(M(((double[]){1,0,DBL_MAX,DBL_MAX}),2,2),V(((double[]){1,1}),2),VO(o,2),W(w,2))==VMAR_NA_ERR_RANGE&&all77(o,8));
 T(23,vmar_na_add_vec(V(((double[]){1,DBL_MAX}),2),V(((double[]){1,DBL_MAX}),2),VO(o,2),W(w,2))==VMAR_NA_ERR_RANGE&&all77(o,8));
-if(fesetround(FE_UPWARD))return 2;s=77;T(24,vmar_na_norm_l1(V(x,2),&s)==VMAR_NA_ERR_ENV&&s==77);if(fesetround(FE_TONEAREST))return 2;
+if(fesetround(FE_UPWARD))return 2;
+s=77;T(24,vmar_na_norm_l1(V(x,2),&s)==VMAR_NA_ERR_ENV&&s==77);if(fesetround(FE_TONEAREST))return 2;
 #if defined(__SSE2__)
 unsigned old=_mm_getcsr();_mm_setcsr(old|0x8040u);T(25,vmar_na_norm_l1(V(x,2),&s)==VMAR_NA_ERR_ENV&&s==77);_mm_setcsr(old);
 #else

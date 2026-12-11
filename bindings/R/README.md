@@ -1,12 +1,12 @@
-# vmar.numalg 1.2.0
+# vmar.numalg 1.3.0
 
-Paquete consumidor R del motor C23 instalado. R >= 4.2. Configure `VMAR_NUMALG_LIBRARY_PATH` con la ruta absoluta de la biblioteca compartida. `na_abrir()` valida FFI v1.0.0; las operaciones NA-AD-01 requieren además la extensión nativa de 1.2.0. No duplica algoritmos ni necesita compilar código propio del paquete. Los factores y diagnósticos son listas; matrices empaquetadas por filas y permutaciones de alto nivel base uno. No descargar la biblioteca compartida mientras existan objetos de motor.
+La versión 1.3.0 incorpora na_dinamica para schur, expm, sylc, syld, lyapc, lyapd, care y dare. Las ocho operaciones pasaron el contraste en R y el paquete obtuvo R CMD check Status: OK. Véase reference/H/contraste.R y evidence/NA_H/acceptance_macos.md.
+
+Paquete consumidor R del motor C23 instalado. R >= 4.2. Configure `VMAR_NUMALG_LIBRARY_PATH` con la ruta absoluta de la biblioteca compartida. `na_abrir()` valida FFI v1.0.0; las operaciones NA-AD-01 y NA-H requieren el motor nativo 1.3.0. No duplica algoritmos ni necesita compilar código propio del paquete. Los factores y diagnósticos son listas; matrices empaquetadas por filas y permutaciones de alto nivel base uno. No descargar la biblioteca compartida mientras existan objetos de motor.
 
 Desde la raíz del repositorio, después de instalar el motor y configurar su ruta:
 
 ```sh
-R CMD INSTALL distribution/R/vmar.numalg_1.2.0.tar.gz
-# Alternativa desde fuentes:
 R CMD INSTALL bindings/R
 ```
 

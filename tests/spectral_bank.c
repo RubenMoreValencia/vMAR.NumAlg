@@ -19,7 +19,8 @@ int main(void){double a[DIMMAX*DIMMAX],q[DIMMAX*DIMMAX],r[DIMMAX*DIMMAX],u[DIMMA
         for(size_t i=0;i<m;i++)for(size_t j=0;j<n;j++){double z=0;for(size_t h=0;h<k;h++)z+=q[i*m+h]*expected[h]*r[j*n+h];a[i*n+j]=z;}
         vmar_na_status st=vmar_nac_svd(M(a,m,n),CFG,MO(u,m,k),VO(s,k),MO(v,k,n),&quality,CW);
         snprintf(id,sizeof id,"SB%zux%zu-%zu-status",m,n,mode);TEST(id,st==VMAR_NA_OK);if(st!=VMAR_NA_OK)return finish();
-        for(size_t j=0;j<k;j++)err[j]=s[j]-expected[j];snprintf(id,sizeof id,"SB%zux%zu-%zu-spectrum",m,n,mode);TEST(id,norm(err,k)<=tol*fmax(norm(expected,k),1));
+        for(size_t j=0;j<k;j++)err[j]=s[j]-expected[j];
+        snprintf(id,sizeof id,"SB%zux%zu-%zu-spectrum",m,n,mode);TEST(id,norm(err,k)<=tol*fmax(norm(expected,k),1));
         double rec=0,rl=0,rr=0,scale=fmax(norm(a,m*n),1);for(size_t i=0;i<m;i++)for(size_t j=0;j<n;j++){double z=-a[i*n+j];for(size_t h=0;h<k;h++)z+=u[i*k+h]*s[h]*v[h*n+j];rec+=z*z;}
         for(size_t i=0;i<m;i++)for(size_t h=0;h<k;h++){double z=-u[i*k+h]*s[h];for(size_t j=0;j<n;j++)z+=a[i*n+j]*v[h*n+j];rl+=z*z;}
         for(size_t j=0;j<n;j++)for(size_t h=0;h<k;h++){double z=-v[h*n+j]*s[h];for(size_t i=0;i<m;i++)z+=a[i*n+j]*u[i*k+h];rr+=z*z;}

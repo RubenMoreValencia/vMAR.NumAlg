@@ -51,3 +51,4 @@ export(na_workspace_required)
 export(na_estructurada)
 
 export(na_diferencial)
+export(na_dinamica)

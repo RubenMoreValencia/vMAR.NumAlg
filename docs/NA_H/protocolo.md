@@ -1,0 +1,10 @@
+# NA-H01–04 · Protocolo 1.3.0-rc1 · 10/12/2026
+
+Una sola extensión del motor C23. H05 permanece condicionado. La interfaz nativa vmar_nah_run y su FFI independiente reciben bloques densos contiguos por filas, tamaños explícitos y presupuesto de iteraciones. El contrato sustituye el borrador de apertura. No cambia el ABI previo.
+
+1. Schur real mediante Hessenberg y Francis. Verificar estructura, reconstrucción y ortogonalidad, sin fijar signos. Espectro por emparejamiento en ejemplos bien condicionados.
+2. Padé 13 con umbral 5.371920351148152, escalado binario y cuadrados. Resolver con LU histórica. Verificar diagonal, Jordan, rotación y bloque de entradas.
+3. Sylvester AX+XB=C, X−AXB=C. Lyapunov AX+XAᵀ=−C, X−AXAᵀ=C. Reducción de Schur y sustitución local. Rechazar operador singular detectado, informar pivote pequeño. No certificar condición global a partir de un pivote local.
+4. LQR infinito estándar, sin término cruzado. Q simétrica semidefinida positiva, R simétrica definida positiva. Comprobar estabilizabilidad y detectabilidad en modos críticos, simetría y semidefinitud de X, residuo y margen positivo del lazo cerrado. CARE mediante transformación de Cayley y duplicación estructurada, DARE por duplicación directa. X es la salida algebraica. La decisión de aplicar realimentación pertenece a CtrlMov.
+
+Banco piloto de apertura más semilla 20261210, dimensiones 1, 2, 3, 6 y 12, referencias SciPy y casos analíticos. Límites de aceptación para ejemplos regulares en norma de Frobenius dividida por max(1,norma de referencia): 2e-10 para Schur y exponencial, 2e-9 para ecuaciones y 2e-8 para Riccati. Tolerancias escalonadas por acumulación de transformaciones, sensibilidad de los sistemas y duplicación iterativa. Exigir residuo relativo de Riccati ≤1e-9 y margen >0. No trasladar tolerancias de ejemplos regulares a problemas casi singulares. Escala exploratoria 2, 12, 32, 64, 128, 256, 512 según operador. Registrar errores, memoria reservada y tiempos. Comprobar atomicidad, no finitos, tamaños, presupuesto y regresión histórica.

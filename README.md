@@ -1,12 +1,20 @@
 # vMAR.NumAlg — Álgebra numérica científica
 
-**Versión 1.2.0 | C23 · R · Python | Filosofía DSNeuralRNAS**
+**Versión 1.3.0 · NA-H01–04 | C23 · R · Python | Filosofía DSNeuralRNAS**
 
 Autor: **Dr. Rubén Alexander More Valencia** — Universidad Nacional de Piura, Perú.
 
-[English README](README.en.md) · [Presentación científica](docs/PRESENTACION.md) · [Catálogo: 44 operaciones históricas + extensión NA-AD-01](docs/API.md) · [Ejemplos](examples/README.md) · [Resultados 1.2.0](docs/RESULTADOS_1_2_0.md) · [Licencia MIT](LICENSE)
+## vMAR.NumAlg 1.3.0 · ampliación NA-H01–04
 
-## Novedad 1.2.0 — NA-AD-01: álgebra diferencial y escalabilidad
+[Informe y contrato de la ampliación](docs/NA_H/Informe_1_3.md) · [Protocolo](docs/NA_H/protocolo.md) · [Ejemplo en C23](examples/lqr.c) · [Ejemplo en Python](examples/python/lqr.py)
+
+Schur real, exponencial matricial, Sylvester y Lyapunov continuas y discretas, CARE y DARE. Ocho operaciones y tres símbolos nativos nuevos. Se conservan las 52 firmas públicas previas. La validación C23 en macOS pasó 18/18 pruebas Release y 18/18 pruebas ASan/UBSan. Python pasó 73/73 pruebas. R CMD check terminó con Status: OK y el contraste R verificó las ocho operaciones NA-H. El registro local omitió los bancos de rendimiento configurados con NA_RUN_BENCH=0 y NA_RUN_BENCH_C=0.
+
+La validación reproducible se ejecuta desde RStudio con `source("scripts/validar_1_3.R", encoding="UTF-8")` o desde Terminal con `sh scripts/validar_1_3.sh`. Los recibos de la ejecución macOS y los contrastes NA-H se incluyen en `evidence/NA_H/`. El tarball R 1.2.0 permanece como distribución histórica. Los fuentes R 1.3.0 están en `bindings/R/` y pasaron `R CMD check`.
+
+[English README](README.en.md) · [Presentación científica](docs/PRESENTACION.md) · [Catálogo de operaciones 1.3.0](docs/API.md) · [Ejemplos](examples/README.md) · [Resultados 1.2.0](docs/RESULTADOS_1_2_0.md) · [Licencia MIT](LICENSE)
+
+## Antecedente 1.2.0 — NA-AD-01: álgebra diferencial y escalabilidad
 
 Ampliación funcional del mismo motor: productos estructurados nativos C23 sin bloques duplicados, división escalar en tres álgebras, primitivas diferenciales elementales, múltiples tangentes, resolución dual mediante una sola LU reutilizada y QR sin pivoteo. Se mantienen las 44 operaciones originales y el protocolo FFI v1; la extensión añade diez identificadores de operación mediante dos funciones nativas y tres símbolos FFI propios (52 símbolos públicos totales). [Contrato diferencial](docs/DIFERENCIAL_1_2.md) · [Resultados 1.2.0](docs/RESULTADOS_1_2_0.md).
 
@@ -27,7 +35,7 @@ print(ad$unary("sin", c(.5,1), diag(2)))
 
 **Evidencia Linux:** 17/17 Release y sanitizadores, 68 pruebas Python, 528 nuevos contrastes independientes, 1084 espectrales históricos reproducidos. En n=128 con cuatro RHS, solve dual observado 3,50× y reducción de buffers FFI de 73,18%; solve n=8 mostró regresión. El máximo consultable para solve pasa de 871 a 1740 (sin ejecutar esas dimensiones); FFI conserva 256 MiB. Banco NA-CX-01: 302/304 con las dos no convergencias conocidas.  No se incluye AD inversa general, GPU ni un integrador stiff general. Ejemplos: [C23](examples/differential.c), [Python](examples/python/diferencial.py), [R](examples/R/diferencial.R), [Colab](examples/NumAlg_1_2_0_Colab.ipynb).
 
-**Reproducción macOS (08/12/2026, registros aportados por el investigador):** CTest Release y ASan/UBSan 17/17, 52 símbolos públicos, Python 68/68, NA12-E01–E06 528/528, espectral histórico 1.084/1.084, banco estructurado 302/304 (excepciones conocidas), `R CMD check: Status: OK`, 52 solicitudes/230 valores R–FFI bit a bit y cinco composiciones/79 valores. En solve dual n=128, p=4: 77,792 → 19,981 ms (3,89×); reducción de buffers contabilizados 73,18%. Colab, perfil mantisa64 y benchmarks históricos A/B/C no se han reproducido en esta validación de 1.2.0.
+**Validación de vMAR.NumAlg 1.3.0 en macOS (10/12/2026):** CTest Release 18/18 y ASan/UBSan 18/18; 55 símbolos; 73/73 pruebas Python; 198 controles NA-H (186 contrastes y 12 rechazos esperados); `R CMD check: Status: OK`; contraste R de las ocho operaciones; 230 valores FFI y 79 valores de composición coincidentes bit a bit. También se reprodujeron los 528 contrastes NA-AD-01, 1.084 comparaciones espectrales y los 302/304 casos aplicables del banco estructurado. Las dos no convergencias conocidas se conservan. Los bancos de rendimiento configurados en esta ejecución se omitieron. Véase [recibo macOS](evidence/NA_H/acceptance_macos.md).
 
 ## Histórico 1.1.0: representaciones estructuradas
 
@@ -125,7 +133,7 @@ El wheel es un consumidor portable Python, **no contiene** el motor binario. Ins
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install --no-deps distribution/python/vmar_numalg-1.2.0-py3-none-any.whl
+python -m pip install --no-deps distribution/python/vmar_numalg-1.3.0-py3-none-any.whl
 # Linux: libvmar_numalg.so; macOS: libvmar_numalg.dylib
 export VMAR_NUMALG_LIBRARY_PATH="$(find "$PWD/stage" -type f \( -name libvmar_numalg.so -o -name libvmar_numalg.dylib \) | head -n 1)"
 python examples/python/todas_las_operaciones.py
@@ -149,8 +157,7 @@ No es necesario NumPy para utilizar la API. Las matrices se representan como lis
 El paquete R fuente `bindings/R` consume la biblioteca C23 instalada. Para la instalación básica, desde la raíz, con `VMAR_NUMALG_LIBRARY_PATH` configurada al archivo de `stage` anterior:
 
 ```sh
-R CMD INSTALL distribution/R/vmar.numalg_1.2.0.tar.gz
-# Alternativa desde fuentes: R CMD INSTALL bindings/R
+R CMD INSTALL bindings/R
 ```
 
 En RStudio (ajustar el directorio de trabajo a la raíz de esta distribución):
@@ -255,7 +262,7 @@ NA_COMPARE_SPECTRAL=1 CC=clang sh scripts/validar_mantisa64.sh
 sh scripts/validar_R.sh
 ```
 
-En una máquina sin las dependencias de referencia, se pueden omitir los indicadores externos, pero los controles omitidos no se contabilizan como aprobados. Instalar roxygen2 y testthat con `install.packages(c("roxygen2", "testthat"))` si faltan. El script R reconstruye formalmente la documentación en una copia temporal, instala en `build-evidence/R-library`, ejecuta `R CMD check` y genera el tarball `build-evidence/vmar.numalg_1.2.0.tar.gz` solo al superar la comprobación. Los `.Rd` incluidos son candidatos y se regeneran desde las etiquetas roxygen, no son la prueba de una nueva ejecución de roxygen2 de la distribución 1.2.0 en Linux.
+En una máquina sin las dependencias de referencia, se pueden omitir los indicadores externos, pero los controles omitidos no se contabilizan como aprobados. Instalar roxygen2 y testthat con `install.packages(c("roxygen2", "testthat"))` si faltan. El script R reconstruye formalmente la documentación en una copia temporal, instala en `build-evidence/R-library`, ejecuta `R CMD check` y genera el tarball `build-evidence/vmar.numalg_1.3.0.tar.gz` solo al superar la comprobación. Los `.Rd` se regeneran desde las etiquetas roxygen en una copia temporal. El registro macOS 1.3.0 confirma `R CMD check: Status: OK`.
 
 Para utilizar desde RStudio el paquete instalado por ese procedimiento (en lugar de la instalación `stage`):
 
@@ -278,7 +285,7 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 - [Contrato A](docs/CONTRATOS_A.md), [contrato B](docs/CONTRATOS_B.md), [contrato C](docs/CONTRATOS_C.md), [FFI v1](docs/FFI_V1.md) y [catálogo de transporte](docs/FFI_OPERATIONS.csv).
 - API nativa con workspace explícito; FFI con asignación temporal administrada y cota de 256 MiB de buffers contabilizados (no memoria total del proceso). Sin sustitución silenciosa por solvers externos.
 - Factores vinculados a la matriz y política que los originaron; no se autentican automáticamente. Los campos diagnósticos no disponibles se distinguen mediante máscaras. No interpretar un campo cero como medición si su bit no está disponible.
-- Rango operacional dependiente del umbral explícito; la pseudoinversa corresponde al modelo retenido. SVD económica y autovalores reales simétricos; el contexto complejo admite valores propios hermíticos por realificación. No incluye Schur general ni espectros no hermíticos generales. Tikhonov exige lambda positiva.
+- Rango operacional dependiente del umbral explícito; la pseudoinversa corresponde al modelo retenido. SVD económica y autovalores reales simétricos; el contexto complejo admite valores propios hermíticos por realificación. La versión 1.3.0 incorpora Schur real para matrices generales. No expone una salida compleja directa de Schur ni certifica precisión uniforme para espectros mal condicionados. Tikhonov exige lambda positiva.
 - Sin promesa de identidad bit a bit de todos los factores entre arquitecturas. Los contratos exactos se aplican donde están definidos, y los estables se contrastan mediante invariantes y tolerancias.
 
 ## Organización de la distribución
@@ -286,8 +293,8 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 | Ruta | Contenido |
 |---|---|
 | `src/`, `include/` | Motor C23 y contratos públicos |
-| `bindings/python/`, `distribution/python/` | Consumidor Python fuente y wheel 1.2.0 |
-| `bindings/R/`, `distribution/R/` | Paquete R fuente y tarball 1.2.0 validado en macOS |
+| `bindings/python/`, `distribution/python/` | Consumidor Python fuente y wheel 1.3.0 |
+| `bindings/R/`, `distribution/R/` | Fuentes R 1.3.0 con `R CMD check: Status: OK`; tarball 1.2.0 histórico |
 | `examples/` | Consumidores C23, ejemplos de todas las operaciones R/Python y Colab |
 | `experiments/` | Composiciones científicas y fuentes fijadas |
 | `tests/`, `reference/` | Pruebas y oráculos independientes |
@@ -297,8 +304,8 @@ Los benchmarks se pueden ejecutar separadamente. Los controles de escala 128/256
 
 ## Evolución, autoría y licencia
 
-MP-F2-Final entregó 1.0.0 y NA-CX-01 la versión 1.1.0, ambas publicadas. NA-AD-01 amplía el mismo repositorio hacia 1.2.0. MP-RG-001 conserva la consulta de fuentes oficiales antes de nuevas ampliaciones. MP-RG-002 establece que la investigación posterior se incorpore por versionado: correcciones compatibles 1.0.x, ampliaciones compatibles 1.x.0 y cambios incompatibles 2.0.0. Se preserva el protocolo FFI v1 y las firmas públicas de la versión; no se ofrece garantía de ABI binaria entre plataformas o compiladores no validados.
+MP-F2-Final entregó 1.0.0, NA-CX-01 la versión 1.1.0, NA-AD-01 la versión 1.2.0 y NA-H01–04 la versión 1.3.0 en el mismo repositorio. MP-RG-001 conserva la consulta de fuentes oficiales antes de nuevas ampliaciones. MP-RG-002 establece que la investigación posterior se incorpore por versionado: correcciones compatibles 1.0.x, ampliaciones compatibles 1.x.0 y cambios incompatibles 2.0.0. Se preserva el protocolo FFI v1 y las firmas públicas de la versión; no se ofrece garantía de ABI binaria entre plataformas o compiladores no validados.
 
-**Referencia sugerida:** More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical, Structured and Differential Algebras (versión 1.2.0)* [Software]. Filosofía DSNeuralRNAS, Universidad Nacional de Piura. Véase [CITATION.cff](CITATION.cff). Sin DOI asignado en esta distribución.
+**Referencia sugerida:** More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical Algebra for Dynamics, Control and Estimation (versión 1.3.0)* [Software]. Filosofía DSNeuralRNAS, Universidad Nacional de Piura. Véase [CITATION.cff](CITATION.cff). Sin DOI asignado en esta distribución.
 
-Licencia [MIT](LICENSE); las fuentes fijadas de los experimentos mantienen sus licencias originales. Para publicar esta carpeta en GitHub, consultar [PUBLICACION.md](docs/PUBLICACION.md). La versión 1.2.0 está publicada en la rama `main` del mismo repositorio; se distribuyen código fuente, wheel Python y tarball R. El commit de publicación fue `695af3e311f42e9b931d9541d01bc447bd61f5cf`. La publicación de código no equivale a una GitHub Release etiquetada. No se declara publicación en CRAN ni PyPI.
+Licencia [MIT](LICENSE); las fuentes fijadas de los experimentos mantienen sus licencias originales. La publicación 1.3.0 en GitHub queda registrada en el commit de la rama `main`. Consultar [PUBLICACION.md](docs/PUBLICACION.md) para los detalles de fuente y licencia. La versión 1.3.0 se publica en la rama `main`. Se distribuyen las fuentes C23, los consumidores R y Python y el wheel Python. El tarball R 1.2.0 es histórico. No se declara publicación en CRAN ni PyPI.

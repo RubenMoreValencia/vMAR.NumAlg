@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Cite this distribution with its exact version and evidence manifest."
-title: "vMAR.NumAlg: Numerical, Structured and Differential Algebras (NA-AD-01)"
+title: "vMAR.NumAlg: Numerical Algebra for Dynamics, Control and Estimation"
 authors:
   - family-names: "More Valencia"
     given-names: "Rubén Alexander"
-version: "1.2.0"
+version: "1.3.0"
 license: MIT

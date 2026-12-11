@@ -18,13 +18,13 @@ export R_LIBS="$RLIB${R_LIBS:+:$R_LIBS}"
 # The sealed NAMESPACE and Rd files are candidates, not roxygen2 output.
 # Regenerate only in the temporary source tree; retain the sealed originals.
 cp "$WORK/vmar.numalg/NAMESPACE" "$WORK/NAMESPACE.expected"
-rm -f "$WORK/vmar.numalg/NAMESPACE" "$WORK/vmar.numalg/man/na_abrir.Rd" \
+rm -f "$WORK/vmar.numalg/NAMESPACE" "$WORK/vmar.numalg/man/na_abrir.Rd" "$WORK/vmar.numalg/man/na_dinamica.Rd" \
     "$WORK/vmar.numalg/man/na_algebra.Rd" "$WORK/vmar.numalg/man/na_espectral.Rd" \
     "$WORK/vmar.numalg/man/na_estructurada.Rd" "$WORK/vmar.numalg/man/na_diferencial.Rd" "$WORK/vmar.numalg/man/na_ffi.Rd" "$WORK/vmar.numalg/man/na_lineal.Rd"
-runlog "$OUT/R_roxygen.log" Rscript --vanilla -e 'a<-commandArgs(TRUE);p<-a[1];roxygen2::roxygenise(p);exports<-function(f){d<-trimws(readLines(f));sort(d[startsWith(d,"export(")])};d<-exports(file.path(p,"NAMESPACE"));stopifnot(length(d)==51L,identical(d,exports(a[2])));cat("roxygen2: 51 exports\n")' "$WORK/vmar.numalg" "$WORK/NAMESPACE.expected"
+runlog "$OUT/R_roxygen.log" Rscript --vanilla -e 'a<-commandArgs(TRUE);p<-a[1];roxygen2::roxygenise(p);exports<-function(f){d<-trimws(readLines(f));sort(d[startsWith(d,"export(")])};d<-exports(file.path(p,"NAMESPACE"));stopifnot(length(d)==52L,identical(d,exports(a[2])));cat("roxygen2: 52 exports\n")' "$WORK/vmar.numalg" "$WORK/NAMESPACE.expected"
 # Build and check a freshly generated source package, without modifying the sealed tree.
 (cd "$WORK" && runlog "$OUT/R_build.log" R CMD build --no-build-vignettes vmar.numalg)
-TARBALL="$WORK/vmar.numalg_1.2.0.tar.gz"
+TARBALL="$WORK/vmar.numalg_1.3.0.tar.gz"
 [ -f "$TARBALL" ]
 runlog "$OUT/R_install.log" R CMD INSTALL --library="$RLIB" "$TARBALL"
 CHECK_STATUS=0
@@ -42,4 +42,6 @@ runlog "$OUT/R_ffi.log" Rscript --vanilla reference/D/contraste_D_R.R "$OUT/ffi_
 tail -n 1 "$OUT/R_ffi.log"
 runlog "$OUT/R_composition.log" Rscript --vanilla experiments/compose_D.R "$OUT/composition_C23.csv" "$OUT/composition_R.csv" "$ROOT/reference/D/hilbert_input.tsv"
 tail -n 1 "$OUT/R_composition.log"
-echo "Gate R ejecutado; conserve R_00check.log (incluye NOTES si existen). Paquete: $OUT/vmar.numalg_1.2.0.tar.gz"
+echo "Gate R ejecutado; conserve R_00check.log (incluye NOTES si existen). Paquete: $OUT/vmar.numalg_1.3.0.tar.gz"
+runlog "$OUT/R_NA_H.log" Rscript --vanilla reference/H/contraste.R
+cat "$OUT/R_NA_H.log"

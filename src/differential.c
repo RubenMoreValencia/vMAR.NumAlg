@@ -93,7 +93,8 @@ static vmar_na_status execute(const int32_t *r,const double *a,const double *b,d
     size_t m=(size_t)r[1],n=(size_t)r[2],p=r[3]>0?(size_t)r[3]:0,k=(size_t)r[5],mn=m*n,mp=m*p,np=n*p;int s=r[4];
     switch(r[0]){
     case VMAR_AD_ADD:case VMAR_AD_SUB:
-        for(size_t i=0;i<z[2];i++)CHECK(exact2(a[i],1,b[i],1,r[0]==VMAR_AD_ADD?1:-1,o+i));break;
+        for(size_t i=0;i<z[2];i++)CHECK(exact2(a[i],1,b[i],1,r[0]==VMAR_AD_ADD?1:-1,o+i));
+        break;
     case VMAR_AD_CONJ:for(size_t i=0;i<mn;i++){o[i]=a[i];o[mn+i]=-a[mn+i];}
         break;
     case VMAR_AD_DIV:CHECK(quotient(a[0],a[1],b[0],b[1],s,o,o+1));break;
@@ -140,7 +141,8 @@ vmar_na_status vmar_na_ad_run(const int32_t r[6],const double *a,size_t ac,const
     span inputs[3],o,wr,wi;CHECK(interval(r,6,sizeof *r,inputs));CHECK(interval(a,ac,sizeof(double),inputs+1));CHECK(interval(b,bc,sizeof(double),inputs+2));CHECK(interval(out,oc,sizeof(double),&o));CHECK(interval(w.real.data,w.real.capacity,sizeof(double),&wr));CHECK(interval(w.index,w.index_capacity,sizeof(size_t),&wi));
     if(overlap(o,wr)||overlap(o,wi)||overlap(wr,wi))return ALIAS;
     for(size_t i=0;i<3;i++)if(overlap(o,inputs[i])||overlap(wr,inputs[i])||overlap(wi,inputs[i]))return ALIAS;
-    for(size_t i=0;i<z[0];i++)if(!isfinite(a[i]))return NF;for(size_t i=0;i<z[1];i++)if(!isfinite(b[i]))return NF;
+    for(size_t i=0;i<z[0];i++)if(!isfinite(a[i]))return NF;
+    for(size_t i=0;i<z[1];i++)if(!isfinite(b[i]))return NF;
     CHECK(execute(r,a,b,w.real.data,w,z));memcpy(out,w.real.data,z[2]*sizeof(double));return OK;
 }
 #define LIMIT ((size_t)268435456)
@@ -151,12 +153,15 @@ static int32_t ffi_plan(const int32_t *r,size_t z[5],size_t *bytes){
 }
 void vmar_na_ad_ffi_abi(int32_t *abi){if(abi)*abi=10000;}
 void vmar_na_ad_ffi_layout(const int32_t r[6],int32_t sizes[3],double resources[3],int32_t *status){
-    if(!status)return;size_t z[5],bytes;*status=(!sizes||!resources)?ARG:ffi_plan(r,z,&bytes);if(*status)return;
+    if(!status)return;
+    size_t z[5],bytes;*status=(!sizes||!resources)?ARG:ffi_plan(r,z,&bytes);if(*status)return;
     span a,b,c;*status=interval(r,6,sizeof *r,&a);if(*status)return;*status=interval(sizes,3,sizeof *sizes,&b);if(*status)return;*status=interval(resources,3,sizeof *resources,&c);if(*status)return;if(overlap(a,b)||overlap(a,c)||overlap(b,c)){*status=ALIAS;return;}
-    for(size_t i=0;i<3;i++)sizes[i]=(int32_t)z[i];resources[0]=(double)z[3];resources[1]=(double)z[4];resources[2]=(double)bytes;
+    for(size_t i=0;i<3;i++)sizes[i]=(int32_t)z[i];
+    resources[0]=(double)z[3];resources[1]=(double)z[4];resources[2]=(double)bytes;
 }
 void vmar_na_ad_ffi_run(const int32_t r[6],const int32_t sizes[3],const double *a,const double *b,double *o,int32_t *status){
-    if(!status)return;size_t z[5],bytes;*status=ffi_plan(r,z,&bytes);if(*status)return;if(!sizes||!o||!a||(z[1]&&!b)){*status=ARG;return;}for(size_t i=0;i<3;i++)if(sizes[i]!=(int32_t)z[i]){*status=CAP;return;}
+    if(!status)return;
+    size_t z[5],bytes;*status=ffi_plan(r,z,&bytes);if(*status)return;if(!sizes||!o||!a||(z[1]&&!b)){*status=ARG;return;}for(size_t i=0;i<3;i++)if(sizes[i]!=(int32_t)z[i]){*status=CAP;return;}
     span ss,os;*status=interval(sizes,3,sizeof *sizes,&ss);if(*status)return;*status=interval(o,z[2],sizeof *o,&os);if(*status)return;if(overlap(ss,os)){*status=ALIAS;return;}
     double *work=malloc(z[3]*sizeof(double));size_t *ix=z[4]?malloc(z[4]*sizeof(size_t)):NULL;if(!work||(z[4]&&!ix)){*status=15;}else *status=vmar_na_ad_run(r,a,z[0],b,z[1],o,z[2],(vmar_na_work){{work,z[3]},ix,z[4]});free(work);free(ix);
 }

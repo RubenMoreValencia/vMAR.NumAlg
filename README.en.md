@@ -1,8 +1,10 @@
 # vMAR.NumAlg — Scientific numerical algebra
 
-**Version 1.2.0 | C23 · R · Python**
+**Version 1.3.0 | C23 · R · Python**
 
-**NA-AD-01:** native structured algebra without expanded blocks, first-order dual elementary functions, grouped tangent directions, LU reuse for differentiated solves, unpivoted economy QR, explicit resource queries. The original 44 operations and FFI v1 are preserved; the additive extension provides ten request identifiers through five additional exported symbols. Linux: 17/17 Release and sanitizer suites, 68 Python tests, 528 new independent checks, 1084 historical spectral contrasts. At n=128 with four RHS, observed 3.50× speedup in a differentiated solve and 73.18% lower accounted FFI buffers; a small n=8 case was slower. 256 MiB limit remains. The previously known two non-convergent requests remain explicit. macOS reproduction (author-provided logs, 8 December 2026): 17/17 Release and sanitizer suites, 68/68 Python tests, 528/528 new checks, 1084/1084 historical spectral contrasts, 52 public symbols and R CMD check Status: OK; 230 R–FFI values and 79 composition values matched bitwise. The n=128, p=4 differentiated solve improved from 77.792 to 19.981 ms (3.89×), with the same 73.18% accounted-buffer reduction. Colab remains unexecuted. No general reverse-mode AD, GPU or stiff integrator included. [Contract](docs/DIFERENCIAL_1_2.md) · [Evidence](docs/RESULTADOS_1_2_0.md).
+**NA-H01–04.** Real Schur, matrix exponential, continuous and discrete Sylvester and Lyapunov, stabilizing CARE and DARE. Row-major C23 API in include/vmar_numalg/dynamics.h. Use NumAlg.schur, expm, sylvester, lyapunov, care and dare or R na_dinamica. See [examples](examples/python/lqr.py) and [validation](docs/NA_H/Informe_1_3.md). Validation passed on macOS: 18/18 CTest Release, 18/18 ASan/UBSan, 73/73 Python tests, all eight R operations and R CMD check Status: OK. The NA-H oracle reported 186 numerical comparisons and 12 expected rejections. The local performance banks were skipped by configuration. See [macOS receipt](evidence/NA_H/acceptance_macos.md) and [full report](docs/NA_H/Informe_1_3.md). The R 1.2.0 tarball is historical.
+
+**Historical 1.2.0 NA-AD-01:** native structured algebra without expanded blocks, first-order dual elementary functions, grouped tangent directions, LU reuse for differentiated solves, unpivoted economy QR, explicit resource queries. The original 44 operations and FFI v1 are preserved; the additive extension provides ten request identifiers through five additional exported symbols. Linux: 17/17 Release and sanitizer suites, 68 Python tests, 528 new independent checks, 1084 historical spectral contrasts. At n=128 with four RHS, observed 3.50× speedup in a differentiated solve and 73.18% lower accounted FFI buffers; a small n=8 case was slower. 256 MiB limit remains. The previously known two non-convergent requests remain explicit. macOS reproduction (author-provided logs, 8 December 2026): 17/17 Release and sanitizer suites, 68/68 Python tests, 528/528 new checks, 1084/1084 historical spectral contrasts, 52 public symbols and R CMD check Status: OK; 230 R–FFI values and 79 composition values matched bitwise. The n=128, p=4 differentiated solve improved from 77.792 to 19.981 ms (3.89×), with the same 73.18% accounted-buffer reduction. Colab remains unexecuted. No general reverse-mode AD, GPU or stiff integrator included. [Contract](docs/DIFERENCIAL_1_2.md) · [Evidence](docs/RESULTADOS_1_2_0.md).
 
 ```python
 from vmar_numalg import NumAlg
@@ -39,7 +41,7 @@ External CMake consumers link `vmar::vmar_numalg` after `find_package(vmar_numal
 Python (>=3.10): install the pure-Python wheel into your chosen environment and point to the installed shared library. The wheel does not bundle the native engine.
 
 ```sh
-python -m pip install --no-deps distribution/python/vmar_numalg-1.2.0-py3-none-any.whl
+python -m pip install --no-deps distribution/python/vmar_numalg-1.3.0-py3-none-any.whl
 export VMAR_NUMALG_LIBRARY_PATH="$(find "$PWD/stage" -type f \( -name libvmar_numalg.so -o -name libvmar_numalg.dylib \) | head -n 1)"
 python examples/python/todas_las_operaciones.py
 ```
@@ -53,7 +55,7 @@ F = na.svd([[1, 1, 0], [0, 0, 2]])
 print(na.lstsq(F, [2, 4]))  # minimum-norm solution, approximately (1, 1, 2)
 ```
 
-R (>=4.2): use `R CMD INSTALL distribution/R/vmar.numalg_1.2.0.tar.gz` (or `R CMD INSTALL bindings/R` from source) with the library path configured, then:
+R (>=4.2): use `R CMD INSTALL bindings/R` with the library path configured, then:
 
 ```r
 library(vmar.numalg)
@@ -68,17 +70,17 @@ Use `scripts/validar_R.sh` after the native/Python validation for formal roxygen
 
 The selected optimization materializes at most five active limbs for a temporary product instead of constructing a 134-limb temporary magnitude; the permanent exact accumulator retains its full capacity. Paired Linux measurements against the validated D-HF2 baseline found speedups of 4.05× for the 16,384-element dot product, 5.09× for the L2 norm, 3.35× for GEMM 128×128, 4.47× for QRCP 64×32 and 1.54× for SVD 32×32. Not every operation improved; the full CSVs preserve slower observations as well. These are self-comparisons on the measured cases, not general superiority claims over external libraries.
 
-Linux evidence: all 16 CTest suites passed in Release, ASan/UBSan and the forced binary64-mantissa profile; 262,144 exact-accumulator transitions, 4,096 rounds, 2,521 square roots, 1,084 external spectral checks, 52 installed Python tests, 230 bitwise transport values and five scientific composition experiments (79 values) passed. See `evidence/Final_linux` for original records. The D-HF2 predecessor passed macOS and R CMD check with Status: OK. The author reproduced the unchanged optimized core on macOS with the NA-CX-01 candidate. The final release metadata has not been rechecked with R in this environment.
+Linux evidence: all 16 CTest suites passed in Release, ASan/UBSan and the forced binary64-mantissa profile; 262,144 exact-accumulator transitions, 4,096 rounds, 2,521 square roots, 1,084 external spectral checks, 52 installed Python tests, 230 bitwise transport values and five scientific composition experiments (79 values) passed. See `evidence/Final_linux` for original records. The D-HF2 predecessor passed macOS and R CMD check with Status: OK. The author reproduced the unchanged optimized core on macOS with the NA-CX-01 candidate. Version 1.3.0 adds and validates the real Schur, matrix exponential, Sylvester, Lyapunov, CARE and DARE operations. macOS validation passed 18/18 CTest Release, 18/18 ASan/UBSan, 73/73 Python tests, all eight R operations and R CMD check Status: OK. See the [NA-H report](docs/NA_H/Informe_1_3.md).
 
 ## Scientific use and contracts
 
-NumAlg can supply numerical infrastructure for differential-equation workflows, loss-Hessian analysis, inverse problems, and redundant Jacobians. The included experiments compose the engine with pinned EQUDIF and vMAR sources; they do not imply migration of all vMAR engines. Rank is policy-dependent; truncated pseudoinverses refer to the retained model. Tikhonov requires a positive parameter. General nonsymmetric eigensystems, Schur and automatic regularization selection are outside this release.
+NumAlg can supply numerical infrastructure for differential-equation workflows, loss-Hessian analysis, inverse problems, and redundant Jacobians. The included experiments compose the engine with pinned EQUDIF and vMAR sources; they do not imply migration of all vMAR engines. Rank is policy-dependent; truncated pseudoinverses refer to the retained model. Tikhonov requires a positive parameter. Version 1.3.0 adds real Schur for general matrices. It does not expose complex Schur output directly or promise uniform forward accuracy for ill-conditioned spectra.
 
 Native operations use explicit capacities and workspace. The FFI manages temporary allocation with a 256 MiB accounted-buffer ceiling (not a whole-process RSS limit). Consult `docs/FFI_V1.md`, the native contracts and `docs/API.md` for dimensions, factors, masks, errors and provenance. No silent solver fallback. Source signatures and FFI v1 are preserved; cross-compiler/platform binary ABI is not certified. Windows and physical ARM testing remain future work.
 
 ## Citation and evolution
 
-More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical, Structured and Differential Algebras (version 1.2.0)* [Software]. DSNeuralRNAS philosophy, Universidad Nacional de Piura. See `CITATION.cff`. MIT license; pinned source licenses remain in the composition experiments. Future improvements are released by version, not by reopening completed development stages. Version 1.2.0 is published on the existing GitHub repository main branch (publication commit `695af3e311f42e9b931d9541d01bc447bd61f5cf`). Source, Python wheel and validated R source tarball are available there. No GitHub Release, CRAN or PyPI publication is asserted.
+More Valencia, R. A. (2026). *vMAR.NumAlg: Numerical Algebra for Dynamics, Control and Estimation (version 1.3.0)* [Software]. DSNeuralRNAS philosophy, Universidad Nacional de Piura. See `CITATION.cff`. MIT license; pinned source licenses remain in the composition experiments. Future improvements are released by version, not by reopening completed development stages. Version 1.3.0 is published on the existing GitHub repository main branch and tagged `v1.3.0`. The repository provides C23 sources, R and Python consumers, and the Python wheel. The R 1.2.0 tarball is historical. No CRAN or PyPI publication is asserted.
 
 ## Structured algebra quickstart (1.1.0)
 

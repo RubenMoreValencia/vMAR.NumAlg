@@ -6,7 +6,7 @@ from pathlib import Path
 import operator
 from ._ops import OPERATIONS
 
-__version__ = '1.2.0'
+__version__ = '1.3.0'
 ABI_V1 = 10000
 STATUS = ('OK','ERR_ARGUMENT','ERR_DIMENSION','ERR_CAPACITY','ERR_ALIAS','ERR_WORKSPACE',
           'ERR_NONFINITE','ERR_RANGE','ERR_ENV','ERR_ZERO_PIVOT','ERR_NOT_SYMMETRIC',
@@ -65,7 +65,8 @@ def _flag(x):
     if x not in (0,1):raise ValueError('flag must be 0 or 1')
     return x
 
-class NumAlg:
+from .dynamics import Dynamics
+class NumAlg(Dynamics):
     """Open one explicitly selected installed shared library. No import-time load."""
     def __init__(self, library=None):
         path=library if library is not None else os.environ.get('VMAR_NUMALG_LIBRARY_PATH')

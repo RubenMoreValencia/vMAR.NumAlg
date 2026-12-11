@@ -14,6 +14,7 @@ for line in raw.splitlines():
     if name.startswith(('vmar_','na_')):found.add(name)
 assert len(expected)==46,expected
 ffi={"vmar_na_ffi_abi_v1","vmar_na_ffi_layout_v1","vmar_na_ffi_run_v1","vmar_na_ad_ffi_abi","vmar_na_ad_ffi_layout","vmar_na_ad_ffi_run"}
-assert found==expected|ffi,dict(extra=sorted(found-(expected|ffi)),missing=sorted((expected|ffi)-found))
-print('Símbolos NumAlg instalados: 52/52; A=20, B=15, C=9; FFI v1=3; NA-AD-01=5; núcleos privados no exportados')
+extra={"vmar_nah_layout","vmar_nah_run","vmar_nah_ffi_v1"}
+assert found==expected|ffi|extra,dict(extra=sorted(found-(expected|ffi|extra)),missing=sorted((expected|ffi|extra)-found))
+print('Símbolos NumAlg instalados: 55/55; NA-H=3; A=20, B=15, C=9; FFI v1=3; NA-AD-01=5; núcleos privados no exportados')
 for s in sorted(found):print(s)

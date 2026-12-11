@@ -1,0 +1,158 @@
+gcc (Debian 14.2.0-19) 14.2.0
+Símbolos NumAlg instalados: 55/55; NA-H=3; A=20, B=15, C=9; FFI v1=3; NA-AD-01=5; núcleos privados no exportados
+vmar_na_ad_ffi_abi
+vmar_na_ad_ffi_layout
+vmar_na_ad_ffi_run
+vmar_na_ad_layout
+vmar_na_ad_run
+vmar_na_add_mat
+vmar_na_add_vec
+vmar_na_axpy
+vmar_na_copy_mat
+vmar_na_copy_vec
+vmar_na_distance_l2
+vmar_na_dot
+vmar_na_ffi_abi_v1
+vmar_na_ffi_layout_v1
+vmar_na_ffi_run_v1
+vmar_na_gemm
+vmar_na_gemv
+vmar_na_norm_frobenius
+vmar_na_norm_l1
+vmar_na_norm_l2
+vmar_na_norm_linf
+vmar_na_outer
+vmar_na_scale_mat
+vmar_na_scale_vec
+vmar_na_sub_mat
+vmar_na_sub_vec
+vmar_na_transpose
+vmar_na_workspace_required
+vmar_nab_cholesky
+vmar_nab_cholesky_solve
+vmar_nab_lstsq
+vmar_nab_lu
+vmar_nab_lu_logdet
+vmar_nab_lu_rcond_inf
+vmar_nab_lu_refine
+vmar_nab_lu_solve
+vmar_nab_project
+vmar_nab_qr_form_q
+vmar_nab_qr_rank
+vmar_nab_qrcp
+vmar_nab_solution_quality
+vmar_nab_tri_solve
+vmar_nab_workspace_required
+vmar_nac_basis
+vmar_nac_eigh
+vmar_nac_lstsq
+vmar_nac_pinv
+vmar_nac_project
+vmar_nac_rank
+vmar_nac_svd
+vmar_nac_tikhonov
+vmar_nac_workspace_required
+vmar_nah_ffi_v1
+vmar_nah_layout
+vmar_nah_run
+release dynamics OK
+release fixtures OK
+release contracts OK
+release random_cases OK
+release frontiers OK
+release linear_reference OK
+release linear_contracts OK
+release linear_workspace OK
+release linear_quality_exact OK
+release linear_division_exact OK
+release linear_factor_bank OK
+release spectral_contracts OK
+release spectral_workspace OK
+release spectral_bank OK
+release ffi_reference OK
+release ffi_contracts OK
+release exact_equivalence OK
+release differential_contracts OK
+Símbolos NumAlg instalados: 55/55; NA-H=3; A=20, B=15, C=9; FFI v1=3; NA-AD-01=5; núcleos privados no exportados
+vmar_na_ad_ffi_abi
+vmar_na_ad_ffi_layout
+vmar_na_ad_ffi_run
+vmar_na_ad_layout
+vmar_na_ad_run
+vmar_na_add_mat
+vmar_na_add_vec
+vmar_na_axpy
+vmar_na_copy_mat
+vmar_na_copy_vec
+vmar_na_distance_l2
+vmar_na_dot
+vmar_na_ffi_abi_v1
+vmar_na_ffi_layout_v1
+vmar_na_ffi_run_v1
+vmar_na_gemm
+vmar_na_gemv
+vmar_na_norm_frobenius
+vmar_na_norm_l1
+vmar_na_norm_l2
+vmar_na_norm_linf
+vmar_na_outer
+vmar_na_scale_mat
+vmar_na_scale_vec
+vmar_na_sub_mat
+vmar_na_sub_vec
+vmar_na_transpose
+vmar_na_workspace_required
+vmar_nab_cholesky
+vmar_nab_cholesky_solve
+vmar_nab_lstsq
+vmar_nab_lu
+vmar_nab_lu_logdet
+vmar_nab_lu_rcond_inf
+vmar_nab_lu_refine
+vmar_nab_lu_solve
+vmar_nab_project
+vmar_nab_qr_form_q
+vmar_nab_qr_rank
+vmar_nab_qrcp
+vmar_nab_solution_quality
+vmar_nab_tri_solve
+vmar_nab_workspace_required
+vmar_nac_basis
+vmar_nac_eigh
+vmar_nac_lstsq
+vmar_nac_pinv
+vmar_nac_project
+vmar_nac_rank
+vmar_nac_svd
+vmar_nac_tikhonov
+vmar_nac_workspace_required
+vmar_nah_ffi_v1
+vmar_nah_layout
+vmar_nah_run
+san dynamics OK
+san fixtures OK
+san contracts OK
+tests/random_cases.c: In function ‘main’:
+tests/random_cases.c:2:5: note: variable tracking size limit exceeded with ‘-fvar-tracking-assignments’, retrying without
+    2 | int main(void){
+      |     ^~~~
+tests/random_cases.c:2:5: note: variable tracking size limit exceeded
+san random_cases OK
+san frontiers OK
+san linear_reference OK
+san linear_contracts OK
+san linear_workspace OK
+tests/linear_quality_exact.c: In function ‘main’:
+tests/linear_quality_exact.c:2:5: note: variable tracking size limit exceeded with ‘-fvar-tracking-assignments’, retrying without
+    2 | int main(void){vmar_na_quality quality={0};
+      |     ^~~~
+san linear_quality_exact OK
+san linear_division_exact OK
+san linear_factor_bank OK
+san spectral_contracts OK
+san spectral_workspace OK
+san spectral_bank OK
+san ffi_reference OK
+san ffi_contracts OK
+san exact_equivalence OK
+san differential_contracts OK

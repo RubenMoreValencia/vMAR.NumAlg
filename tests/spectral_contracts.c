@@ -12,7 +12,9 @@ int main(void){double a[12]={0},u[12],s[4],v[12],x[16],b[12],q[16],z[16];vmar_na
  a[1]=1;TEST("CTC01",vmar_nac_eigh(M(a,2,2),CFG,VO(s,2),MO(q,2,2),&d,CW)==VMAR_NA_ERR_NOT_SYMMETRIC);
  memset(a,0,sizeof a);TEST("CTC02",ST(vmar_nac_eigh(M(a,3,3),CFG,VO(s,3),MO(q,3,3),&d,CW))&&quality(d)&&d.sweeps==0&&arr(s,(double[]){0,0,0},3));
  memcpy(a,(double[]){2,1,0,1,2,0,0,0,3},9*sizeof(double));st=vmar_nac_eigh(M(a,3,3),CFG,VO(s,3),MO(q,3,3),&d,CW);TEST("CTC03",ST(st)&&quality(d)&&arr(s,(double[]){1,3,3},3)&&near(q[1]*q[4]+q[2]*q[5],.5));
- for(size_t i=0;i<3;i++)s[i]=77;for(size_t i=0;i<9;i++)q[i]=77;memset(&d,0x5a,sizeof d);unsigned char before[sizeof d];memcpy(before,&d,sizeof d);TEST("CTC04",vmar_nac_eigh(M(a,3,3),((vmar_na_spectral_config){1e-15,0}),VO(s,3),MO(q,3,3),&d,CW)==VMAR_NA_ERR_NO_CONVERGENCE&&all77(s,3)&&all77(q,9)&&memcmp(before,&d,sizeof d)==0);
+ for(size_t i=0;i<3;i++)s[i]=77;
+ for(size_t i=0;i<9;i++)q[i]=77;
+ memset(&d,0x5a,sizeof d);unsigned char before[sizeof d];memcpy(before,&d,sizeof d);TEST("CTC04",vmar_nac_eigh(M(a,3,3),((vmar_na_spectral_config){1e-15,0}),VO(s,3),MO(q,3,3),&d,CW)==VMAR_NA_ERR_NO_CONVERGENCE&&all77(s,3)&&all77(q,9)&&memcmp(before,&d,sizeof d)==0);
  memcpy(a,(double[]){1,2,3,4,5,7},6*sizeof(double));TEST("CTC05",ST(vmar_nac_svd(M(a,3,2),CFG,MO(u,3,2),VO(s,2),MO(v,2,2),&d,CW))&&quality(d));
  TEST("CTC06",ST(vmar_nac_svd(M(a,2,3),CFG,MO(u,2,2),VO(s,2),MO(v,2,3),&d,CW))&&quality(d));
  memset(a,0,sizeof a);TEST("CTC07",ST(vmar_nac_svd(M(a,4,2),CFG,MO(u,4,2),VO(s,2),MO(v,2,2),&d,CW))&&quality(d)&&s[0]==0&&s[1]==0);

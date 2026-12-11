@@ -6,4 +6,5 @@
 #include "factorization.h"
 #include "spectral.h"
 #include "differential.h"
+#include "dynamics.h"
 #endif
